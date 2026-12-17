@@ -134,6 +134,17 @@ pre{direction:ltr;text-align:left;background:#18162E;color:#DCE6F3;border-radius
 .ps blockquote{margin:14px 0 0;font-size:clamp(1.05rem,1.8vw,1.3rem);line-height:2;font-weight:600;max-width:60ch}.ps blockquote b{color:#9EE6C6;font-weight:800}
 .ps dl{display:grid;gap:10px;margin:22px 0 0;padding-top:20px;border-top:1px solid rgba(255,255,255,.16)}@media(min-width:768px){.ps dl{grid-template-columns:repeat(4,1fr);gap:18px}}
 .ps dt{font-size:.75rem;color:#C7C8E6;font-weight:700}.ps dd{margin:2px 0 0;font-size:.875rem;line-height:1.8}
+.funnel{border:1px solid var(--line);background:#fff;border-radius:18px;padding:20px 22px;box-shadow:var(--sh-1)}
+.funnel ol{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.funnel li{display:grid;grid-template-columns:1fr;gap:8px;align-items:center;padding:12px 14px;border-radius:12px;background:var(--tint);border:1px solid var(--line-2)}
+@media(min-width:768px){.funnel li{grid-template-columns:14rem minmax(0,1fr) 8.5rem}}
+.funnel .fn-t b{display:block;font-size:.92rem}.funnel .fn-t small{font-size:.76rem;color:var(--muted)}
+.funnel .fn-bar{height:14px;border-radius:999px;background:var(--mist);overflow:hidden}
+.funnel .fn-bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(270deg,var(--navy),#818CF8)}
+.funnel .fn-v{text-align:left;font-weight:800;font-size:.95rem;color:var(--ink)}.funnel .fn-v small{display:block;font-weight:600;font-size:.75rem;color:var(--muted)}
+.funnel li.drop{background:#FEF5F4;border-color:#F6C6C0}.funnel li.drop .fn-bar i{background:linear-gradient(270deg,var(--danger),#E56B63)}.funnel li.drop .fn-v{color:var(--danger)}
+.funnel li.win{background:var(--sealsoft);border-color:#BFE6D4}.funnel li.win .fn-bar i{background:linear-gradient(270deg,var(--seal),var(--seal-2))}.funnel li.win .fn-v{color:var(--seal)}
+.fn-tag{display:inline-block;margin-right:6px;font-size:.7rem;font-weight:700;padding:1px 8px;border-radius:999px;background:#FBE3E0;color:var(--danger)}
 .pains{display:grid;gap:14px}@media(min-width:640px){.pains{grid-template-columns:1fr 1fr}}@media(min-width:1024px){.pains{grid-template-columns:repeat(3,1fr)}}
 .pain{display:flex;flex-direction:column;background:var(--sheet);border:1px solid var(--line);box-shadow:var(--sh-1);border-radius:16px;padding:20px 22px;transition:box-shadow .25s var(--ease),border-color .25s}.pain:hover{box-shadow:var(--sh-2);border-color:#C6D6E7}
 .pain .pn{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:10px;background:#FBE3E0;color:var(--danger);font-weight:800;font-size:.9rem;margin-bottom:12px}
@@ -382,6 +393,39 @@ summary .st{display:inline-flex;align-items:center;gap:12px}summary .st .i{width
             <div><dt>چرا مهم است</dt><dd>۴۵٪ ریزش، ۳۵٪ تماس مشاوره‌ای، ۲۰٪ کمبود پوشش</dd></div>
             <div><dt>معیار موفقیت</dt><dd>نرخ تبدیل از ۴٫۰٪ به ۴٫۴۸٪، بدون افزایش لغو</dd></div>
           </dl>
+        </div>
+      </div>
+      <div class="sub">
+        <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-chart"/></svg></span>قیف کاربر (وضعیت فعلی)</h3>
+        <p class="muted prose" style="margin-bottom:14px">بر مبنای ۱۲۰ هزار استعلام ماهانه بیمه بدنه (مفروضه A2). بزرگ‌ترین گلوگاه ریزش دقیقاً در صفحه مقایسه و مرحله انتخاب گزینه رخ می‌دهد.</p>
+        <div class="funnel">
+          <ol>
+            <li>
+              <div class="fn-t"><b>۱. ورود و استعلام قیمت</b><small>شروع فرایند بیمه بدنه</small></div>
+              <div class="fn-bar" aria-hidden="true"><i style="width:100%"></i></div>
+              <div class="fn-v num">۱۲۰٬۰۰۰<small>۱۰۰٪</small></div>
+            </li>
+            <li>
+              <div class="fn-t"><b>۲. مشاهده صفحه مقایسه</b><small>نمایش فهرست شرکت‌های بیمه</small></div>
+              <div class="fn-bar" aria-hidden="true"><i style="width:90%"></i></div>
+              <div class="fn-v num">۱۰۸٬۰۰۰<small>۹۰٪</small></div>
+            </li>
+            <li class="drop">
+              <div class="fn-t"><b>۳. انتخاب گزینه از مقایسه<span class="fn-tag">۴۵٪ ریزش</span></b><small>گلوگاه اصلی: سردرگمی در سنجش پوشش‌ها</small></div>
+              <div class="fn-bar" aria-hidden="true"><i style="width:49.5%"></i></div>
+              <div class="fn-v num">۵۹٬۴۰۰<small>۴۹٫۵٪ از کل</small></div>
+            </li>
+            <li>
+              <div class="fn-t"><b>۴. تکمیل اطلاعات و پرداخت</b><small>ورود به مرحله صدور بیمه‌نامه</small></div>
+              <div class="fn-bar" aria-hidden="true"><i style="width:10%"></i></div>
+              <div class="fn-v num">۱۲٬۰۰۰<small>۱۰٪</small></div>
+            </li>
+            <li class="win">
+              <div class="fn-t"><b>۵. خرید نهایی موفق</b><small>نرخ تبدیل پایه ۴٫۰٪ (هدف: ۴٫۴۸٪)</small></div>
+              <div class="fn-bar" aria-hidden="true"><i style="width:4%"></i></div>
+              <div class="fn-v num">۴٬۸۰۰<small>۴٫۰٪</small></div>
+            </li>
+          </ol>
         </div>
       </div>
       <div class="sub">
