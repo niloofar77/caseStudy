@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/redesign.html",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
+}
