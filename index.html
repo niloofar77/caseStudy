@@ -587,15 +587,7 @@ summary .st{display:inline-flex;align-items:center;gap:12px}summary .st .i{width
     <p class="chap-n" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-bulb"/></svg>۵</p>
     <h2 id="solution-t">پنج سؤال به‌جای یک فهرست گیج‌کننده</h2>
     <div class="body">
-      <div class="sub">
-        <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-split"/></svg></span>دو نوع سؤال</h3>
-        <p class="prose">رقبایی مثل ازکی سؤال‌های «قیمت‌ساز» می‌پرسند: مشخصاتی که قیمت هر شرکت را تعیین می‌کند. این سؤال‌ها در گام صفر با پلاک و کد ملی از سامانه سنهاب خوانده می‌شوند. پرسشنامه ما فقط سؤال‌های «نیازسنج» را می‌پرسد: چیزهایی که هیچ سامانه‌ای نمی‌داند.</p>
-        <div class="cmp">
-          <div><b>قیمت‌ساز: قیمت چند است؟</b><div id="t-inq"></div><p>الگو: فرم استعلام ثالث ازکی و سایت‌های مشابه</p></div>
-          <div><b>نیازسنج: کدام برای من مناسب است؟</b><ol><li>اولویت شما (قیمت، پوشش، خسارت، تعادل)</li><li>محل پارک شبانه</li><li>پوشش‌های اضافی مهم برای شما</li><li>سقف کل حق بیمه</li><li>نحوه پرداخت (نقدی یا قسطی)</li></ol><p>همین پنج سؤال در دموی زیر کار می‌کنند.</p></div>
-        </div>
-      </div>
-      <p class="lead prose" style="margin-top:48px">پاسخ‌ها را عوض کنید تا ببینید فهرست چطور دوباره مرتب می‌شود. مثلاً حالت قسطی را انتخاب کنید.</p>
+      <p class="lead prose">پاسخ‌ها را عوض کنید تا ببینید فهرست چطور دوباره مرتب می‌شود. مثلاً حالت قسطی را انتخاب کنید.</p>
       <div class="rec">
         <form class="panel" onsubmit="return false">
           <p class="auto"><svg class="ico" style="margin-top:2px" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg><span><b>از استعلام شما:</b> پژو ۲۰۷، مدل ۱۴۰۲، شخصی، ۳۰٪ تخفیف عدم خسارت. این‌ها دوباره پرسیده نمی‌شوند.</span></p>
@@ -978,8 +970,6 @@ function renderPrio(m){const el=$("prio-panel");$("prio-note").textContent=NOTES
  el.innerHTML=`<ol class="rank">${rows.map(({f,v},i)=>`<li class="${f.mvp?"mvp":""}"><span class="num muted">${fa(i+1)}</span><span class="name">${f.n}${f.mvp?'<span class="badge">MVP</span>':""}</span><span class="bar" aria-hidden="true"><i style="width:${v/max*100}%"></i></span><span class="num val">${fa(v,m==="rice"?1:2)}</span></li>`).join("")}</ol>`;}
 document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-selected",x===b?"true":"false"));renderPrio(b.dataset.mode);});
 renderPrio("rice");
-
-T("t-inq",["سؤال","منبع"],[["پلاک خودرو و کد ملی مالک","تنها ورودی کاربر"],["نوع وسیله، برند و مدل","سنهاب یا ورود دستی"],["سال ساخت","سنهاب یا ورود دستی"],["کاربری و تعداد سیلندر","سنهاب یا ورود دستی"],["بیمه‌نامه و بیمه‌گر قبلی","سنهاب"],["تاریخ انقضای بیمه‌نامه قبلی (جریمه دیرکرد)","سنهاب"],["درصد تخفیف عدم خسارت","سنهاب"],["تعداد خسارت‌های دریافت‌شده","سنهاب"],["انتقال تخفیف از خودروی قبلی","سؤال دستی در صورت نیاز"],["ارزش خودرو (بدنه) یا سقف تعهد (ثالث)","پیش‌فرض قابل‌تغییر"]]);
 
 const RISK={glass:"شکست شیشه",theft:"سرقت درجای قطعات",natural:"سیل، زلزله و طوفان",fluctuation:"نوسان قیمت",acid:"پاشیدن رنگ و اسید"};
 const PRODUCTS=[{id:"a",ins:"بیمه آلفا",p:18,cov:["glass","natural"],cl:62,s:1,inst:true},{id:"b",ins:"بیمه بتا",p:21,cov:["glass","natural","fluctuation","acid"],cl:80,s:1,inst:true},{id:"c",ins:"بیمه گاما",p:24,cov:["glass","natural","fluctuation","theft"],cl:88,s:1,inst:false},{id:"d",ins:"بیمه دلتا",p:16,cov:["glass"],cl:55,s:3,inst:true},{id:"e",ins:"بیمه سیگما",p:22.5,cov:["natural","fluctuation","theft","acid"],cl:74,s:2,inst:true}];
