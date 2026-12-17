@@ -253,16 +253,9 @@ fieldset{border:0;margin:0;padding:0}fieldset+fieldset{margin-top:22px}legend{fo
 .segl{display:grid;grid-template-columns:repeat(5,1fr);margin:3px 0 10px;font-size:.55rem;color:var(--muted);text-align:center}.segl b{color:var(--navy);font-weight:700}
 .phone .tag{display:inline-block;font-size:.6rem;border:1px solid var(--line);border-radius:999px;padding:0 7px;color:var(--muted);margin-bottom:4px}
 .pbar{height:7px;background:#fff;border-radius:9px;overflow:hidden;margin:8px 0 6px}.pbar i{display:block;height:100%;background:var(--navy);border-radius:9px}
-.proto{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#fff;box-shadow:var(--sh-2)}
-.proto-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;background:var(--tint);border-bottom:1px solid var(--line)}
-.proto-tabs{display:flex;flex-wrap:wrap;gap:6px}
-.proto-tabs button{border:1px solid var(--line);background:#fff;color:var(--muted);min-height:36px;padding:4px 14px;border-radius:999px;font-size:.8rem;font-weight:600;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
-.proto-tabs button:hover{border-color:var(--navy);color:var(--navy)}
-.proto-tabs button[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
-.proto-open{display:inline-flex;align-items:center;gap:6px;font-size:.82rem;font-weight:700;color:var(--navy);text-decoration:none;padding:6px 12px;border-radius:999px;background:var(--navysoft);transition:background .15s}
-.proto-open:hover{background:#D3E5F8}
-.proto iframe{display:block;width:100%;height:680px;border:0;background:#fff}
-@media(max-width:640px){.proto iframe{height:560px}}
+.proto{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;border:1px solid var(--line);border-radius:18px;padding:20px 24px;background:linear-gradient(180deg,var(--navysoft),#fff 65%);box-shadow:var(--sh-1)}
+.proto-open{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:.9rem;font-weight:700;color:#fff;text-decoration:none;padding:10px 20px;border-radius:999px;background:var(--navy);transition:background .15s}
+.proto-open:hover{background:var(--navy-2)}
 .cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:24px}
 .cta-row .cta{margin-top:0}
 .cta-ghost{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 20px;border-radius:999px;border:1px solid rgba(255,255,255,.35);color:#fff;text-decoration:none;font-weight:700;font-size:.92rem;transition:background .15s,border-color .15s}
@@ -324,7 +317,7 @@ summary .st{display:inline-flex;align-items:center;gap:12px}summary .st .i{width
       <p class="lead muted prose">۶۰٪ خریداران یکی از سه گزینه ارزان‌تر را برمی‌داشتند و یک‌پنجم آن‌ها موقع خسارت می‌فهمیدند پوشش کافی نداشته‌اند. یک پرسشنامه پنج‌سؤالی طراحی کردم که این فهرست را با دلیل، برای هر کاربر مرتب می‌کند.</p>
       <div class="cta-row">
         <a class="cta" href="#solution"><svg class="i" aria-hidden="true"><use href="#i-sparkle"/></svg>پیشنهادگر را امتحان کنید</a>
-        <a class="cta-ghost" href="#prototype"><svg class="i" aria-hidden="true"><use href="#i-eye"/></svg>پروتوتایپ تعاملی</a>
+        <a class="cta-ghost" href="https://bimehsanj-chi.vercel.app/" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-eye"/></svg>پروتوتایپ تعاملی</a>
       </div>
     </div>
     <figure aria-label="هجده کارت قیمت که یکی از آن‌ها با امتیاز تطابق مهر خورده است">
@@ -735,16 +728,12 @@ summary .st{display:inline-flex;align-items:center;gap:12px}summary .st .i{width
       </div>
       <div class="sub" id="prototype">
         <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-eye"/></svg></span>پروتوتایپ تعاملی</h3>
-        <p class="small muted prose" style="margin-bottom:16px">نسخه زنده و قابل‌تست همین جریان (شامل استعلام سریع با پلاک، ویزارد مرحله‌به‌مرحله، مقایسه شرکت‌ها و دستیار هوشمند) را می‌توانید مستقیم همین‌جا یا در پنجره جداگانه امتحان کنید.</p>
         <div class="proto">
-          <div class="proto-bar">
-            <div class="proto-tabs" role="tablist" aria-label="بخش‌های پروتوتایپ تعاملی">
-              <button type="button" role="tab" aria-selected="true" data-src="https://bimehsanj-chi.vercel.app/">صفحه اصلی</button>
-              <button type="button" role="tab" aria-selected="false" data-src="https://bimehsanj-chi.vercel.app/quote/thirdparty?new=1">ویزارد شخص ثالث</button>
-            </div>
-            <a class="proto-open" id="proto-open" href="https://bimehsanj-chi.vercel.app/" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-link"/></svg>باز کردن در تب جدید</a>
+          <div>
+            <b>نسخه زنده و قابل‌تست (بیمه‌سنج)</b>
+            <p class="small muted">استعلام سریع با پلاک، ویزارد مرحله‌به‌مرحله، مقایسه شرکت‌ها و دستیار هوشمند را مستقیم امتحان کنید.</p>
           </div>
-          <iframe id="proto-frame" src="https://bimehsanj-chi.vercel.app/" title="پروتوتایپ تعاملی بیمه‌سنج" loading="lazy"></iframe>
+          <a class="proto-open" href="https://bimehsanj-chi.vercel.app/" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-link"/></svg>مشاهده پروتوتایپ تعاملی</a>
         </div>
       </div>
       <div class="sub">
@@ -981,7 +970,6 @@ T("t-gloss",["اصطلاح","توضیح"],[["سنهاب","سامانه بیمه 
  if(reduce||!("IntersectionObserver" in window))return;
  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{rootMargin:"0px 0px -6% 0px"});
  document.querySelectorAll("main section > h2, main .body > *, main .stack > *").forEach(el=>{el.classList.add("rv");io.observe(el);});})();
-document.querySelectorAll(".proto-tabs button").forEach(b=>b.onclick=()=>{document.querySelectorAll(".proto-tabs button").forEach(x=>x.setAttribute("aria-selected",x===b?"true":"false"));$("proto-frame").src=b.dataset.src;$("proto-open").href=b.dataset.src;});
 </script>
 </body>
 </html>
