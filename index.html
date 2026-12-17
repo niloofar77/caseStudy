@@ -233,10 +233,7 @@ fieldset{border:0;margin:0;padding:0}fieldset+fieldset{margin-top:22px}legend{fo
 .seal{width:72px;height:72px;flex-shrink:0;border-radius:50%;border:4px double;display:grid;place-items:center;transform:rotate(-8deg);font-size:1.1rem;font-weight:800;line-height:1}
 .seal.excellent{border-color:var(--seal);color:var(--seal);background:var(--sealsoft)}.seal.good{border-color:var(--navy);color:var(--navy);background:var(--navysoft)}.seal.fair{border-color:var(--caution);color:var(--caution);background:var(--cautionsoft)}
 .lab{font-size:.75rem;color:var(--muted);font-weight:600}.card ul{list-style:none;margin:12px 0 0;padding:12px 0 0;font-size:.875rem;border-top:1px dashed var(--line)}.card li{display:flex;gap:8px}.card .ok{color:var(--seal)}.card .ok span{color:var(--ink)}.card .cav{color:var(--caution);font-weight:600}
-.flow{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:12px 0;align-items:center}.flow li{display:flex;align-items:center;font-size:.85rem}
-.flow li span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-weight:500;box-shadow:var(--sh-1)}
-.flow li.key span{background:var(--navy);border-color:var(--navy);color:#fff}.flow li.zero span{border-style:dashed;box-shadow:none;background:var(--tint)}
-.flow li+li::before{content:"";width:22px;height:2px;background:var(--line);margin:0 2px}
+.uflow-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 16px;box-shadow:var(--sh-1)}.uflow-wrap svg{width:100%;min-width:740px;display:block}
 
 /* design */
 .phones{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
@@ -313,7 +310,7 @@ summary .st{display:inline-flex;align-items:center;gap:12px}summary .st .i{width
   <div class="hero-grid">
     <div>
       <p class="eyebrow"><b>کیس‌استادی</b><span>دستیار انتخاب بیمه بدنه - نیلوفر موسوی</span></p>
-      <h1>هجده گزینه بیمه بدنه، و هیچ راهی برای فهمیدن اینکه کدام مال من است</h1>
+      <h1>ده‌ها گزینه بیمه بدنه، و هیچ راهی برای فهمیدن اینکه کدام برای من مناسب است</h1>
       <p class="lead muted prose">۶۰٪ خریداران یکی از سه گزینه ارزان‌تر را برمی‌داشتند و یک‌پنجم آن‌ها موقع خسارت می‌فهمیدند پوشش کافی نداشته‌اند. یک پرسشنامه پنج‌سؤالی طراحی کردم که این فهرست را با دلیل، برای هر کاربر مرتب می‌کند.</p>
       <div class="cta-row">
         <a class="cta" href="#solution"><svg class="i" aria-hidden="true"><use href="#i-sparkle"/></svg>پیشنهادگر را امتحان کنید</a>
@@ -378,7 +375,7 @@ summary .st{display:inline-flex;align-items:center;gap:12px}summary .st .i{width
         <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-alert"/></svg></span>بیان مسئله</h3>
         <div class="ps">
           <span class="k">بیان مسئله</span>
-          <blockquote>خریداران بیمه بدنه در صفحه مقایسه بیمه‌بازار با هجده گزینه روبه‌رو می‌شوند که فقط قیمتشان قابل‌فهم است. چون ابزاری برای سنجیدن پوشش‌ها با نیاز خودشان ندارند، یا <b>ارزان‌ترین</b> را می‌خرند، یا <b>خرید را رها</b> می‌کنند، یا <b>تماس</b> می‌گیرند. نتیجه، نرخ تبدیل پایین، فشار روی پشتیبانی و غافلگیری کاربر در زمان خسارت است.</blockquote>
+          <blockquote>خریداران بیمه بدنه پس از استعلام در صفحه مقایسه با فهرست بلند و یک‌شکلی از شرکت‌ها روبه‌رو می‌شوند که تنها معیار قابل‌فهم در آن <b>قیمت</b> است. به دلیل نبود راهنمایی شخصی‌سازی‌شده و پیچیدگی اصطلاحات بیمه‌ای، کاربر نمی‌تواند پوشش‌ها و کیفیت خدمات شرکت‌ها را با شرایط واقعی خودش بسنجد؛ در نتیجه یا <b>ارزان‌ترین گزینه</b> را بدون اطمینان می‌خرد، یا <b>خرید را نیمه‌کاره رها</b> می‌کند، یا برای مشاوره با <b>پشتیبانی تماس</b> می‌گیرد. این خلأ مستقیماً به افت نرخ تبدیل، افزایش هزینه مرکز تماس و نارضایتی کاربر هنگام خسارت منجر می‌شود.</blockquote>
           <dl>
             <div><dt>چه کسی</dt><dd>خریداران آنلاین بیمه بدنه، به‌ویژه کم‌تجربه‌ها</dd></div>
             <div><dt>چه زمانی</dt><dd>در صفحه مقایسه، پس از استعلام قیمت</dd></div>
@@ -391,7 +388,7 @@ summary .st{display:inline-flex;align-items:center;gap:12px}summary .st .i{width
         <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-frown"/></svg></span>دردهای کاربر</h3>
         <p class="muted prose">شش درد پرتکرار در مسیر انتخاب بیمه بدنه، از مصاحبه‌ها، تماس‌های پشتیبانی و داده قیف. نقل‌قول‌ها شبیه‌سازی‌شده‌اند.</p>
         <div class="pains">
-          <article class="pain"><span class="pn num">۱</span><h4>همه گزینه‌ها شبیه هم‌اند</h4><q>هجده کارت می‌بینم و تنها فرقی که می‌فهمم قیمت است.</q><p class="pm"><span>همه پرسوناها</span><span><span class="sev" role="img" aria-label="شدت خیلی زیاد"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span>خیلی زیاد</span></p></article>
+          <article class="pain"><span class="pn num">۱</span><h4>همه گزینه‌ها شبیه هم‌اند</h4><q>فهرست بلندی از کارت‌ها می‌بینم و تنها فرقی که می‌فهمم قیمت است.</q><p class="pm"><span>همه پرسوناها</span><span><span class="sev" role="img" aria-label="شدت خیلی زیاد"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span>خیلی زیاد</span></p></article>
           <article class="pain"><span class="pn num">۲</span><h4>اصطلاحات را نمی‌فهمم</h4><q>فرانشیز، نوسان قیمت، سرقت درجا… نمی‌دانم کدام را لازم دارم.</q><p class="pm"><span>کم‌تجربه</span><span><span class="sev" role="img" aria-label="شدت خیلی زیاد"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span>خیلی زیاد</span></p></article>
           <article class="pain"><span class="pn num">۳</span><h4>نمی‌دانم پوششم کافی است یا نه</h4><q>ارزان‌ترین را خریدم و موقع تصادف فهمیدم شیشه را پوشش نمی‌دهد.</q><p class="pm"><span>ریسک‌گریز</span><span><span class="sev" role="img" aria-label="شدت خیلی زیاد"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span>خیلی زیاد</span></p></article>
           <article class="pain"><span class="pn num">۴</span><h4>قیمت قسطی را نمی‌بینم</h4><q>بهترین گزینه را پیدا کردم، ولی قسطی نبود و عملاً به کارم نیامد.</q><p class="pm"><span>حساس به قیمت</span><span><span class="sev" role="img" aria-label="شدت زیاد"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>زیاد</span></p></article>
@@ -544,7 +541,7 @@ summary .st{display:inline-flex;align-items:center;gap:12px}summary .st .i{width
 
   <section id="solution" aria-labelledby="solution-t">
     <p class="chap-n" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-bulb"/></svg>۵</p>
-    <h2 id="solution-t">پنج سؤال به‌جای هجده کارت</h2>
+    <h2 id="solution-t">پنج سؤال به‌جای یک فهرست گیج‌کننده</h2>
     <div class="body">
       <div class="sub">
         <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-split"/></svg></span>دو نوع سؤال</h3>
@@ -607,10 +604,78 @@ summary .st{display:inline-flex;align-items:center;gap:12px}summary .st .i{width
       <div class="stack" style="margin-top:56px">
         <div class="sub">
           <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-route"/></svg></span>جریان کاربر</h3>
-          <ol class="flow">
-            <li class="zero"><span>گام صفر: استعلام با پلاک و کد ملی</span></li><li class="zero"><span>تأیید قیمت‌سازها</span></li><li><span>جدول قیمت‌ها</span></li><li class="key"><span>بنر «کمکم کن انتخاب کنم»</span></li><li><span>گام ۱: اولویت</span></li><li><span>گام ۲: ریسک‌ها</span></li><li><span>گام ۳: بودجه و پرداخت</span></li><li class="key"><span>نتایج با درصد تطابق</span></li><li><span>خرید</span></li>
-          </ol>
-          <p class="small muted">اگر استعلام با پلاک ممکن نباشد، کاربر مشخصات را دستی وارد می‌کند. در هر گام ویزارد «رد شدن» هست و پاسخ ندادن یعنی وزن پیش‌فرض «تعادل همه». اگر سرویس امتیازدهی در ۸۰۰ میلی‌ثانیه پاسخ ندهد، فهرست کلاسیک نمایش داده می‌شود.</p>
+          <div class="uflow-wrap" dir="ltr">
+            <svg viewBox="0 0 880 335" role="img" aria-label="نمودار جریان کاربر از استعلام سنهاب تا انتخاب و خرید" font-family="Vazirmatn,Tahoma,sans-serif">
+              <defs>
+                <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1.5 L8 5 L0 8.5 z" fill="#4338CA"/></marker>
+                <marker id="arr-m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1.5 L8 5 L0 8.5 z" fill="#8A87A8"/></marker>
+                <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1.5 L8 5 L0 8.5 z" fill="#0B6E4F"/></marker>
+              </defs>
+
+              <!-- Main happy path arrows (RTL: right to left) -->
+              <line x1="710" y1="69" x2="674" y2="69" stroke="#4338CA" stroke-width="2" marker-end="url(#arr)"/>
+              <line x1="520" y1="69" x2="484" y2="69" stroke="#4338CA" stroke-width="2" marker-end="url(#arr)"/>
+              <line x1="330" y1="69" x2="294" y2="69" stroke="#4338CA" stroke-width="2" marker-end="url(#arr)"/>
+              <line x1="215" y1="98" x2="215" y2="151" stroke="#0B6E4F" stroke-width="2" marker-end="url(#arr-g)"/>
+              <line x1="140" y1="184" x2="109" y2="184" stroke="#0B6E4F" stroke-width="2" marker-end="url(#arr-g)"/>
+
+              <!-- Alternate path: Manual entry -->
+              <line x1="787" y1="98" x2="787" y2="151" stroke="#8A87A8" stroke-width="1.6" stroke-dasharray="4 4" marker-end="url(#arr-m)"/>
+              <path d="M710 184 L595 184 L595 102" fill="none" stroke="#8A87A8" stroke-width="1.6" stroke-dasharray="4 4" marker-end="url(#arr-m)"/>
+
+              <!-- Alternate path: Skip wizard / Timeout fallback to classic list -->
+              <line x1="405" y1="98" x2="405" y2="256" stroke="#8A87A8" stroke-width="1.6" stroke-dasharray="4 4" marker-end="url(#arr-m)"/>
+              <path d="M290 84 L312 84 L312 287 L326 287" fill="none" stroke="#8A87A8" stroke-width="1.6" stroke-dasharray="4 4" marker-end="url(#arr-m)"/>
+              <path d="M330 287 L60 287 L60 217" fill="none" stroke="#8A87A8" stroke-width="1.6" stroke-dasharray="4 4" marker-end="url(#arr-m)"/>
+
+              <!-- Labels on branches -->
+              <text x="800" y="130" font-size="10.5" fill="#555270" text-anchor="start">خطای سنهاب</text>
+              <text x="415" y="180" font-size="10.5" fill="#555270" text-anchor="start">رد کردن ویزارد</text>
+              <text x="200" y="130" font-size="10.5" fill="#0B6E4F" text-anchor="end">پاسخ &lt;۸۰۰ms</text>
+              <text x="200" y="278" font-size="10.5" fill="#555270" text-anchor="middle">خرید مستقیم از فهرست کلاسیک</text>
+
+              <!-- B1: Step 0 Inquiry -->
+              <rect x="710" y="40" width="155" height="58" rx="14" fill="#F9F8FD" stroke="#B5B1E0" stroke-width="1.5" stroke-dasharray="5 3"/>
+              <text x="787.5" y="64" font-size="12.5" font-weight="700" fill="#18162E" text-anchor="middle">گام صفر: استعلام</text>
+              <text x="787.5" y="83" font-size="10.5" fill="#555270" text-anchor="middle">پلاک و کد ملی (سنهاب)</text>
+
+              <!-- B2: Confirm vehicle -->
+              <rect x="520" y="40" width="150" height="58" rx="14" fill="#FFFFFF" stroke="#DFDDF0" stroke-width="1.5"/>
+              <text x="595" y="64" font-size="12.5" font-weight="700" fill="#18162E" text-anchor="middle">تأیید مشخصات</text>
+              <text x="595" y="83" font-size="10.5" fill="#555270" text-anchor="middle">خودکار + ارزش خودرو</text>
+
+              <!-- B3: Price table + banner -->
+              <rect x="330" y="40" width="150" height="58" rx="14" fill="#ECEEFF" stroke="#4338CA" stroke-width="1.5"/>
+              <text x="405" y="64" font-size="12.5" font-weight="700" fill="#4338CA" text-anchor="middle">جدول قیمت‌ها</text>
+              <text x="405" y="83" font-size="10.5" fill="#18162E" text-anchor="middle">بنر «کمکم کن انتخاب کنم»</text>
+
+              <!-- B4: 3-step wizard -->
+              <rect x="140" y="40" width="150" height="58" rx="14" fill="#4338CA"/>
+              <text x="215" y="64" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">ویزارد ۳ گامی</text>
+              <text x="215" y="83" font-size="10.5" fill="#E0E7FF" text-anchor="middle">اولویت · ریسک · بودجه</text>
+
+              <!-- B5: Manual entry -->
+              <rect x="710" y="155" width="155" height="58" rx="14" fill="#FCF0D9" stroke="#C58A1A" stroke-width="1.5" stroke-dasharray="4 3"/>
+              <text x="787.5" y="179" font-size="12.5" font-weight="700" fill="#8A5300" text-anchor="middle">ورود دستی</text>
+              <text x="787.5" y="198" font-size="10.5" fill="#8A5300" text-anchor="middle">در صورت نبود سنهاب</text>
+
+              <!-- B6: Personalized results -->
+              <rect x="140" y="155" width="150" height="58" rx="14" fill="#DFF3EA" stroke="#0B6E4F" stroke-width="1.8"/>
+              <text x="215" y="179" font-size="12.5" font-weight="700" fill="#0B6E4F" text-anchor="middle">نتایج شخصی‌شده</text>
+              <text x="215" y="198" font-size="10.5" fill="#18162E" text-anchor="middle">درصد تطابق + دلیل و نکته منفی</text>
+
+              <!-- B7: Buy -->
+              <rect x="15" y="155" width="90" height="58" rx="14" fill="#0B6E4F"/>
+              <text x="60" y="179" font-size="13" font-weight="800" fill="#FFFFFF" text-anchor="middle">خرید</text>
+              <text x="60" y="198" font-size="10.5" fill="#D1FAE5" text-anchor="middle">نقدی / قسطی</text>
+
+              <!-- B8: Classic list / Fallback -->
+              <rect x="330" y="260" width="150" height="54" rx="14" fill="#F9F8FD" stroke="#B5B1E0" stroke-width="1.5" stroke-dasharray="4 3"/>
+              <text x="405" y="283" font-size="12.5" font-weight="700" fill="#18162E" text-anchor="middle">فهرست کلاسیک</text>
+              <text x="405" y="301" font-size="10.5" fill="#555270" text-anchor="middle">Fallback (تایم‌اوت / رد شدن)</text>
+            </svg>
+          </div>
+          <p class="small muted" style="margin-top:12px">در تمام گام‌های ویزارد دکمه «رد شدن» فعال است و پاسخ ندادن معادل حالت پیش‌فرض «تعادل همه» در نظر گرفته می‌شود. در صورت قطعی سنهاب، مسیر ورود دستی و در صورت تأخیر بیش از ۸۰۰ میلی‌ثانیه، فهرست کلاسیک به‌صورت خودکار جایگزین می‌شود.</p>
         </div>
       </div>
     </div>
