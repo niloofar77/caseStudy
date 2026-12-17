@@ -606,11 +606,6 @@ summary .st{display:inline-flex;align-items:center;gap:12px}summary .st .i{width
       </div>
       <div class="stack" style="margin-top:56px">
         <div class="sub">
-          <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-sliders"/></svg></span>منطق امتیاز، قاعده‌محور و قابل‌توضیح</h3>
-          <p class="prose">امتیاز تطابق جمع وزنی پنج جزء است و هر جزء ۰ تا ۱۰۰ نمره می‌گیرد: قیمت (نرمال‌شده)، پوشش (درصد پوشش‌های انتخابی موجود؛ پارک در خیابان بدون سرقت درجا ۲۰ امتیاز کم می‌کند)، شاخص پرداخت خسارت، توانگری (سطح ۱، ۲ و ۳ به‌ترتیب ۱۰۰، ۷۵ و ۵۰) و بودجه (تا ۳۰٪ بالاتر از بودجه به صفر می‌رسد). در حالت قسطی، قیمت قسطی ملاک است و شرکت بدون قسط امتیاز بودجه نمی‌گیرد. برچسب‌ها: ۸۵ و بیشتر «عالی»، ۷۰ تا ۸۴ «خوب»، زیر ۷۰ «متوسط».</p>
-          <div id="t-weights"></div>
-        </div>
-        <div class="sub">
           <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-route"/></svg></span>جریان کاربر</h3>
           <ol class="flow">
             <li class="zero"><span>گام صفر: استعلام با پلاک و کد ملی</span></li><li class="zero"><span>تأیید قیمت‌سازها</span></li><li><span>جدول قیمت‌ها</span></li><li class="key"><span>بنر «کمکم کن انتخاب کنم»</span></li><li><span>گام ۱: اولویت</span></li><li><span>گام ۲: ریسک‌ها</span></li><li><span>گام ۳: بودجه و پرداخت</span></li><li class="key"><span>نتایج با درصد تطابق</span></li><li><span>خرید</span></li>
@@ -623,7 +618,7 @@ summary .st{display:inline-flex;align-items:center;gap:12px}summary .st .i{width
 
   <section id="design" aria-labelledby="design-t">
     <p class="chap-n" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-pen"/></svg>۶</p>
-    <h2 id="design-t">از وایرفریم تا قرارداد API</h2>
+    <h2 id="design-t">از وایرفریم تا سند PRD</h2>
     <div class="body stack">
       <div class="sub">
         <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></span>وایرفریم</h3>
@@ -747,38 +742,6 @@ summary .st{display:inline-flex;align-items:center;gap:12px}summary .st .i{width
         <details><summary><span class="st"><svg class="i" aria-hidden="true"><use href="#i-checklist"/></svg>نیازمندی‌های کارکردی</span></summary><div id="t-fr"></div></details>
         <details><summary><span class="st"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg>نیازمندی‌های غیرکارکردی و پلتفرم (NFRs)</span></summary><div id="t-nfr"></div></details>
         <details><summary><span class="st"><svg class="i" aria-hidden="true"><use href="#i-branch"/></svg>حالت‌های مرزی و منطق تکمیلی (Edge Cases)</span></summary><div id="t-edge"></div></details>
-        <details><summary><span class="st"><svg class="i" aria-hidden="true"><use href="#i-code"/></svg>قرارداد API</span></summary><div><pre>POST /api/v1/body-insurance/recommendations
-// مبالغ به تومان (IRR_TOMAN)؛ فیلدهای اختیاری در صورت «رد شدن» null یا [] ارسال می‌شوند
-{
-  "quote_id": "Q-123",              // from step 0 (plate + national ID)
-  "currency": "IRR_TOMAN",
-  "answers": {
-    "priority": "coverage",         // price | coverage | claims | balanced | null
-    "parking": "street",            // garage | street | null
-    "addons": ["natural", "theft_parts", "acid"], // [] => default coverage score 70
-    "budget_max": 22000000,         // integer (Toman) | null (بدون سقف)
-    "payment_mode": "installment"   // cash | installment | null
-  }
-}
-
-200 OK
-{
-  "logic_version": "1.1.0",
-  "currency": "IRR_TOMAN",
-  "quoted_insurers_count": 18,
-  "results": [{
-    "product_id": "P-88",
-    "price_cash": 21000000,
-    "installment_available": true,
-    "installment": { "total": 23100000, "count": 4, "per_installment": 5775000, "down_payment": 0 },
-    "match_score": 87,
-    "label": "excellent",           // excellent (>=85) | good (70-84) | fair (&lt;70)
-    "reasons": ["coverage_match", "claims_index"],
-    "caveat": "above_budget",       // no_installment | street_no_theft | missing_addons | above_budget | low_solvency | above_avg_price
-    "missing_addons": []
-  }]
-}
-// 400 invalid answers | 409 price changed (re-quote) | 504 scoring timeout (&gt;800ms -> classic list)</pre></div></details>
         <details><summary><span class="st"><svg class="i" aria-hidden="true"><use href="#i-link"/></svg>وابستگی‌ها، مالکیت داده و ریسک‌ها</span></summary><div><p class="small" style="margin-bottom:10px">وابستگی‌ها: کاتالوگ پوشش ساختاریافته (مسیر بحرانی)، اتصال استعلام سنهاب، جدول ماهانه شاخص خسارت، سرویس پرچم ویژگی، تأیید حقوقی.</p><div id="t-gov" style="margin-bottom:14px"></div><div id="t-risk"></div></div></details>
         <details><summary><span class="st"><svg class="i" aria-hidden="true"><use href="#i-help"/></svg>پرسش‌های احتمالی طراح و تیم فنی</span></summary><div id="t-qa"></div></details>
       </div>
@@ -914,7 +877,6 @@ const PRODUCTS=[{id:"a",ins:"بیمه آلفا",p:18,cov:["glass","natural"],cl:
 const WEIGHTS={price:[.4,.2,.15,.1,.15],coverage:[.15,.4,.2,.15,.1],claims:[.15,.2,.4,.15,.1],balanced:[.25,.25,.2,.15,.15]};
 const REASONS=["قیمت رقابتی","پوشش‌های مدنظر شما","سابقه خوب پرداخت خسارت","توانگری مالی بالا","در محدوده بودجه شما"],SOL={1:100,2:75,3:50},LABEL={excellent:"تطابق عالی",good:"تطابق خوب",fair:"تطابق متوسط"};
 const state={priority:"coverage",parking:"garage",risks:["glass","natural"],budget:22,payment:"cash"};
-T("t-weights",["اولویت","قیمت","پوشش","خسارت","توانگری","بودجه"],[["کمترین قیمت","۰٫۴۰","۰٫۲۰","۰٫۱۵","۰٫۱۰","۰٫۱۵"],["بیشترین پوشش","۰٫۱۵","۰٫۴۰","۰٫۲۰","۰٫۱۵","۰٫۱۰"],["تجربه خوب خسارت","۰٫۱۵","۰٫۲۰","۰٫۴۰","۰٫۱۵","۰٫۱۰"],["تعادل همه (پیش‌فرض)","۰٫۲۵","۰٫۲۵","۰٫۲۰","۰٫۱۵","۰٫۱۵"]]);
 function recommend(a){const wi=a.payment==="installment",eff=p=>wi&&p.inst?p.p*1.1:p.p,ps=PRODUCTS.map(eff),mn=Math.min(...ps),mx=Math.max(...ps),w=WEIGHTS[a.priority];
  return PRODUCTS.map(p=>{const price=eff(p),noI=wi&&!p.inst,miss=a.risks.filter(r=>!p.cov.includes(r)),gap=a.parking==="street"&&!p.cov.includes("theft");
   const sp=mx===mn?100:100*(mx-price)/(mx-mn);let sc=a.risks.length?100*(a.risks.length-miss.length)/a.risks.length:70;if(gap)sc=Math.max(0,sc-20);
