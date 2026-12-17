@@ -324,8 +324,8 @@ summary .st{display:inline-flex;align-items:center;gap:12px}summary .st .i{width
       <h1>ده‌ها گزینه بیمه بدنه، و هیچ راهی برای فهمیدن اینکه کدام برای من مناسب است</h1>
       <p class="lead muted prose">۶۰٪ خریداران یکی از سه گزینه ارزان‌تر را برمی‌داشتند و یک‌پنجم آن‌ها موقع خسارت می‌فهمیدند پوشش کافی نداشته‌اند. یک پرسشنامه پنج‌سؤالی طراحی کردم که این فهرست را با دلیل، برای هر کاربر مرتب می‌کند.</p>
       <div class="cta-row">
-        <a class="cta" href="#solution"><svg class="i" aria-hidden="true"><use href="#i-sparkle"/></svg>پیشنهادگر را امتحان کنید</a>
-        <a class="cta-ghost" href="https://bimehsanj-chi.vercel.app/" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-eye"/></svg>پروتوتایپ تعاملی</a>
+        <a class="cta" href="https://bimehsanj-chi.vercel.app/" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-sparkle"/></svg>مشاهده پروتوتایپ تعاملی</a>
+        <a class="cta-ghost" href="#design"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>وایرفریم و سند PRD</a>
       </div>
     </div>
     <figure aria-label="هجده کارت قیمت که یکی از آن‌ها با امتیاز تطابق مهر خورده است">
@@ -587,57 +587,7 @@ summary .st{display:inline-flex;align-items:center;gap:12px}summary .st .i{width
     <p class="chap-n" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-bulb"/></svg>۵</p>
     <h2 id="solution-t">پنج سؤال به‌جای یک فهرست گیج‌کننده</h2>
     <div class="body">
-      <p class="lead prose">پاسخ‌ها را عوض کنید تا ببینید فهرست چطور دوباره مرتب می‌شود. مثلاً حالت قسطی را انتخاب کنید.</p>
-      <div class="rec">
-        <form class="panel" onsubmit="return false">
-          <p class="auto"><svg class="ico" style="margin-top:2px" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg><span><b>از استعلام شما:</b> پژو ۲۰۷، مدل ۱۴۰۲، شخصی، ۳۰٪ تخفیف عدم خسارت. این‌ها دوباره پرسیده نمی‌شوند.</span></p>
-          <span class="step">گام ۱ از ۳ · اولویت</span>
-          <fieldset><legend>برای شما کدام مهم‌تر است؟</legend>
-            <div class="opts" role="radiogroup" aria-label="اولویت" data-key="priority">
-              <button type="button" class="opt" role="radio" data-v="price"><svg class="i" aria-hidden="true"><use href="#i-tag"/></svg>کمترین قیمت</button>
-              <button type="button" class="opt" role="radio" data-v="coverage"><svg class="i" aria-hidden="true"><use href="#i-umbrella"/></svg>بیشترین پوشش</button>
-              <button type="button" class="opt" role="radio" data-v="claims"><svg class="i" aria-hidden="true"><use href="#i-wrench"/></svg>تجربه خوب خسارت</button>
-              <button type="button" class="opt" role="radio" data-v="balanced"><svg class="i" aria-hidden="true"><use href="#i-scale"/></svg>تعادل همه</button>
-            </div>
-            <p class="hint" style="margin-top:8px">«تجربه خوب خسارت» یعنی سرعت پرداخت و رضایت مشتریان از شرکت.</p>
-          </fieldset>
-          <span class="step">گام ۲ از ۳ · ریسک‌ها</span>
-          <fieldset><legend>خودرو شب‌ها معمولاً کجا پارک می‌شود؟</legend>
-            <div class="opts" role="radiogroup" aria-label="محل پارک" data-key="parking">
-              <button type="button" class="opt" role="radio" data-v="garage"><svg class="i" aria-hidden="true"><use href="#i-home"/></svg>پارکینگ بسته</button>
-              <button type="button" class="opt" role="radio" data-v="street"><svg class="i" aria-hidden="true"><use href="#i-road"/></svg>کوچه یا خیابان</button>
-            </div>
-          </fieldset>
-          <fieldset><legend>کدام پوشش‌های اضافی برایتان مهم است؟</legend>
-            <p class="hint">چند گزینه را می‌توانید انتخاب کنید</p>
-            <div class="opts" id="risks">
-              <button type="button" class="opt" data-v="glass"><svg class="i" aria-hidden="true"><use href="#i-glass"/></svg>شکست شیشه</button>
-              <button type="button" class="opt" data-v="theft"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg>سرقت درجای قطعات</button>
-              <button type="button" class="opt" data-v="natural"><svg class="i" aria-hidden="true"><use href="#i-storm"/></svg>سیل، زلزله و طوفان</button>
-              <button type="button" class="opt" data-v="fluctuation"><svg class="i" aria-hidden="true"><use href="#i-pulse"/></svg>نوسان قیمت خودرو</button>
-              <button type="button" class="opt" data-v="acid"><svg class="i" aria-hidden="true"><use href="#i-drop"/></svg>پاشیدن رنگ و اسید</button>
-            </div>
-            <p class="err" id="risk-err" role="alert" hidden>دست‌کم یک پوشش باید انتخاب شده باشد.</p>
-            <p class="hint" style="margin-top:8px"><b>سرقت درجا:</b> سرقت قطعات و لوازم از روی خودرو. <b>نوسان قیمت:</b> جبران خسارت با ارزش روز خودرو، نه ارزش زمان خرید بیمه.</p>
-          </fieldset>
-          <span class="step">گام ۳ از ۳ · بودجه و پرداخت</span>
-          <fieldset><legend>حداکثر چقدر برای کل حق بیمه هزینه می‌کنید؟</legend>
-            <div class="range"><input type="range" id="budget" min="14" max="30" step="1" value="22" aria-label="سقف بودجه به میلیون تومان"><output id="budget-out" class="num"></output></div>
-          </fieldset>
-          <fieldset><legend>ترجیح می‌دهید چطور پرداخت کنید؟</legend>
-            <div class="opts" role="radiogroup" aria-label="نحوه پرداخت" data-key="payment">
-              <button type="button" class="opt" role="radio" data-v="cash"><svg class="i" aria-hidden="true"><use href="#i-cash"/></svg>نقدی</button>
-              <button type="button" class="opt" role="radio" data-v="installment"><svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg>قسطی (۴ قسط)</button>
-            </div>
-            <p class="hint" style="margin-top:8px">معمولاً قیمت نقدی حدود ۱۰٪ کمتر از قسطی است و همه شرکت‌ها خرید قسطی ندارند.</p>
-          </fieldset>
-        </form>
-        <div aria-live="polite">
-          <ol class="results" id="results"></ol>
-          <p class="small muted prose" style="margin-top:20px">کارمزد شرکت‌ها در هیچ جزئی حضور ندارد و هر کارت یک نکته منفی هم نشان می‌دهد. شرکت‌ها و قیمت‌ها فرضی‌اند.</p>
-        </div>
-      </div>
-      <div class="stack" style="margin-top:56px">
+      <div class="stack">
         <div class="sub">
           <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-route"/></svg></span>جریان کاربر</h3>
           <div class="uflow-wrap" dir="ltr">
@@ -970,33 +920,6 @@ function renderPrio(m){const el=$("prio-panel");$("prio-note").textContent=NOTES
  el.innerHTML=`<ol class="rank">${rows.map(({f,v},i)=>`<li class="${f.mvp?"mvp":""}"><span class="num muted">${fa(i+1)}</span><span class="name">${f.n}${f.mvp?'<span class="badge">MVP</span>':""}</span><span class="bar" aria-hidden="true"><i style="width:${v/max*100}%"></i></span><span class="num val">${fa(v,m==="rice"?1:2)}</span></li>`).join("")}</ol>`;}
 document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-selected",x===b?"true":"false"));renderPrio(b.dataset.mode);});
 renderPrio("rice");
-
-const RISK={glass:"شکست شیشه",theft:"سرقت درجای قطعات",natural:"سیل، زلزله و طوفان",fluctuation:"نوسان قیمت",acid:"پاشیدن رنگ و اسید"};
-const PRODUCTS=[{id:"a",ins:"بیمه آلفا",p:18,cov:["glass","natural"],cl:62,s:1,inst:true},{id:"b",ins:"بیمه بتا",p:21,cov:["glass","natural","fluctuation","acid"],cl:80,s:1,inst:true},{id:"c",ins:"بیمه گاما",p:24,cov:["glass","natural","fluctuation","theft"],cl:88,s:1,inst:false},{id:"d",ins:"بیمه دلتا",p:16,cov:["glass"],cl:55,s:3,inst:true},{id:"e",ins:"بیمه سیگما",p:22.5,cov:["natural","fluctuation","theft","acid"],cl:74,s:2,inst:true}];
-const WEIGHTS={price:[.4,.2,.15,.1,.15],coverage:[.15,.4,.2,.15,.1],claims:[.15,.2,.4,.15,.1],balanced:[.25,.25,.2,.15,.15]};
-const REASONS=["قیمت رقابتی","پوشش‌های مدنظر شما","سابقه خوب پرداخت خسارت","توانگری مالی بالا","در محدوده بودجه شما"],SOL={1:100,2:75,3:50},LABEL={excellent:"تطابق عالی",good:"تطابق خوب",fair:"تطابق متوسط"};
-const state={priority:"coverage",parking:"garage",risks:["glass","natural"],budget:22,payment:"cash"};
-function recommend(a){const wi=a.payment==="installment",eff=p=>wi&&p.inst?p.p*1.1:p.p,ps=PRODUCTS.map(eff),mn=Math.min(...ps),mx=Math.max(...ps),w=WEIGHTS[a.priority];
- return PRODUCTS.map(p=>{const price=eff(p),noI=wi&&!p.inst,miss=a.risks.filter(r=>!p.cov.includes(r)),gap=a.parking==="street"&&!p.cov.includes("theft");
-  const sp=mx===mn?100:100*(mx-price)/(mx-mn);let sc=a.risks.length?100*(a.risks.length-miss.length)/a.risks.length:70;if(gap)sc=Math.max(0,sc-20);
-  const sb=noI?0:price<=a.budget?100:Math.max(0,100-100*(price-a.budget)/(a.budget*.3));
-  const parts=[sp,sc,p.cl,SOL[p.s],sb].map((v,i)=>v*w[i]),score=Math.round(parts.reduce((s,v)=>s+v,0));
-  const reasons=parts.map((v,i)=>[v,i]).sort((x,y)=>y[0]-x[0]).slice(0,2).map(z=>REASONS[z[1]]);
-  const caveat=noI?"خرید قسطی ندارد؛ فقط نقدی":gap?"برای پارک در خیابان، سرقت درجا را پوشش نمی‌دهد":miss.length?"پوشش نمی‌دهد: "+miss.map(r=>RISK[r]).join("، "):price>a.budget?"بالاتر از بودجه شما":p.s>1?"توانگری مالی سطح "+fa(p.s):"قیمت بالاتر از میانگین گزینه‌ها";
-  return{p,price,score,label:score>=85?"excellent":score>=70?"good":"fair",reasons,caveat,showInst:wi&&p.inst};}).sort((x,y)=>y.score-x.score||x.price-y.price);}
-const list=$("results"),money=v=>fa(v,v%1?1:0);
-const OK='<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 5-5.5"/></svg>',WARN='<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 2.8 19.5h18.4L12 3.5z"/><path d="M12 10v4.5"/><path d="M12 17.3v.01"/></svg>';
-function cardHTML(r,best){const pl=r.showInst?`۴ قسط × ${fa(r.price/4,1)} میلیون (جمع ${fa(r.price,1)})`:`${money(r.p.p)} میلیون تومان نقدی`;
- return `<div class="card-top"><div><p class="ins">${r.p.ins}${best?'<span class="bestnote">بهترین تطابق برای پاسخ‌های شما</span>':""}</p><p class="price num">${pl}</p></div><div class="seal ${r.label}"><span class="num">${fa(r.score)}٪</span></div></div><p class="lab">${LABEL[r.label]}</p><ul>${r.reasons.map(t=>`<li class="ok">${OK}<span>${t}</span></li>`).join("")}<li class="cav">${WARN}<span><span class="sr">نکته منفی: </span>${r.caveat}</span></li></ul>`;}
-function renderResults(){const res=recommend(state),first=new Map([...list.children].map(el=>[el.dataset.id,el.getBoundingClientRect().top]));
- res.forEach((r,i)=>{let li=list.querySelector(`[data-id="${r.p.id}"]`);if(!li){li=document.createElement("li");li.dataset.id=r.p.id;li.className="card";}li.classList.toggle("best",i===0);li.innerHTML=cardHTML(r,i===0);list.appendChild(li);});
- if(!reduce&&first.size)[...list.children].forEach(el=>{const dy=first.get(el.dataset.id)-el.getBoundingClientRect().top;if(dy)el.animate([{transform:`translateY(${dy}px)`},{transform:"none"}],{duration:380,easing:"cubic-bezier(.2,.8,.2,1)"});});
- $("budget-out").textContent=fa(state.budget)+" میلیون";}
-function sync(){document.querySelectorAll("[data-key]").forEach(g=>g.querySelectorAll(".opt").forEach(b=>b.setAttribute("aria-checked",b.dataset.v===state[g.dataset.key]?"true":"false")));document.querySelectorAll("#risks .opt").forEach(b=>b.setAttribute("aria-pressed",state.risks.includes(b.dataset.v)?"true":"false"));}
-document.querySelectorAll("[data-key]").forEach(g=>g.onclick=e=>{const b=e.target.closest(".opt");if(!b)return;state[g.dataset.key]=b.dataset.v;sync();renderResults();});
-$("risks").onclick=e=>{const b=e.target.closest(".opt");if(!b)return;const v=b.dataset.v,has=state.risks.includes(v);if(has&&state.risks.length===1){$("risk-err").hidden=false;return;}$("risk-err").hidden=true;state.risks=has?state.risks.filter(x=>x!==v):[...state.risks,v];sync();renderResults();};
-$("budget").oninput=e=>{state.budget=+e.target.value;renderResults();};
-sync();renderResults();
 
 T("t-okr",["نتیجه کلیدی","پایه","هدف فصل"],[["نرخ تبدیل استعلام به خرید بدنه","۴٫۰٪","۴٫۴۸٪"],["نرخ تکمیل ویزارد","جدید","۶۵٪"],["سهم تماس‌های مشاوره انتخاب","۳۵٪","۳۰٪"],["میانه زمان تصمیم","۶ دقیقه","۵٫۱ دقیقه"]]);
 T("t-stories",["#","داستان","معیار پذیرش"],[["US0","با پلاک و کد ملی قیمت بگیرم","پس از استعلام، مشخصات و تخفیف از سنهاب پر می‌شود و دوباره پرسیده نمی‌شود"],["US0b","اگر استعلام اشتباه بود، دستی اصلاح کنم","با «اطلاعات اشتباه است؟» فرم ورود دستی با مقادیر فعلی باز می‌شود"],["US1","با چند سؤال ساده پیشنهاد بگیرم","با زدن بنر، گام ۱ با نوار «۱ از ۳» باز می‌شود"],["US2","از ویزارد رد شوم","با «رد شدن» به گام بعد می‌روم و پاسخ «بی‌پاسخ» ثبت می‌شود"],["US3","بدانم چرا گزینه‌ای پیشنهاد شده","هر کارت دو دلیل مثبت و یک نکته منفی دارد"],["US4","قیمت قسطی را ببینم","در حالت قسطی، کارت «۴ قسط × مبلغ» و جمع کل را نشان می‌دهد"],["US5","معنی پوشش‌ها را بدانم","توضیح یک‌خطی هر پوشش کنار سؤال نمایش داده می‌شود"],["US6","اگر گزینه کاملی نبود، بدانم","نزدیک‌ترین گزینه‌ها، پوشش جاافتاده و پیوند کارشناس نمایش داده می‌شود"]]);
