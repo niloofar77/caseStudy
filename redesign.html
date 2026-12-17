@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#06203F">
+<title>کیس‌استادی - دستیار انتخاب بیمه بدنه | نیلوفر موسوی</title>
+<meta name="author" content="نیلوفر موسوی">
+<meta name="description" content="چطور انتخاب بیمه بدنه را برای کاربران بیمه‌بازار ساده، سریع و مطمئن کردیم.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..800&display=swap" rel="stylesheet">
+<style>
+:root{
+--paper:#F4F7FB;--sheet:#fff;--tint:#F7FAFD;--ink:#0B1B2E;--muted:#4E5F76;
+--navy:#0B4A85;--navy-2:#093D6E;--navysoft:#E6F0FA;--deep:#06203F;
+--seal:#0B6E4F;--seal-2:#12A071;--sealsoft:#DFF3EA;--caution:#8A5300;--cautionsoft:#FCF0D9;--danger:#B42318;
+--line:#D9E2EC;--line-2:#E8EEF4;--mist:#EAF0F6;
+--sans:"Vazirmatn",Tahoma,sans-serif;
+--sh-1:0 1px 2px rgba(11,27,46,.05),0 1px 3px rgba(11,27,46,.06);
+--sh-2:0 12px 32px -12px rgba(11,27,46,.18),0 2px 6px -2px rgba(11,27,46,.06);
+--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.9;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,h4{font-family:var(--sans);font-weight:800;margin:0;text-wrap:balance}h3{font-size:1.3rem;line-height:1.6;font-weight:700}
+p{margin:0}a{color:inherit}button{font:inherit}button,summary,.cta,nav.chapters a{cursor:pointer}
+::selection{background:#CFE3F7}
+:focus-visible{outline:3px solid #3A8EDB;outline-offset:3px;border-radius:8px}
+.num{font-variant-numeric:tabular-nums}.muted{color:var(--muted)}.prose{max-width:68ch}.lead{font-size:1.12rem;line-height:2}.small{font-size:.875rem}.note{font-size:.8rem;color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;top:-60px;right:16px;z-index:70;background:var(--navy);color:#fff;padding:10px 16px;border-radius:10px;text-decoration:none}.skip:focus{top:12px}
+.ico{width:18px;height:18px;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-top:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.progress{position:fixed;top:0;right:0;left:0;height:3px;z-index:60;pointer-events:none}.progress i{display:block;height:100%;background:linear-gradient(270deg,var(--seal-2),#3A8EDB);transform-origin:100% 50%;transform:scaleX(0)}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .6s var(--ease),transform .6s var(--ease)}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}}
+
+/* surfaces */
+.tbl,details,.ledger,.fish-wrap,.biz div,.chain li,.jobs div,.persona,.insight,.swot div,#prio-panel,.panelbox,.panel,.card,.calc,.list,.dec div,.weeks li,.phases li,footer,.tldr-grid div,.role,.cmp div{background:var(--sheet);border:1px solid var(--line);box-shadow:var(--sh-1)}
+.cmp .tbl,.cmp div div{box-shadow:none}
+
+/* hero */
+.hero{position:relative;margin:0;padding:28px max(20px,calc((100% - 1140px) / 2)) 132px;color:#fff;overflow:hidden;border-radius:0 0 32px 32px;
+background:radial-gradient(900px 480px at 90% -10%,rgba(58,142,219,.38),transparent 60%),radial-gradient(700px 420px at 0% 115%,rgba(18,160,113,.30),transparent 60%),linear-gradient(160deg,#06203F 0%,#0A3563 100%)}
+@media(min-width:768px){.hero{padding-top:40px;padding-bottom:156px}}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:radial-gradient(ellipse at 30% 40%,#000 0,transparent 70%);mask-image:radial-gradient(ellipse at 30% 40%,#000 0,transparent 70%);pointer-events:none}
+.hero>*{position:relative}
+.hero .muted{color:#C9D6E6}
+.meta{display:flex;flex-wrap:wrap;gap:8px;font-size:.8rem;margin:0;color:#B9C8DA}
+.meta div{display:flex;gap:6px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);padding:5px 14px;border-radius:999px;backdrop-filter:blur(6px)}
+.meta dd{margin:0;color:#fff;font-weight:600}
+.hero-grid{display:grid;gap:44px;margin-top:44px;align-items:center}@media(min-width:1024px){.hero-grid{grid-template-columns:1.1fr 1fr;gap:64px}}
+.hero h1{font-size:clamp(2rem,4.4vw,3.5rem);line-height:1.38;font-weight:800;color:#fff}
+.hero .lead{margin-top:22px}
+.eyebrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:18px;font-size:.92rem;font-weight:600;color:#C9D6E6}
+.eyebrow b{background:var(--seal-2);color:#fff;font-weight:800;padding:4px 14px;border-radius:999px;font-size:.85rem}
+.cta{display:inline-flex;align-items:center;gap:10px;min-height:52px;margin-top:32px;background:#fff;color:var(--deep);text-decoration:none;padding:12px 28px;border-radius:999px;font-weight:700;box-shadow:0 10px 30px -10px rgba(0,0,0,.45);transition:transform .2s var(--ease),box-shadow .2s var(--ease),background .2s}
+.cta::after{content:"←";font-weight:700;transition:transform .2s var(--ease)}
+.cta:hover{background:#EAF3FC;transform:translateY(-2px);box-shadow:0 16px 36px -12px rgba(0,0,0,.5)}.cta:hover::after{transform:translateX(-4px)}
+.hero figure{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:22px;padding:30px 22px 18px;backdrop-filter:blur(10px);box-shadow:0 40px 80px -30px rgba(0,0,0,.55)}
+.tags{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}@media(min-width:640px){.tags{grid-template-columns:repeat(6,1fr)}}@media(min-width:1024px) and (max-width:1279px){.tags{grid-template-columns:repeat(3,1fr)}}
+.tag{position:relative;background:rgba(255,255,255,.92);border:1px solid transparent;border-radius:10px;padding:12px 6px 10px;text-align:center;color:var(--muted);opacity:.9;transition:opacity .2s}
+.tag span{display:block;font-size:.95rem;font-weight:600;color:var(--ink)}.tag small{font-size:11px;display:block}
+.tag.pick{opacity:1;background:#fff;border-color:var(--seal-2);box-shadow:0 0 0 4px rgba(18,160,113,.4),0 12px 24px -8px rgba(0,0,0,.4);transform:translateY(-4px)}
+.stamp{position:absolute;left:-14px;top:-22px;width:58px;height:58px;border-radius:50%;border:3px double var(--seal);background:var(--sealsoft);color:var(--seal);display:grid;place-items:center;font-weight:800;font-size:.95rem;transform:rotate(-12deg);box-shadow:0 6px 14px -4px rgba(0,0,0,.35)}
+figure{margin:0}figcaption{margin-top:16px;font-size:.85rem;color:var(--muted)}.hero figcaption{color:#B9C8DA}
+
+/* summary */
+.tldr{position:relative;z-index:2;max-width:1180px;margin:-96px auto 80px;padding:0 20px}
+.tldr-grid{display:grid;gap:14px;margin:0}@media(min-width:768px){.tldr-grid{grid-template-columns:repeat(2,1fr)}}@media(min-width:1100px){.tldr-grid{grid-template-columns:repeat(4,1fr)}}
+.tldr-grid div{border-radius:18px;padding:20px 22px;box-shadow:var(--sh-2)}
+.tldr-grid dt{display:flex;align-items:center;gap:8px;font-size:.8rem;color:var(--navy);font-weight:700;margin-bottom:8px}
+.tldr-grid dt::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.tldr-grid dd{margin:0;font-size:.93rem;line-height:1.9}
+.tldr-grid div:nth-child(3){background:linear-gradient(155deg,#0E7A57,#095A40);border-color:transparent;color:#fff}.tldr-grid div:nth-child(3) dt{color:#C8F0DE}
+.role{margin-top:14px;border-radius:18px;padding:20px 24px}.role b{color:var(--navy);font-size:1.05rem}
+.role ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:4px 36px;font-size:.92rem}@media(min-width:768px){.role ul{grid-template-columns:1fr 1fr}}
+.role li{position:relative;padding-right:24px}.role li::before{content:"";position:absolute;right:2px;top:.8em;width:11px;height:6px;border-left:2px solid var(--seal);border-bottom:2px solid var(--seal);transform:translateY(-60%) rotate(-45deg)}
+
+/* layout + chapter nav */
+.layout{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;padding-bottom:96px}main{min-width:0}@media(min-width:1024px){.layout{grid-template-columns:200px minmax(0,1fr);gap:64px}}
+nav.chapters{position:sticky;top:0;z-index:20;margin:0 -20px;padding:10px 20px;background:rgba(244,247,251,.86);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line-2)}
+@media(min-width:1024px){nav.chapters{top:28px;margin:0;padding:10px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--sh-1);height:fit-content}}
+nav.chapters ol{list-style:none;margin:0;padding:0;display:flex;gap:6px;overflow-x:auto;font-size:.875rem;scrollbar-width:none}nav.chapters ol::-webkit-scrollbar{display:none}
+@media(min-width:1024px){nav.chapters ol{flex-direction:column;gap:2px;overflow:visible}}
+nav.chapters li{flex-shrink:0}
+nav.chapters a{display:flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;color:var(--muted);padding:6px 10px 6px 16px;border-radius:999px;white-space:nowrap;transition:background .2s,color .2s}
+@media(min-width:1024px){nav.chapters a{border-radius:12px;padding:6px 10px}}
+nav.chapters a .num{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:8px;background:var(--mist);font-size:.78rem;font-weight:700;transition:background .2s,color .2s}
+nav.chapters a:hover{background:var(--tint);color:var(--ink)}
+nav.chapters a[aria-current="true"]{background:var(--navysoft);color:var(--navy);font-weight:700}
+nav.chapters a[aria-current="true"] .num{background:var(--navy);color:#fff}
+
+/* sections */
+section{scroll-margin-top:88px;padding-top:64px;margin-top:72px;border-top:1px solid var(--line)}section:first-child{border:0;padding-top:0;margin-top:0}
+.chap-n{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;line-height:1;font-weight:700;color:var(--navy);background:var(--navysoft);padding:8px 14px;border-radius:999px}
+.chap-n::before{content:"فصل"}
+section h2{font-size:clamp(1.75rem,3.2vw,2.5rem);line-height:1.45;font-weight:800;margin-top:16px;max-width:24ch}
+.body{margin-top:32px}.stack>*+*{margin-top:64px}.sub>*+*{margin-top:18px}
+.two{display:grid;gap:40px}@media(min-width:768px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}.two>*,.cmp>*,.three>*,.insights>*,.swot>*{min-width:0}.three{display:grid;gap:18px}@media(min-width:768px){.three{grid-template-columns:repeat(3,1fr)}}
+
+/* tables */
+.tbl{overflow-x:auto;border-radius:16px}table{border-collapse:collapse;width:100%;font-size:.875rem;min-width:560px}
+th,td{padding:13px 16px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line-2)}
+th{font-weight:700;font-size:.8rem;background:#F1F5FA;color:var(--ink);white-space:nowrap;border-bottom-color:var(--line)}
+tbody tr td{transition:background .15s}tbody tr:hover td{background:var(--tint)}tbody tr:last-child td{border-bottom:0}
+tr.hl td,tbody tr.hl:hover td{background:var(--sealsoft)}
+.cpm td:nth-child(4),.cpm th:nth-child(4){background:var(--sealsoft)!important;color:var(--seal);font-weight:700}.cpm tbody tr:last-child td{font-weight:800;border-top:2px solid var(--line)}.cpm td:not(:first-child),.cpm th:not(:first-child){text-align:center}
+
+/* accordions */
+details{border-radius:16px;transition:border-color .2s,box-shadow .2s}details+details{margin-top:10px}
+details[open]{border-color:#B7CDE4;box-shadow:var(--sh-2)}
+summary{min-height:56px;padding:14px 22px;font-weight:600;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;border-radius:16px;transition:background .15s,color .15s}
+summary:hover{background:var(--tint)}summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:9px;height:9px;border-left:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(-45deg) translateY(-2px);transition:transform .25s var(--ease);flex-shrink:0}
+details[open] summary::after{transform:rotate(135deg);border-color:var(--navy)}details[open] summary{color:var(--navy)}
+details>div{padding:4px 22px 22px}details ol,details ul{margin:0;padding-right:20px}
+pre{direction:ltr;text-align:left;background:#0B1B2E;color:#DCE6F3;border-radius:12px;padding:20px;font-size:.8rem;overflow-x:auto;line-height:1.75}
+
+/* problem */
+.ledger{margin:0;border-radius:18px;padding:6px 24px}.ledger div{display:flex;gap:20px;align-items:center;padding:16px 0}.ledger div+div{border-top:1px solid var(--line-2)}
+.ledger dt{width:100px;flex-shrink:0;font-size:2.3rem;line-height:1.2;font-weight:800;background:linear-gradient(160deg,var(--navy),#3A8EDB);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ledger dd{margin:0;color:var(--muted)}
+.sev{display:inline-flex;gap:3px;vertical-align:middle;margin-left:8px}.sev i{width:12px;height:6px;border-radius:3px;background:var(--line)}.sev i.on{background:var(--navy)}
+.fish-wrap{overflow-x:auto;border-radius:18px;padding:20px}.fish-wrap svg{display:block;width:100%;min-width:640px}
+.biz{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));margin:0}.biz div{border-radius:16px;padding:18px 20px}
+.biz dt{font-size:.8rem;color:var(--muted)}.biz dd{margin:4px 0 0;font-size:1.45rem;line-height:1.5;font-weight:800;color:var(--navy)}.biz dd small{display:block;font-size:.75rem;font-weight:500;color:var(--muted)}
+.biz .total{background:linear-gradient(155deg,var(--navy),var(--deep));border-color:transparent;box-shadow:var(--sh-2)}.biz .total dt,.biz .total dd small{color:#C3D3E8}.biz .total dd{color:#fff}
+
+/* problem statement + pains */
+.ps{position:relative;border-radius:20px;padding:28px 28px 24px;background:linear-gradient(155deg,var(--navy),var(--deep));color:#fff;box-shadow:var(--sh-2);overflow:hidden}
+.ps::after{content:"”";position:absolute;left:22px;top:-18px;font-size:9rem;line-height:1;font-weight:800;color:rgba(255,255,255,.08);pointer-events:none}
+.ps .k{display:inline-block;font-size:.75rem;font-weight:700;background:rgba(255,255,255,.14);padding:3px 12px;border-radius:999px}
+.ps blockquote{margin:14px 0 0;font-size:clamp(1.05rem,1.8vw,1.3rem);line-height:2;font-weight:600;max-width:60ch}.ps blockquote b{color:#9EE6C6;font-weight:800}
+.ps dl{display:grid;gap:10px;margin:22px 0 0;padding-top:20px;border-top:1px solid rgba(255,255,255,.16)}@media(min-width:768px){.ps dl{grid-template-columns:repeat(4,1fr);gap:18px}}
+.ps dt{font-size:.75rem;color:#C3D3E8;font-weight:700}.ps dd{margin:2px 0 0;font-size:.875rem;line-height:1.8}
+.pains{display:grid;gap:14px}@media(min-width:640px){.pains{grid-template-columns:1fr 1fr}}@media(min-width:1024px){.pains{grid-template-columns:repeat(3,1fr)}}
+.pain{display:flex;flex-direction:column;background:var(--sheet);border:1px solid var(--line);box-shadow:var(--sh-1);border-radius:16px;padding:20px 22px;transition:box-shadow .25s var(--ease),border-color .25s}.pain:hover{box-shadow:var(--sh-2);border-color:#C6D6E7}
+.pain .pn{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:10px;background:#FBE3E0;color:var(--danger);font-weight:800;font-size:.9rem;margin-bottom:12px}
+.pain h4{font-size:1rem;line-height:1.7;font-weight:700}
+.pain q{display:block;margin-top:10px;padding-right:12px;border-right:3px solid var(--line);font-size:.875rem;color:var(--muted);line-height:1.9;quotes:"«" "»"}
+.pain .pm{margin-top:auto;padding-top:14px;display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.75rem;color:var(--muted)}
+.pain .pm span:first-child{background:var(--navysoft);color:var(--navy);font-weight:700;padding:2px 10px;border-radius:999px}
+/* research */
+.chain{list-style:none;margin:0;padding:0;max-width:640px}.chain li{border-radius:14px;padding:14px 18px;position:relative}.chain li+li{margin-top:40px}
+.chain li+li::after{content:"";position:absolute;top:-40px;right:34px;width:2px;height:40px;background:repeating-linear-gradient(to bottom,var(--line) 0 4px,transparent 4px 8px);z-index:-1}
+.chain li+li::before{content:"چرا؟";position:absolute;top:-31px;right:18px;font-size:.72rem;font-weight:700;color:var(--navy);background:var(--navysoft);padding:0 10px;border-radius:999px;height:22px;line-height:22px}
+.chain .k{font-size:.72rem;color:var(--muted);display:block;font-weight:600}
+.chain li.root{background:linear-gradient(155deg,var(--navy),var(--deep));border-color:transparent;color:#fff;font-weight:600;box-shadow:var(--sh-2)}.chain li.root .k{color:#C3D3E8}
+.jobs{display:grid;gap:14px;margin:20px 0 0}.jobs div{border-radius:14px;padding:16px 20px;border-right:4px solid var(--navy)}.jobs dt{font-size:.8rem;color:var(--navy);font-weight:700}.jobs dd{margin:6px 0 0;font-weight:500}
+.persona{position:relative;border-radius:18px;padding:26px 22px 20px;overflow:hidden;transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.persona:hover{transform:translateY(-3px);box-shadow:var(--sh-2)}
+.persona::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--navy)}.persona:nth-child(2)::before{background:#C58A1A}.persona:nth-child(3)::before{background:var(--seal-2)}
+.persona::before{z-index:1}.persona .ph{display:block;width:calc(100% + 44px);max-width:none;height:auto;margin:-26px -22px 18px;aspect-ratio:4/3;object-fit:cover;object-position:center 8%;background:#EAF0F6;border-bottom:1px solid var(--line-2)}
+.who{display:flex;align-items:center;gap:10px;font-weight:700;white-space:nowrap}.who img{width:40px;height:40px;border-radius:10px;flex-shrink:0;border:1px solid var(--line-2);background:#EAF0F6}
+.persona h3{font-size:1.15rem}.persona .age{font-size:.8rem;color:var(--muted)}.persona ul{margin:14px 0;padding-right:18px;font-size:.9rem}.persona .goal{font-size:.875rem;border-top:1px dashed var(--line);padding-top:12px;font-weight:700}
+.insights{display:grid;gap:14px}@media(min-width:768px){.insights{grid-template-columns:1fr 1fr}}
+.insight{border-radius:16px;padding:20px 22px;transition:box-shadow .25s var(--ease),border-color .25s}.insight:hover{box-shadow:var(--sh-2);border-color:#C6D6E7}
+.status{display:inline-block;font-size:.72rem;font-weight:700;padding:3px 12px;border-radius:999px;margin-bottom:10px}.status.yes{background:var(--sealsoft);color:var(--seal)}.status.part{background:var(--cautionsoft);color:var(--caution)}.status.new{background:var(--navysoft);color:var(--navy)}
+.insight h4{font-size:1.02rem;line-height:1.7;font-weight:700}.insight p{font-size:.9rem;color:var(--muted)}
+.insight .so{margin-top:12px;padding:10px 12px;border-radius:10px;background:var(--tint);color:var(--ink);font-size:.85rem}.insight .so b{color:var(--navy)}
+
+/* market */
+.swot{display:grid;gap:14px}@media(min-width:640px){.swot{grid-template-columns:1fr 1fr}}.swot div{border-radius:16px;padding:20px 22px}
+.swot div:nth-child(1){border-top:4px solid var(--seal-2)}.swot div:nth-child(2){border-top:4px solid #C58A1A}.swot div:nth-child(3){border-top:4px solid var(--navy)}.swot div:nth-child(4){border-top:4px solid var(--danger)}
+.swot div:nth-child(1) b{color:var(--seal)}.swot div:nth-child(2) b{color:var(--caution)}.swot div:nth-child(3) b{color:var(--navy)}.swot div:nth-child(4) b{color:var(--danger)}
+.swot b{display:block;margin-bottom:8px}.swot ul{margin:0;padding-right:18px;font-size:.9rem;color:var(--muted)}
+.pestel{display:grid;gap:14px}@media(min-width:640px){.pestel{grid-template-columns:1fr 1fr}}@media(min-width:1024px){.pestel{grid-template-columns:repeat(3,1fr)}}
+.pe{--c:var(--navy);--cs:var(--navysoft);position:relative;display:flex;flex-direction:column;background:var(--sheet);border:1px solid var(--line);box-shadow:var(--sh-1);border-radius:18px;padding:20px 22px;overflow:hidden;transition:box-shadow .25s var(--ease),transform .25s var(--ease)}
+.pe:hover{box-shadow:var(--sh-2);transform:translateY(-3px)}
+.pe::after{content:attr(data-l);position:absolute;left:14px;bottom:-26px;font-size:7rem;line-height:1;font-weight:800;color:var(--cs);pointer-events:none;direction:ltr}
+.pe>*{position:relative;z-index:1}
+.pe-h{display:flex;align-items:center;gap:12px}
+.pe-l{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--c);color:#fff;font-weight:800;font-size:1.25rem;direction:ltr;box-shadow:0 8px 16px -8px var(--c)}
+.pe-h b{display:block;font-size:1rem}.pe-h small{display:block;font-size:.72rem;color:var(--muted);direction:ltr;text-align:right;letter-spacing:.02em}
+.pe-f{margin-top:14px;font-size:.92rem;font-weight:600;line-height:1.8}
+.pe-i{margin-top:auto;padding-top:14px}.pe-i span{display:inline-flex;gap:6px;align-items:baseline;background:var(--cs);color:var(--c);font-size:.8rem;font-weight:700;padding:5px 12px;border-radius:10px;line-height:1.7}
+.pe.c1{--c:#0B4A85;--cs:#E6F0FA}.pe.c2{--c:#8A5300;--cs:#FCF0D9}.pe.c3{--c:#0B6E4F;--cs:#DFF3EA}.pe.c4{--c:#2B6CB0;--cs:#E3EEFB}.pe.c5{--c:#2F7D32;--cs:#E5F4E3}.pe.c6{--c:#6B3FA0;--cs:#EFE8F8}
+.p5{display:grid;gap:14px}
+.p5 .f{position:relative;background:var(--sheet);border:1px solid var(--line);box-shadow:var(--sh-1);border-radius:18px;padding:18px 20px}
+.p5 .f h4{font-size:1rem;font-weight:700;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.p5 .lv{font-size:.72rem;font-weight:700;padding:2px 10px;border-radius:999px;background:var(--cautionsoft);color:var(--caution);white-space:nowrap}.p5 .lv.hi{background:#FBE3E0;color:var(--danger)}
+.p5 .seg{display:flex;gap:4px;margin:10px 0 8px}.p5 .seg i{flex:1;height:7px;border-radius:99px;background:var(--mist)}.p5 .seg i.on{background:var(--caution)}.p5 .hi~.seg i.on,.p5 .f.hi .seg i.on{background:var(--danger)}
+.p5 .f p{font-size:.85rem;color:var(--muted)}.p5 .f .so{margin-top:10px;padding:8px 12px;border-radius:10px;background:var(--tint);color:var(--ink);font-size:.8rem}.p5 .f .so b{color:var(--navy)}
+.p5 .f.core{background:linear-gradient(155deg,var(--navy),var(--deep));border-color:transparent;color:#fff;box-shadow:var(--sh-2)}.p5 .core p{color:#C3D3E8}.p5 .core .seg i{background:rgba(255,255,255,.18)}.p5 .core .so{background:rgba(255,255,255,.1);color:#fff}.p5 .core .so b{color:#9EE6C6}
+.p5 .sum{display:flex;flex-direction:column;justify-content:center;border-radius:18px;padding:18px 20px;border:1px dashed #B7CDE4;background:var(--tint)}
+.p5 .sum .t{font-size:.78rem;color:var(--muted);font-weight:700}.p5 .sum .tip{color:var(--ink);font-size:.875rem;font-weight:600;margin-top:4px}.p5 .sum .v{margin-top:2px;font-size:2rem;font-weight:800;color:var(--navy);line-height:1.4}.p5 .sum .v small{font-size:.85rem;color:var(--muted);font-weight:600}.p5 .sum p{font-size:.8rem;color:var(--muted);margin-top:6px}
+@media(min-width:900px){
+.p5{grid-template-columns:1fr 1.15fr 1fr;grid-template-areas:"sum new ." "buy riv sup" ". sub tip";gap:28px}
+.p5 .a-new{grid-area:new}.p5 .a-buy{grid-area:buy}.p5 .a-riv{grid-area:riv}.p5 .a-sup{grid-area:sup}.p5 .a-sub{grid-area:sub}.p5 .a-sum{grid-area:sum}.p5 .a-tip{grid-area:tip}
+.p5 .f:not(.core)::after{position:absolute;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;font-size:.8rem;font-weight:800;box-shadow:0 0 0 4px var(--paper)}
+.p5 .a-new::after{content:"↓";left:50%;bottom:-26px;transform:translateX(-50%)}
+.p5 .a-sub::after{content:"↑";left:50%;top:-26px;transform:translateX(-50%)}
+.p5 .a-buy::after{content:"←";left:-26px;top:50%;transform:translateY(-50%)}
+.p5 .a-sup::after{content:"→";right:-26px;top:50%;transform:translateY(-50%)}
+.p5 .a-riv{align-self:center}}.meter{height:8px;background:var(--mist);border-radius:99px;overflow:hidden}.meter i{display:block;height:8px;background:var(--navy);border-radius:99px}
+
+/* priorities */
+.tabs{display:inline-flex;flex-wrap:wrap;gap:2px;margin-top:32px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px;box-shadow:var(--sh-1)}
+.tabs button{border:0;background:none;color:var(--muted);min-height:44px;padding:6px 20px;border-radius:999px;font-size:.875rem;font-weight:600;cursor:pointer;transition:background .2s,color .2s}
+.tabs button:hover{color:var(--ink);background:var(--tint)}.tabs button[aria-selected="true"]{background:var(--navy);color:#fff}
+#prio-panel,.panelbox{margin-top:22px;border-radius:18px;padding:8px 22px}
+.rank{list-style:none;margin:0;padding:0}.rank li{display:grid;grid-template-columns:2rem minmax(0,1fr) 4rem;gap:12px;align-items:center;padding:13px 0}.rank li+li{border-top:1px solid var(--line-2)}
+@media(min-width:768px){.rank li{grid-template-columns:2rem 16rem minmax(0,1fr) 4rem}}.rank .bar{display:none;height:10px;border-radius:99px;background:var(--mist)}@media(min-width:768px){.rank .bar{display:block}}
+.rank .bar i{display:block;height:10px;border-radius:99px;background:#B4C3D6;transition:width .5s var(--ease)}.rank .mvp .bar i{background:linear-gradient(270deg,var(--navy),#3A8EDB)}.rank .mvp .name{color:var(--navy);font-weight:700}
+.rank .after .bar i{background:linear-gradient(270deg,var(--seal),var(--seal-2))}.rank .after .name{color:var(--seal);font-weight:700}.rank .val{text-align:left;font-weight:700}
+.badge{margin-right:8px;font-size:.72rem;background:var(--sealsoft);color:var(--seal);padding:2px 10px;border-radius:999px;font-weight:700}
+.matrix-wrap{overflow-x:auto;padding:12px 0}.matrix-wrap svg{width:100%;min-width:480px;display:block}
+
+/* solution */
+.cmp{display:grid;gap:14px}@media(min-width:768px){.cmp{grid-template-columns:1fr 1fr}}.cmp>div{border-radius:16px;padding:20px 22px}
+.cmp>div:last-child{border:2px solid var(--navy);background:linear-gradient(180deg,var(--navysoft),#fff 40%)}
+.cmp div div{border:0}.cmp b{display:block;margin-bottom:8px}.cmp ol{margin:0;padding-right:20px;font-size:.9rem}.cmp p{font-size:.8rem;color:var(--muted);margin-top:8px}.cmp .tbl{border:0}
+.rec{display:grid;gap:28px;margin-top:40px;align-items:start}@media(min-width:1024px){.rec{grid-template-columns:minmax(0,23rem) minmax(0,1fr)}}
+.panel{border-radius:20px;padding:0 24px 26px;overflow:hidden;box-shadow:var(--sh-2)}@media(min-width:1024px){.panel{position:sticky;top:28px}}
+.panel::before{content:"پرسشنامه نیازسنجی";display:block;margin:0 -24px 18px;padding:16px 24px;background:linear-gradient(155deg,var(--navy),var(--deep));color:#fff;font-size:.95rem;font-weight:700}
+fieldset{border:0;margin:0;padding:0}fieldset+fieldset{margin-top:22px}legend{font-size:.92rem;font-weight:700;padding:0}
+.step{display:inline-block;font-size:.72rem;color:var(--navy);background:var(--navysoft);padding:3px 12px;border-radius:999px;margin:26px 0 12px;font-weight:700}
+.hint{font-size:.78rem;color:var(--muted);line-height:1.8}.hint b{font-weight:700;color:var(--ink)}
+.auto{display:flex;gap:8px;margin-top:4px;padding:10px 12px;background:var(--sealsoft);border:1px solid #BFE6D4;border-radius:12px;font-size:.8rem;color:#244B3D;line-height:1.8}.auto b{color:var(--seal);font-weight:700}.auto .ico{color:var(--seal)}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.opt{min-height:44px;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:8px 16px;font-size:.86rem;font-weight:500;cursor:pointer;transition:background .15s,color .15s,border-color .15s,box-shadow .15s}
+.opt:hover{border-color:var(--navy);color:var(--navy);background:var(--tint)}
+.opt[aria-checked="true"],.opt[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff;box-shadow:0 4px 12px -4px rgba(11,74,133,.5)}
+.opt:active{transform:scale(.97)}
+.err{margin-top:8px;font-size:.85rem;color:var(--danger);font-weight:600}
+.range{display:flex;align-items:center;gap:16px;margin-top:10px}input[type=range]{accent-color:var(--navy);width:100%;min-height:28px;cursor:pointer}.range output{width:6rem;flex-shrink:0;text-align:left;font-weight:700;color:var(--navy)}
+.results{list-style:none;margin:0;padding:0}
+.card{position:relative;border-radius:18px;padding:22px 22px 18px;margin-bottom:12px;transition:box-shadow .25s var(--ease),border-color .25s}.card:hover{box-shadow:var(--sh-2)}
+.card.best{border-color:var(--navy);box-shadow:0 0 0 1px var(--navy),var(--sh-2);background:linear-gradient(180deg,#F3F8FD,#fff 55%)}
+.card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}.card .ins{font-weight:800;font-size:1.08rem}
+.card .bestnote{display:inline-block;margin-right:8px;font-size:.72rem;font-weight:700;color:#fff;background:var(--navy);padding:2px 10px;border-radius:999px;vertical-align:middle}.card .price{margin-top:4px;font-size:.875rem;color:var(--muted)}
+.seal{width:72px;height:72px;flex-shrink:0;border-radius:50%;border:4px double;display:grid;place-items:center;transform:rotate(-8deg);font-size:1.1rem;font-weight:800;line-height:1}
+.seal.excellent{border-color:var(--seal);color:var(--seal);background:var(--sealsoft)}.seal.good{border-color:var(--navy);color:var(--navy);background:var(--navysoft)}.seal.fair{border-color:var(--caution);color:var(--caution);background:var(--cautionsoft)}
+.lab{font-size:.75rem;color:var(--muted);font-weight:600}.card ul{list-style:none;margin:12px 0 0;padding:12px 0 0;font-size:.875rem;border-top:1px dashed var(--line)}.card li{display:flex;gap:8px}.card .ok{color:var(--seal)}.card .ok span{color:var(--ink)}.card .cav{color:var(--caution);font-weight:600}
+.flow{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:12px 0;align-items:center}.flow li{display:flex;align-items:center;font-size:.85rem}
+.flow li span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-weight:500;box-shadow:var(--sh-1)}
+.flow li.key span{background:var(--navy);border-color:var(--navy);color:#fff}.flow li.zero span{border-style:dashed;box-shadow:none;background:var(--tint)}
+.flow li+li::before{content:"";width:22px;height:2px;background:var(--line);margin:0 2px}
+
+/* design */
+.phones{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.phone{background:#fff;border:7px solid #0B1B2E;border-radius:32px;padding:14px 12px 18px;min-height:360px;font-size:.72rem;line-height:1.8;box-shadow:0 24px 40px -24px rgba(11,27,46,.45);transition:transform .25s var(--ease)}
+.phone:hover{transform:translateY(-4px)}
+.phone .bar{height:5px;width:46px;background:var(--line);border-radius:99px;margin:0 auto 14px}.phone .ttl{font-weight:700;margin-bottom:10px;font-size:.8rem}
+.wf{border:1px dashed #AFC0D4;border-radius:8px;padding:7px 9px;margin-bottom:7px;color:var(--muted)}.wf b{color:var(--ink)}
+.wf.solid{border-style:solid;border-color:var(--navy);color:var(--navy);background:var(--navysoft)}.wf.solid b{color:var(--navy)}.wf.fill{background:var(--mist);border-color:var(--mist);color:var(--ink)}
+.wf.btn{background:var(--navy);border-color:var(--navy);color:#fff;text-align:center;border-radius:999px}
+.wf .r{float:left}
+.ln{height:6px;background:var(--line-2);border-radius:4px;margin:5px 0}.ln.s{width:60%}.chips{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0 8px}.chips i{font-style:normal;border:1px solid var(--line);border-radius:999px;padding:1px 8px}.chips i.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.phone-cap{margin-top:12px;font-size:.85rem;color:var(--muted);text-align:center;font-weight:600}.phone-cap.pm{color:var(--caution)}
+.seg{display:grid;grid-template-columns:repeat(5,1fr);gap:3px}.seg i{height:4px;border-radius:9px;background:var(--line)}.seg i.on{background:var(--navy)}.seg i.half{background:linear-gradient(to left,var(--navy) 50%,var(--line) 50%)}.seg i.third{background:linear-gradient(to left,var(--navy) 33%,var(--line) 33%)}
+.segl{display:grid;grid-template-columns:repeat(5,1fr);margin:3px 0 10px;font-size:.55rem;color:var(--muted);text-align:center}.segl b{color:var(--navy);font-weight:700}
+.phone .tag{display:inline-block;font-size:.6rem;border:1px solid var(--line);border-radius:999px;padding:0 7px;color:var(--muted);margin-bottom:4px}
+.pbar{height:7px;background:#fff;border-radius:9px;overflow:hidden;margin:8px 0 6px}.pbar i{display:block;height:100%;background:var(--navy);border-radius:9px}
+
+/* experiment */
+.calc{display:grid;gap:32px;border-radius:20px;padding:28px}@media(min-width:768px){.calc{grid-template-columns:minmax(0,1fr) minmax(0,16rem)}}
+.calc label{display:block}.calc label+label{margin-top:26px}.calc .row{display:flex;justify-content:space-between;font-size:.9rem;font-weight:600}.calc .row .num{color:var(--navy);font-weight:800}
+.out{margin:0;background:linear-gradient(155deg,var(--navy),var(--deep));color:#fff;border-radius:16px;padding:22px;box-shadow:var(--sh-2)}
+.out div+div{margin-top:14px;padding-top:14px;border-top:1px solid rgba(255,255,255,.15)}.out dt{font-size:.8rem;color:#C3D3E8}.out dd{margin:0;font-size:2rem;line-height:1.4;font-weight:800}.out .hint{color:#C3D3E8;margin-top:16px}
+.list{list-style:none;margin:16px 0 0;padding:6px 22px;border-radius:16px}.list li{padding:12px 0}.list li+li{border-top:1px solid var(--line-2)}.list b{color:var(--navy)}
+.dec{margin:16px 0 0}.dec div{border-right-width:5px;border-radius:14px;padding:14px 18px}.dec div+div{margin-top:10px}.dec dt{font-weight:700}.dec dd{margin:2px 0 0;font-size:.875rem;color:var(--muted)}
+.dec .d1{border-right-color:var(--seal-2)}.dec .d2{border-right-color:var(--navy)}.dec .d3{border-right-color:var(--danger)}
+
+/* launch */
+.weeks{list-style:none;margin:0;padding:0;display:flex;gap:8px}.weeks li{flex-basis:0;padding:16px;border-radius:14px}
+.weeks li:first-child{background:linear-gradient(155deg,var(--navy),var(--deep));border-color:transparent;color:#fff}.weeks small{display:block;font-size:.75rem;color:var(--muted)}.weeks li:first-child small{color:#C3D3E8}
+.weeks b{display:block;margin-top:4px;font-size:.875rem;font-weight:700}
+@media(max-width:640px){.weeks{flex-direction:column}}
+.phases{list-style:none;margin:0;padding:0;display:grid;gap:14px}@media(min-width:768px){.phases{grid-template-columns:repeat(3,1fr)}}.phases li{border-radius:16px;padding:20px 22px}
+.phases li:first-child{border-color:var(--navy);box-shadow:0 0 0 1px var(--navy),var(--sh-2)}
+.phases b{display:inline-block;font-size:.8rem;background:var(--mist);padding:2px 12px;border-radius:999px;margin-bottom:8px}.phases li:first-child b{background:var(--navy);color:#fff}
+
+footer{margin-top:80px;padding:22px 24px;font-size:.875rem;color:var(--muted);border-radius:16px;background:var(--tint)}
+
+/* icons */
+.i{width:1.15em;height:1.15em;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.2em}
+.meta dt{display:inline-flex;align-items:center;gap:6px}.meta dt .i{width:15px;height:15px;color:#8FB4DD}
+.tldr-grid dt::before{display:none}.tldr-grid dt .i{width:30px;height:30px;padding:6px;border-radius:9px;background:var(--navysoft);color:var(--navy)}
+.tldr-grid div:nth-child(3) dt .i{background:rgba(255,255,255,.16);color:#fff}
+.role-t{display:inline-flex;align-items:center;gap:8px}.role-t .i{width:30px;height:30px;padding:6px;border-radius:9px;background:var(--navysoft)}
+.cta .i{width:20px;height:20px}
+nav.chapters a .nav-i{width:16px;height:16px;opacity:.7;margin-inline-start:-4px}nav.chapters a[aria-current="true"] .nav-i{opacity:1}
+.chap-n .i{width:15px;height:15px;order:-1}
+h3.hh{display:flex;align-items:center;gap:12px}
+.hi{display:inline-grid;place-items:center;width:38px;height:38px;flex-shrink:0;border-radius:11px;background:var(--navysoft);color:var(--navy)}.hi .i{width:20px;height:20px}
+summary .st{display:inline-flex;align-items:center;gap:12px}summary .st .i{width:20px;height:20px;color:var(--navy)}
+.opt{display:inline-flex;align-items:center;gap:7px}.opt .i{width:16px;height:16px}
+.phone .wf .i{width:13px;height:13px;margin-inline-end:5px;vertical-align:-.2em}.wf.solid .i{color:var(--navy)}
+</style>
+</head>
+<body>
+<svg id="icon-sprite" width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5M12 16v.01"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/></symbol><symbol id="i-branch" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="8" r="2"/><path d="M6 8v8M18 10a6 6 0 0 1-6 6H8"/></symbol><symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></symbol><symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol><symbol id="i-car" viewBox="0 0 24 24"><path d="M5 16H3v-4l2-5h14l2 5v4h-2"/><circle cx="7.5" cy="16.5" r="2"/><circle cx="16.5" cy="16.5" r="2"/><path d="M9.5 16.5h5M3 12h18"/></symbol><symbol id="i-cash" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></symbol><symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M21 20H3"/></symbol><symbol id="i-checkc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 5-5.5"/></symbol><symbol id="i-checklist" viewBox="0 0 24 24"><path d="m3 6 2 2 3-3M3 13l2 2 3-3M11 6h10M11 13h10M11 20h10"/></symbol><symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 11h6M9 15h4"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol><symbol id="i-code" viewBox="0 0 24 24"><path d="m8 8-5 4 5 4M16 8l5 4-5 4"/></symbol><symbol id="i-coins" viewBox="0 0 24 24"><circle cx="9" cy="9" r="6"/><path d="M15.5 9.2A6 6 0 1 1 9.2 15.5"/></symbol><symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></symbol><symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/></symbol><symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol><symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5.5 9.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7.5 15h9"/></symbol><symbol id="i-forces" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/></symbol><symbol id="i-frown" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 16a4.5 4.5 0 0 1 7 0M9 9.5h.01M15 9.5h.01"/></symbol><symbol id="i-glass" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="m8 12 4-4M10 16l6-6"/></symbol><symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol><symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17v.01"/></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11 12 4l9 7v9H3z"/><path d="M8 20v-6h8v6"/></symbol><symbol id="i-kanban" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 7v7M12 7v4M16 7v10"/></symbol><symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></symbol><symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol><symbol id="i-message" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></symbol><symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></symbol><symbol id="i-percent" viewBox="0 0 24 24"><path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol><symbol id="i-pulse" viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></symbol><symbol id="i-road" viewBox="0 0 24 24"><path d="M5 21 9 3M19 21 15 3M12 6v2M12 11v2M12 16v2"/></symbol><symbol id="i-rocket" viewBox="0 0 24 24"><path d="M5 15c-1.5 1.5-2 5-2 5s3.5-.5 5-2"/><path d="M9 15l-3-3c1-3 4-8 12-9-1 8-6 11-9 12z"/><circle cx="14.5" cy="9.5" r="1.5"/></symbol><symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h8.5a3.5 3.5 0 0 0 0-7h-9a3.5 3.5 0 0 1 0-7H16"/></symbol><symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M7 21h10M5 7h14M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-shieldalert" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="M12 8v4M12 15.5v.01"/></symbol><symbol id="i-signpost" viewBox="0 0 24 24"><path d="M12 3v18M5 5h12l2 2.5L17 10H5zM19 13H7l-2 2.5L7 18h12"/></symbol><symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></symbol><symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3l1.8 4.7 4.7 1.8-4.7 1.8L12 16l-1.8-4.7-4.7-1.8 4.7-1.8z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></symbol><symbol id="i-split" viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M3 3l7 7M21 3l-7 7M12 14v7"/></symbol><symbol id="i-storm" viewBox="0 0 24 24"><path d="M7 16a5 5 0 1 1 1.7-9.7A6 6 0 0 1 20 9a4 4 0 0 1-1 7.9"/><path d="M9 19v2M13 18v3M17 19v2"/></symbol><symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9z"/><circle cx="8" cy="8" r="1.5"/></symbol><symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol><symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></symbol><symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h12v10H2zM14 9h4l3 3v4h-7"/><circle cx="6" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></symbol><symbol id="i-umbrella" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 1 9 9H3a9 9 0 0 1 9-9zM12 12v7a2 2 0 0 0 4 0"/></symbol><symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></symbol><symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></symbol><symbol id="i-xc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/></symbol></svg>
+<a class="skip" href="#summary">پرش به محتوا</a>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="hero">
+  <dl class="meta">
+    <div><dt><svg class="i" aria-hidden="true"><use href="#i-user"/></svg>نویسنده</dt><dd>نیلوفر موسوی</dd></div>
+    <div><dt><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg>محصول</dt><dd>بیمه‌بازار، خرید بیمه بدنه</dd></div>
+    <div><dt><svg class="i" aria-hidden="true"><use href="#i-briefcase"/></svg>نقش</dt><dd>مدیر محصول</dd></div>
+    <div><dt><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg>مدت</dt><dd>۱۲ هفته</dd></div>
+    <div><dt><svg class="i" aria-hidden="true"><use href="#i-users"/></svg>تیم</dt><dd>۲ بک‌اند، ۲ فرانت‌اند، ۱ طراح</dd></div>
+  </dl>
+  <div class="hero-grid">
+    <div>
+      <p class="eyebrow"><b>کیس‌استادی</b><span>دستیار انتخاب بیمه بدنه - نیلوفر موسوی</span></p>
+      <h1>هجده گزینه بیمه بدنه، و هیچ راهی برای فهمیدن اینکه کدام مال من است</h1>
+      <p class="lead muted prose">۶۰٪ خریداران یکی از سه گزینه ارزان‌تر را برمی‌داشتند و یک‌پنجم آن‌ها موقع خسارت می‌فهمیدند پوشش کافی نداشته‌اند. یک پرسشنامه پنج‌سؤالی طراحی کردم که این فهرست را با دلیل، برای هر کاربر مرتب می‌کند.</p>
+      <a class="cta" href="#solution"><svg class="i" aria-hidden="true"><use href="#i-sparkle"/></svg>پیشنهادگر را امتحان کنید</a>
+    </div>
+    <figure aria-label="هجده کارت قیمت که یکی از آن‌ها با امتیاز تطابق مهر خورده است">
+      <ul class="tags" id="tags"></ul>
+      <figcaption>صفحه مقایسه قبل از پروژه: همه کارت‌ها شبیه هم، تنها تفاوت قابل‌فهم قیمت.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<div class="tldr" id="summary" aria-label="خلاصه پروژه">
+  <dl class="tldr-grid">
+    <div><dt><svg class="i" aria-hidden="true"><use href="#i-alert"/></svg>مسئله</dt><dd>۴۵٪ کاربران صفحه مقایسه را بدون انتخاب ترک می‌کنند. نمی‌توانند بیمه‌ها را بسنجند و ارزان‌ترین را می‌خرند.</dd></div>
+    <div><dt><svg class="i" aria-hidden="true"><use href="#i-bulb"/></svg>راهکار</dt><dd>ویزارد پنج‌سؤالی که فهرست را با درصد تطابق، دلیل پیشنهاد و یک نکته منفی برای هر کاربر مرتب می‌کند.</dd></div>
+    <div><dt><svg class="i" aria-hidden="true"><use href="#i-trend"/></svg>ارزش</dt><dd>نرخ تبدیل از ۴٫۰٪ به ۴٫۴۸٪؛ حدود ۹۵۰ میلیون تومان درآمد اضافه در ماه.</dd></div>
+    <div><dt><svg class="i" aria-hidden="true"><use href="#i-checkc"/></svg>اعتبارسنجی</dt><dd>آزمایش A/B چهارده‌روزه با حدود ۲۷٬۷۰۰ کاربر در هر گروه و گاردریل‌های لغو و پشتیبانی.</dd></div>
+  </dl>
+  <div class="role">
+    <b class="role-t"><svg class="i" aria-hidden="true"><use href="#i-briefcase"/></svg>نقش من</b>
+    <p class="small muted">این یک پروژه تمرینی انفرادی است و همه مراحل آن را خودم انجام دادم:</p>
+    <ul>
+      <li>تعریف مسئله، JTBD و تحلیل ریشه‌ای</li><li>طراحی برنامه تحقیق و پرسشنامه</li>
+      <li>تحلیل رقبای ایرانی و خارجی، SWOT و CPM</li><li>اولویت‌بندی با سه روش و انتخاب MVP</li>
+      <li>طراحی منطق امتیاز و پرسشنامه نیازسنجی</li><li>نوشتن PRD و طراحی وایرفریم</li>
+      <li>طراحی آزمایش A/B و برنامه لانچ</li><li>ساخت این صفحه و دموی تعاملی</li>
+    </ul>
+  </div>
+</div>
+
+<div class="wrap layout">
+  <nav class="chapters" aria-label="فصل‌های کیس‌استادی">
+    <ol>
+      <li><a href="#problem"><span class="num">۱</span><svg class="i nav-i" aria-hidden="true"><use href="#i-alert"/></svg><span>مسئله</span></a></li>
+      <li><a href="#research"><span class="num">۲</span><svg class="i nav-i" aria-hidden="true"><use href="#i-search"/></svg><span>تحقیق</span></a></li>
+      <li><a href="#market"><span class="num">۳</span><svg class="i nav-i" aria-hidden="true"><use href="#i-chart"/></svg><span>بازار</span></a></li>
+      <li><a href="#priorities"><span class="num">۴</span><svg class="i nav-i" aria-hidden="true"><use href="#i-layers"/></svg><span>اولویت‌بندی</span></a></li>
+      <li><a href="#solution"><span class="num">۵</span><svg class="i nav-i" aria-hidden="true"><use href="#i-bulb"/></svg><span>راهکار</span></a></li>
+      <li><a href="#design"><span class="num">۶</span><svg class="i nav-i" aria-hidden="true"><use href="#i-pen"/></svg><span>طراحی و PRD</span></a></li>
+      <li><a href="#experiment"><span class="num">۷</span><svg class="i nav-i" aria-hidden="true"><use href="#i-flask"/></svg><span>آزمایش</span></a></li>
+      <li><a href="#launch"><span class="num">۸</span><svg class="i nav-i" aria-hidden="true"><use href="#i-rocket"/></svg><span>لانچ</span></a></li>
+    </ol>
+  </nav>
+
+  <main>
+  <section id="problem" aria-labelledby="problem-t">
+    <p class="chap-n" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-alert"/></svg>۱</p>
+    <h2 id="problem-t">کاربر می‌بیند، ولی نمی‌تواند بسنجد</h2>
+    <div class="body stack">
+      <div class="two">
+        <p class="lead prose">بیمه‌نامه‌ها در قیمت، مبلغ بیمه‌شده، فرانشیز، استثنائات و فرایند رسیدگی به خسارت فرق دارند، ولی صفحه مقایسه فقط قیمت را قابل‌فهم نشان می‌داد. کاربر یا ارزان‌ترین را می‌خرید، یا خرید را رها می‌کرد، یا برای مشاوره تماس می‌گرفت.</p>
+        <dl class="ledger">
+          <div><dt class="num">۴۵٪</dt><dd>کاربران صفحه مقایسه را بدون انتخاب ترک می‌کردند.</dd></div>
+          <div><dt class="num">۳۵٪</dt><dd>تماس‌های مرکز تماس فقط یک سؤال داشتند: کدام بیمه برای من بهتر است؟</dd></div>
+          <div><dt class="num">۶۰٪</dt><dd>خریداران یکی از سه گزینه ارزان‌تر را برمی‌داشتند.</dd></div>
+          <div><dt class="num">۲۰٪</dt><dd>از همین گروه، موقع خسارت با کمبود پوشش روبه‌رو می‌شدند.</dd></div>
+        </dl>
+      </div>
+      <div class="sub">
+        <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-alert"/></svg></span>بیان مسئله</h3>
+        <div class="ps">
+          <span class="k">بیان مسئله</span>
+          <blockquote>خریداران بیمه بدنه در صفحه مقایسه بیمه‌بازار با هجده گزینه روبه‌رو می‌شوند که فقط قیمتشان قابل‌فهم است. چون ابزاری برای سنجیدن پوشش‌ها با نیاز خودشان ندارند، یا <b>ارزان‌ترین</b> را می‌خرند، یا <b>خرید را رها</b> می‌کنند، یا <b>تماس</b> می‌گیرند. نتیجه، نرخ تبدیل پایین، فشار روی پشتیبانی و غافلگیری کاربر در زمان خسارت است.</blockquote>
+          <dl>
+            <div><dt>چه کسی</dt><dd>خریداران آنلاین بیمه بدنه، به‌ویژه کم‌تجربه‌ها</dd></div>
+            <div><dt>چه زمانی</dt><dd>در صفحه مقایسه، پس از استعلام قیمت</dd></div>
+            <div><dt>چرا مهم است</dt><dd>۴۵٪ ریزش، ۳۵٪ تماس مشاوره‌ای، ۲۰٪ کمبود پوشش</dd></div>
+            <div><dt>معیار موفقیت</dt><dd>نرخ تبدیل از ۴٫۰٪ به ۴٫۴۸٪، بدون افزایش لغو</dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="sub">
+        <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-frown"/></svg></span>دردهای کاربر</h3>
+        <p class="muted prose">شش درد پرتکرار در مسیر انتخاب بیمه بدنه، از مصاحبه‌ها، تماس‌های پشتیبانی و داده قیف. نقل‌قول‌ها شبیه‌سازی‌شده‌اند.</p>
+        <div class="pains">
+          <article class="pain"><span class="pn num">۱</span><h4>همه گزینه‌ها شبیه هم‌اند</h4><q>هجده کارت می‌بینم و تنها فرقی که می‌فهمم قیمت است.</q><p class="pm"><span>همه پرسوناها</span><span><span class="sev" role="img" aria-label="شدت خیلی زیاد"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span>خیلی زیاد</span></p></article>
+          <article class="pain"><span class="pn num">۲</span><h4>اصطلاحات را نمی‌فهمم</h4><q>فرانشیز، نوسان قیمت، سرقت درجا… نمی‌دانم کدام را لازم دارم.</q><p class="pm"><span>کم‌تجربه</span><span><span class="sev" role="img" aria-label="شدت خیلی زیاد"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span>خیلی زیاد</span></p></article>
+          <article class="pain"><span class="pn num">۳</span><h4>نمی‌دانم پوششم کافی است یا نه</h4><q>ارزان‌ترین را خریدم و موقع تصادف فهمیدم شیشه را پوشش نمی‌دهد.</q><p class="pm"><span>ریسک‌گریز</span><span><span class="sev" role="img" aria-label="شدت خیلی زیاد"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span>خیلی زیاد</span></p></article>
+          <article class="pain"><span class="pn num">۴</span><h4>قیمت قسطی را نمی‌بینم</h4><q>بهترین گزینه را پیدا کردم، ولی قسطی نبود و عملاً به کارم نیامد.</q><p class="pm"><span>حساس به قیمت</span><span><span class="sev" role="img" aria-label="شدت زیاد"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>زیاد</span></p></article>
+          <article class="pain"><span class="pn num">۵</span><h4>برای یک سؤال ساده باید تماس بگیرم</h4><q>فقط می‌خواستم بدانم کدام برای من بهتر است؛ بیست دقیقه پشت خط ماندم.</q><p class="pm"><span>کم‌تجربه</span><span><span class="sev" role="img" aria-label="شدت زیاد"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>زیاد</span></p></article>
+          <article class="pain"><span class="pn num">۶</span><h4>به پیشنهادها اعتماد ندارم</h4><q>وقتی می‌گوید «پیشنهاد ویژه» و دلیلی نمی‌آورد، فکر می‌کنم تبلیغ است.</q><p class="pm"><span>ریسک‌گریز</span><span><span class="sev" role="img" aria-label="شدت متوسط"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span>متوسط</span></p></article>
+        </div>
+      </div>
+      <div class="sub"><h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-users"/></svg></span>چه کسانی بیشتر آسیب می‌بینند</h3><div id="t-stake"></div></div>
+      <div class="sub">
+        <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-branch"/></svg></span>علت‌ها در یک نگاه</h3>
+        <p class="muted prose">نمودار استخوان ماهی: شش دسته علت که به سردرگمی و ریزش در انتخاب بیمه بدنه می‌رسند.</p>
+        <div class="fish-wrap" dir="ltr">
+          <svg viewBox="0 0 720 310" role="img" aria-label="نمودار استخوان ماهی علل سردرگمی کاربران" font-family="Vazirmatn,Tahoma,sans-serif">
+            <line x1="160" y1="155" x2="700" y2="155" stroke="#0B4A85" stroke-width="2.5"/>
+            <polygon points="160,110 10,110 10,200 160,200" fill="#0B4A85"/>
+            <text x="85" y="150" fill="#fff" font-size="13" font-weight="600" text-anchor="middle">سردرگمی و ریزش</text>
+            <text x="85" y="172" fill="#fff" font-size="13" font-weight="600" text-anchor="middle">در انتخاب بیمه بدنه</text>
+            <g stroke="#4E5F76" stroke-width="1.5"><line x1="640" y1="155" x2="600" y2="60"/><line x1="480" y1="155" x2="440" y2="60"/><line x1="320" y1="155" x2="280" y2="60"/><line x1="640" y1="155" x2="600" y2="250"/><line x1="480" y1="155" x2="440" y2="250"/><line x1="320" y1="155" x2="280" y2="250"/></g>
+            <g font-size="13" fill="#0B1B2E" text-anchor="middle" font-weight="700"><text x="600" y="32">کاربران</text><text x="440" y="32">فرایند</text><text x="280" y="32">اطلاعات</text><text x="600" y="280">فناوری</text><text x="440" y="280">محصول</text><text x="280" y="280">اندازه‌گیری</text></g>
+            <g font-size="11" fill="#4E5F76" text-anchor="middle"><text x="600" y="52">دانش و تجربه کم بیمه‌ای</text><text x="440" y="52">نبود راهنما، مقایسه پیچیده</text><text x="280" y="52">اصطلاحات تخصصی، توضیح ناکافی</text><text x="600" y="300">نبود پیشنهاددهنده شخصی</text><text x="440" y="300">تعدد گزینه، رتبه‌بندی نامتناسب</text><text x="280" y="300">تحلیل ناکافی نقاط ریزش</text></g>
+          </svg>
+        </div>
+      </div>
+      <div class="sub">
+        <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-coins"/></svg></span>ارزش حل این مسئله</h3>
+        <p class="prose">اگر هدف آزمایش محقق شود، رشد کوچک نرخ تبدیل به عدد بزرگی در درآمد تبدیل می‌شود. محاسبه با مفروضات A2، A5 و A6 انجام شده است.</p>
+        <dl class="biz">
+          <div><dt>استعلام ماهانه بیمه بدنه</dt><dd class="num">۱۲۰٬۰۰۰</dd></div>
+          <div><dt>رشد نرخ تبدیل</dt><dd class="num">۰٫۴۸ واحد درصد<small>از ۴٫۰٪ به ۴٫۴۸٪</small></dd></div>
+          <div><dt>خرید اضافه در ماه</dt><dd class="num">≈ ۵۷۶</dd></div>
+          <div><dt>حق بیمه اضافه در ماه</dt><dd class="num">≈ ۱۲٫۷ میلیارد<small>۵۷۶ × ۲۲ میلیون تومان</small></dd></div>
+          <div class="total"><dt>درآمد اضافه پلتفرم</dt><dd class="num">≈ ۹۵۰ میلیون<small>در ماه با کارمزد ۷٫۵٪؛ حدود ۱۱٫۴ میلیارد در سال</small></dd></div>
+        </dl>
+        <p class="note">صرفه‌جویی پشتیبانی جداگانه است: کاهش ۱۵٪ تماس‌های مشاوره‌ای با هزینه حدود ۷۰ هزار تومان برای هر تماس. همه اعداد فرضی‌اند.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="research" aria-labelledby="research-t">
+    <p class="chap-n" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-search"/></svg>۲</p>
+    <h2 id="research-t">ریشه مشکل دانش است، نه قیمت</h2>
+    <div class="body stack">
+      <div class="two">
+        <div class="sub">
+          <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-help"/></svg></span>پنج چرا</h3>
+          <ol class="chain">
+            <li><span class="k">مسئله</span>کاربران خرید را رها می‌کنند یا انتخاب نامناسب دارند.</li>
+            <li><span class="k">۱</span>در انتخاب میان گزینه‌های متعدد سردرگم می‌شوند.</li>
+            <li><span class="k">۲</span>بیمه‌نامه‌ها در قیمت، پوشش، فرانشیز و شرایط خسارت متفاوت‌اند.</li>
+            <li><span class="k">۳</span>دانش کافی برای درک و مقایسه اصطلاحات ندارند.</li>
+            <li><span class="k">۴</span>اطلاعات به شکل جدول عمومی آمده و برای هر کاربر اولویت‌بندی نشده است.</li>
+            <li class="root"><span class="k">۵ · علت ریشه‌ای</span>فرایند فعلی سازوکار نیازسنجی و پیشنهاد شخصی و قابل‌توضیح ندارد.</li>
+          </ol>
+        </div>
+        <div class="sub">
+          <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-clipboard"/></svg></span>کاری که کاربر می‌خواهد انجام دهد</h3>
+          <dl class="jobs">
+            <div><dt>کارکردی</dt><dd>«وقتی قصد خرید بیمه بدنه دارم، می‌خواهم بدون مطالعه اصطلاحات پیچیده، در کمترین زمان بیمه‌ای متناسب با نیاز واقعی‌ام پیدا کنم.»</dd></div>
+            <div><dt>احساسی</dt><dd>«می‌خواهم از کافی بودن پوشش مطمئن باشم تا با آرامش تصمیم بگیرم.»</dd></div>
+            <div><dt>اجتماعی</dt><dd>«می‌خواهم انتخابی آگاهانه برای خودم و خانواده‌ام داشته باشم.»</dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="sub">
+        <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-users"/></svg></span>سه پرسونا</h3>
+        <div class="three">
+          <article class="persona"><img class="ph" src="assets/persona-p1.jpg" alt="مرد جوانی با گوشی که مردد به صفحه نگاه می‌کند" width="640" height="640" loading="lazy" decoding="async"><h3>خریدار کم‌تجربه</h3><p class="age">۲۵ تا ۳۵ سال، خرید اولین بیمه</p><ul><li>دانش تخصصی پایین</li><li>حساس به سادگی فرایند</li><li>نیازمند توضیح اصطلاحات</li></ul><p class="goal">هدف: انتخاب مطمئن بدون صرف زمان زیاد</p></article>
+          <article class="persona"><img class="ph" src="assets/persona-p2.jpg" alt="زنی با ماشین‌حساب و گوشی در حال مقایسه قیمت‌ها" width="640" height="640" loading="lazy" decoding="async"><h3>خریدار حساس به قیمت</h3><p class="age">۳۰ تا ۴۵ سال، خرید و تمدید</p><ul><li>مقایسه چند شرکت</li><li>محدودیت بودجه و ترجیح خرید قسطی</li><li>توجه به نسبت قیمت و پوشش</li></ul><p class="goal">هدف: بهترین ارزش در برابر هزینه</p></article>
+          <article class="persona"><img class="ph" src="assets/persona-p3.jpg" alt="مرد میانسالی که سپری را جلوی خودرو گرفته است" width="640" height="640" loading="lazy" decoding="async"><h3>خریدار ریسک‌گریز</h3><p class="age">۳۵ تا ۵۵ سال، اولویت پوشش و خدمات</p><ul><li>توجه به سقف تعهدات</li><li>حساس به استثنائات</li><li>اهمیت تجربه پرداخت خسارت</li></ul><p class="goal">هدف: کاهش ریسک مالی در زمان خسارت</p></article>
+        </div>
+      </div>
+      <div class="sub">
+        <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg></span>برنامه تحقیق</h3>
+        <p class="prose">طرح آمیخته اکتشافی متوالی: ابتدا ۱۵ مصاحبه نیمه‌ساختاریافته با نمونه‌گیری هدفمند تا اشباع نظری، سپس پرسشنامه‌ای با ۳۹۴ پاسخ (فرمول کوکران، اطمینان ۹۵٪، خطای ۵٪، به‌اضافه ۲٫۵٪ پاسخ نامعتبر). فرضیه‌ای که مصاحبه، پرسشنامه و داده رفتاری هر سه تأییدش کنند، مبنای طراحی می‌شود.</p>
+        <div id="t-groups"></div><div id="t-methods"></div><div id="t-rtime"></div>
+      </div>
+      <div class="sub">
+        <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-eye"/></svg></span>یافته‌ها و اثرشان بر طراحی</h3>
+        <p class="note">یافته‌ها شبیه‌سازی‌شده‌اند و بر پایه مفروضات و فرضیه‌های تحقیق نوشته شده‌اند، نه داده واقعی.</p>
+        <div class="insights">
+          <article class="insight"><span class="status yes">تأیید · فرضیه ۱</span><h4>سردرگمی از پیچیدگی است، نه قیمت</h4><p>بیشتر مصاحبه‌شوندگان نمی‌توانستند فرق دو بیمه هم‌قیمت را توضیح دهند.</p><p class="so"><b>پیامد طراحی:</b> رتبه‌بندی همراه با دلیل، به‌جای فیلترهای بیشتر.</p></article>
+          <article class="insight"><span class="status yes">تأیید · فرضیه ۲</span><h4>اصطلاحات مانع تصمیم‌اند</h4><p>«نوسان قیمت» و «سرقت درجا» برای بیشتر پاسخ‌دهندگان ناآشنا بود.</p><p class="so"><b>پیامد طراحی:</b> توضیح یک‌خطی هر پوشش در خود پرسشنامه.</p></article>
+          <article class="insight"><span class="status part">تأیید جزئی · فرضیه ۳</span><h4>تحمل سؤال کمتر از انتظار بود</h4><p>کاربران حاضر بودند به حدود پنج سؤال پاسخ دهند، نه هفت. تکرار سؤال‌هایی که استعلام جوابشان را می‌دهد آزاردهنده بود.</p><p class="so"><b>پیامد طراحی:</b> گام صفر استعلام با پلاک و فقط پنج سؤال نیازسنج.</p></article>
+          <article class="insight"><span class="status yes">تأیید · فرضیه‌های ۴ و ۶</span><h4>دلیل پیشنهاد اعتماد می‌سازد</h4><p>پیشنهاد بدون دلیل «تبلیغ» تلقی می‌شد و دیدن یک نکته منفی باورپذیری را بیشتر می‌کرد.</p><p class="so"><b>پیامد طراحی:</b> دو دلیل مثبت و یک نکته منفی روی هر کارت.</p></article>
+          <article class="insight"><span class="status yes">تأیید · فرضیه ۷</span><h4>ارزان‌ترین یا بهترین؟</h4><p>هر گروه تعریف متفاوتی از «بهترین» داشت.</p><p class="so"><b>پیامد طراحی:</b> سؤال اولویت در گام ۱ وزن‌های امتیاز را تعیین می‌کند.</p></article>
+          <article class="insight"><span class="status new">یافته جدید</span><h4>خرید قسطی تعیین‌کننده است</h4><p>بهترین پوشش اگر قسطی نبود، برای خریداران حساس به قیمت عملاً حذف می‌شد. رقبای اصلی هم قسط بدون چک را برجسته می‌کنند.</p><p class="so"><b>پیامد طراحی:</b> سؤال نحوه پرداخت و نمایش قیمت قسطی روی کارت‌ها.</p></article>
+        </div>
+      </div>
+      <div>
+        <details><summary><span class="st"><svg class="i" aria-hidden="true"><use href="#i-flask"/></svg>هفت فرضیه تحقیق</span></summary><div id="t-hyp"></div></details>
+        <details><summary><span class="st"><svg class="i" aria-hidden="true"><use href="#i-message"/></svg>پرسش‌های مصاحبه</span></summary><div><ol class="small" id="l-int"></ol></div></details>
+        <details><summary><span class="st"><svg class="i" aria-hidden="true"><use href="#i-clipboard"/></svg>پرسشنامه کمی (۱۳ سؤال)</span></summary><div><p class="small" style="margin-bottom:10px">اصول طراحی: یک مفهوم در هر سؤال؛ اول رفتار گذشته، بعد نظر؛ گزینه‌های متوازن همراه با «نمی‌دانم»؛ ترتیب تصادفی گزینه‌ها؛ یک سؤال دانش واقعی؛ یک سؤال کنترل توجه.</p><div id="t-survey"></div></div></details>
+        <details><summary><span class="st"><svg class="i" aria-hidden="true"><use href="#i-percent"/></svg>مفروضات و برآوردهای A1 تا A26</span></summary><div id="t-assume"></div></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="market" aria-labelledby="market-t">
+    <p class="chap-n" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-chart"/></svg>۳</p>
+    <h2 id="market-t">همه مقایسه می‌کنند، کسی پیشنهاد نمی‌دهد</h2>
+    <div class="body stack">
+      <div class="sub">
+        <p class="lead prose">رقبای ایرانی روی تنوع شرکت‌ها، خرید قسطی بدون چک، تخفیف نقدی، مشاوره تلفنی و نمایش رضایت مشتری رقابت می‌کنند. هیچ‌کدام بر اساس نیاز و ریسک‌های کاربر پیشنهاد نمی‌دهند؛ انتخاب هنوز با کاربر یا کارشناس پشت تلفن است.</p>
+        <div id="t-comp"></div>
+        <p class="note">اطلاعات رقبای ایرانی از صفحه‌های خود سایت‌ها و گزارش‌های رسانه‌ای (بخشی رپورتاژ) جمع شده و باید پیش از انتشار روی خود سایت‌ها تأیید شود.</p>
+      </div>
+      <div class="sub">
+        <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-grid"/></svg></span>ماتریس پروفایل رقابتی (CPM)</h3>
+        <p class="prose">ازکی امروز جلوتر است. با این فیچر، بیمه‌بازار از آن عبور می‌کند، چون بیشترین وزن روی «پیشنهاد شخصی» است. ضعفی که باقی می‌ماند پشتیبانی خسارت است؛ جایی که بیمیتو قوی‌تر است و قدم بعدی محصول را نشان می‌دهد.</p>
+        <div class="cpm" id="t-cpm"></div>
+        <div class="panelbox"><ol class="rank" id="cpm-bars"></ol></div>
+        <p class="note">امتیازها فرضی و بر پایه ویژگی‌های اعلام‌شده رقبا هستند (۱ ضعف جدی، ۴ قوت برجسته). «راهنمایی» برای همه ۲ است، چون همه مشاوره انسانی دارند ولی هیچ‌کدام پیشنهاد خودکار مبتنی بر نیاز ندارند.</p>
+      </div>
+      <div class="sub">
+        <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-target"/></svg></span>SWOT بیمه‌بازار در برابر این فرصت</h3>
+        <div class="swot">
+          <div><b>قوت‌ها</b><ul><li>ترافیک بالا و داده استعلام</li><li>قرارداد با شرکت‌های متعدد و ضمانت بهترین قیمت</li><li>پشتیبانی آشنا با پرسش‌های پرتکرار</li></ul></div>
+          <div><b>ضعف‌ها</b><ul><li>نبود داده ساختاریافته کیفیت خسارت</li><li>نبود تیم ML</li><li>تجربه فعلی قیمت‌محور</li></ul></div>
+          <div><b>فرصت‌ها</b><ul><li>جای خالی پیشنهاد شخصی بی‌طرف</li><li>رشد خرید آنلاین</li><li>فروش پوشش‌های اضافه</li></ul></div>
+          <div><b>تهدیدها</b><ul><li>کپی سریع توسط رقبا</li><li>رقابت شدید روی قسط و تخفیف نقدی</li><li>واکنش منفی شرکت‌ها به رتبه‌بندی</li><li>ریسک حقوقی پیشنهاد نادرست</li></ul></div>
+        </div>
+      </div>
+      <div class="sub">
+        <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-compass"/></svg></span>PESTEL: محیط کلان</h3>
+        <p class="muted prose">شش نیروی بیرونی که روی خرید آنلاین بیمه بدنه اثر می‌گذارند، و اینکه هر کدام برای این فیچر چه معنایی دارد.</p>
+        <div class="pestel" id="pestel"></div>
+      </div>
+      <div class="sub">
+        <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-forces"/></svg></span>پنج نیروی پورتر: شدت رقابت</h3>
+        <p class="muted prose">رقابت میان رقبا در مرکز است و چهار نیروی دیگر به آن فشار می‌آورند. شدت هر نیرو از ۱ (کم) تا ۴ (خیلی زیاد) سنجیده شده است.</p>
+        <div class="p5" id="porter"></div>
+      </div>    </div>
+  </section>
+
+  <section id="priorities" aria-labelledby="priorities-t">
+    <p class="chap-n" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg>۴</p>
+    <h2 id="priorities-t">هشت راهکار، یک انتخاب روشن</h2>
+    <div class="body">
+      <p class="lead prose">پنج مفروض محدودکننده بود: بیشترین ریزش در صفحه مقایسه است، داده کافی برای ML نیست، تیم ML نداریم، اثر باید در یک فصل دیده شود، و اطلاعات نادرست به برند آسیب می‌زند. ویزارد در هر سه روش اول شد. ایجنت کامل RAG به‌دلیل ریسک حقوقی کنار رفت.</p>
+      <div style="margin-top:24px" id="t-sol"></div>
+      <div class="tabs" role="tablist" aria-label="روش اولویت‌بندی">
+        <button role="tab" aria-selected="true" data-mode="rice">RICE</button>
+        <button role="tab" aria-selected="false" data-mode="weighted">امتیاز وزنی</button>
+        <button role="tab" aria-selected="false" data-mode="matrix">اثر و تلاش</button>
+      </div>
+      <div id="prio-panel" role="tabpanel"></div>
+      <p class="small muted prose" style="margin-top:16px" id="prio-note"></p>
+    </div>
+  </section>
+
+  <section id="solution" aria-labelledby="solution-t">
+    <p class="chap-n" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-bulb"/></svg>۵</p>
+    <h2 id="solution-t">پنج سؤال به‌جای هجده کارت</h2>
+    <div class="body">
+      <div class="sub">
+        <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-split"/></svg></span>دو نوع سؤال</h3>
+        <p class="prose">رقبایی مثل ازکی سؤال‌های «قیمت‌ساز» می‌پرسند: مشخصاتی که قیمت هر شرکت را تعیین می‌کند. این سؤال‌ها در گام صفر با پلاک و کد ملی از سامانه سنهاب خوانده می‌شوند. پرسشنامه ما فقط سؤال‌های «نیازسنج» را می‌پرسد: چیزهایی که هیچ سامانه‌ای نمی‌داند.</p>
+        <div class="cmp">
+          <div><b>قیمت‌ساز: قیمت چند است؟</b><div id="t-inq"></div><p>الگو: فرم استعلام ثالث ازکی و سایت‌های مشابه</p></div>
+          <div><b>نیازسنج: کدام برای من مناسب است؟</b><ol><li>اولویت شما (قیمت، پوشش، خسارت، تعادل)</li><li>محل پارک شبانه</li><li>پوشش‌های اضافی مهم برای شما</li><li>سقف کل حق بیمه</li><li>نحوه پرداخت (نقدی یا قسطی)</li></ol><p>همین پنج سؤال در دموی زیر کار می‌کنند.</p></div>
+        </div>
+      </div>
+      <p class="lead prose" style="margin-top:48px">پاسخ‌ها را عوض کنید تا ببینید فهرست چطور دوباره مرتب می‌شود. مثلاً حالت قسطی را انتخاب کنید.</p>
+      <div class="rec">
+        <form class="panel" onsubmit="return false">
+          <p class="auto"><svg class="ico" style="margin-top:2px" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg><span><b>از استعلام شما:</b> پژو ۲۰۷، مدل ۱۴۰۲، شخصی، ۳۰٪ تخفیف عدم خسارت. این‌ها دوباره پرسیده نمی‌شوند.</span></p>
+          <span class="step">گام ۱ از ۳ · اولویت</span>
+          <fieldset><legend>برای شما کدام مهم‌تر است؟</legend>
+            <div class="opts" role="radiogroup" aria-label="اولویت" data-key="priority">
+              <button type="button" class="opt" role="radio" data-v="price"><svg class="i" aria-hidden="true"><use href="#i-tag"/></svg>کمترین قیمت</button>
+              <button type="button" class="opt" role="radio" data-v="coverage"><svg class="i" aria-hidden="true"><use href="#i-umbrella"/></svg>بیشترین پوشش</button>
+              <button type="button" class="opt" role="radio" data-v="claims"><svg class="i" aria-hidden="true"><use href="#i-wrench"/></svg>تجربه خوب خسارت</button>
+              <button type="button" class="opt" role="radio" data-v="balanced"><svg class="i" aria-hidden="true"><use href="#i-scale"/></svg>تعادل همه</button>
+            </div>
+            <p class="hint" style="margin-top:8px">«تجربه خوب خسارت» یعنی سرعت پرداخت و رضایت مشتریان از شرکت.</p>
+          </fieldset>
+          <span class="step">گام ۲ از ۳ · ریسک‌ها</span>
+          <fieldset><legend>خودرو شب‌ها معمولاً کجا پارک می‌شود؟</legend>
+            <div class="opts" role="radiogroup" aria-label="محل پارک" data-key="parking">
+              <button type="button" class="opt" role="radio" data-v="garage"><svg class="i" aria-hidden="true"><use href="#i-home"/></svg>پارکینگ بسته</button>
+              <button type="button" class="opt" role="radio" data-v="street"><svg class="i" aria-hidden="true"><use href="#i-road"/></svg>کوچه یا خیابان</button>
+            </div>
+          </fieldset>
+          <fieldset><legend>کدام پوشش‌های اضافی برایتان مهم است؟</legend>
+            <p class="hint">چند گزینه را می‌توانید انتخاب کنید</p>
+            <div class="opts" id="risks">
+              <button type="button" class="opt" data-v="glass"><svg class="i" aria-hidden="true"><use href="#i-glass"/></svg>شکست شیشه</button>
+              <button type="button" class="opt" data-v="theft"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg>سرقت درجای قطعات</button>
+              <button type="button" class="opt" data-v="natural"><svg class="i" aria-hidden="true"><use href="#i-storm"/></svg>سیل، زلزله و طوفان</button>
+              <button type="button" class="opt" data-v="fluctuation"><svg class="i" aria-hidden="true"><use href="#i-pulse"/></svg>نوسان قیمت خودرو</button>
+              <button type="button" class="opt" data-v="acid"><svg class="i" aria-hidden="true"><use href="#i-drop"/></svg>پاشیدن رنگ و اسید</button>
+            </div>
+            <p class="err" id="risk-err" role="alert" hidden>دست‌کم یک پوشش باید انتخاب شده باشد.</p>
+            <p class="hint" style="margin-top:8px"><b>سرقت درجا:</b> سرقت قطعات و لوازم از روی خودرو. <b>نوسان قیمت:</b> جبران خسارت با ارزش روز خودرو، نه ارزش زمان خرید بیمه.</p>
+          </fieldset>
+          <span class="step">گام ۳ از ۳ · بودجه و پرداخت</span>
+          <fieldset><legend>حداکثر چقدر برای کل حق بیمه هزینه می‌کنید؟</legend>
+            <div class="range"><input type="range" id="budget" min="14" max="30" step="1" value="22" aria-label="سقف بودجه به میلیون تومان"><output id="budget-out" class="num"></output></div>
+          </fieldset>
+          <fieldset><legend>ترجیح می‌دهید چطور پرداخت کنید؟</legend>
+            <div class="opts" role="radiogroup" aria-label="نحوه پرداخت" data-key="payment">
+              <button type="button" class="opt" role="radio" data-v="cash"><svg class="i" aria-hidden="true"><use href="#i-cash"/></svg>نقدی</button>
+              <button type="button" class="opt" role="radio" data-v="installment"><svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg>قسطی (۴ قسط)</button>
+            </div>
+            <p class="hint" style="margin-top:8px">معمولاً قیمت نقدی حدود ۱۰٪ کمتر از قسطی است و همه شرکت‌ها خرید قسطی ندارند.</p>
+          </fieldset>
+        </form>
+        <div aria-live="polite">
+          <ol class="results" id="results"></ol>
+          <p class="small muted prose" style="margin-top:20px">کارمزد شرکت‌ها در هیچ جزئی حضور ندارد و هر کارت یک نکته منفی هم نشان می‌دهد. شرکت‌ها و قیمت‌ها فرضی‌اند.</p>
+        </div>
+      </div>
+      <div class="stack" style="margin-top:56px">
+        <div class="sub">
+          <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-sliders"/></svg></span>منطق امتیاز، قاعده‌محور و قابل‌توضیح</h3>
+          <p class="prose">امتیاز تطابق جمع وزنی پنج جزء است و هر جزء ۰ تا ۱۰۰ نمره می‌گیرد: قیمت (نرمال‌شده)، پوشش (درصد پوشش‌های انتخابی موجود؛ پارک در خیابان بدون سرقت درجا ۲۰ امتیاز کم می‌کند)، شاخص پرداخت خسارت، توانگری (سطح ۱، ۲ و ۳ به‌ترتیب ۱۰۰، ۷۵ و ۵۰) و بودجه (تا ۳۰٪ بالاتر از بودجه به صفر می‌رسد). در حالت قسطی، قیمت قسطی ملاک است و شرکت بدون قسط امتیاز بودجه نمی‌گیرد. برچسب‌ها: ۸۵ و بیشتر «عالی»، ۷۰ تا ۸۴ «خوب»، زیر ۷۰ «متوسط».</p>
+          <div id="t-weights"></div>
+        </div>
+        <div class="sub">
+          <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-route"/></svg></span>جریان کاربر</h3>
+          <ol class="flow">
+            <li class="zero"><span>گام صفر: استعلام با پلاک و کد ملی</span></li><li class="zero"><span>تأیید قیمت‌سازها</span></li><li><span>جدول قیمت‌ها</span></li><li class="key"><span>بنر «کمکم کن انتخاب کنم»</span></li><li><span>گام ۱: اولویت</span></li><li><span>گام ۲: ریسک‌ها</span></li><li><span>گام ۳: بودجه و پرداخت</span></li><li class="key"><span>نتایج با درصد تطابق</span></li><li><span>خرید</span></li>
+          </ol>
+          <p class="small muted">اگر استعلام با پلاک ممکن نباشد، کاربر مشخصات را دستی وارد می‌کند. در هر گام ویزارد «رد شدن» هست و پاسخ ندادن یعنی وزن پیش‌فرض «تعادل همه». اگر سرویس امتیازدهی در ۸۰۰ میلی‌ثانیه پاسخ ندهد، فهرست کلاسیک نمایش داده می‌شود.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="design" aria-labelledby="design-t">
+    <p class="chap-n" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-pen"/></svg>۶</p>
+    <h2 id="design-t">از وایرفریم تا قرارداد API</h2>
+    <div class="body stack">
+      <div class="sub">
+        <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></span>وایرفریم</h3>
+        <p class="small muted">یک ویزارد واحد برای شخص ثالث، به سبک ازکی، در پنج بخش: خودرو، سابقه بیمه، پوشش و نیاز، پرداخت و تأیید. سؤال‌های قیمت‌ساز (نارنجی) اجباری‌اند و سؤال‌های نیازسنج (سرمه‌ای) در همان جریان می‌آیند و «رد شدن» دارند. سؤال‌های تک‌انتخابی با یک لمس به گام بعد می‌روند.</p>
+        <div class="phones">
+          <div><div class="phone"><div class="bar"></div>
+            <div class="seg"><i class="half"></i><i></i><i></i><i></i><i></i></div><div class="segl"><b>خودرو</b><span>سابقه</span><span>پوشش</span><span>پرداخت</span><span>تأیید</span></div>
+            <p class="ttl">کدام وسیله را ثالث قیمت کنیم؟</p>
+            <p>شهر</p><div class="wf solid"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg>تهران<span class="r">تغییر</span></div>
+            <p>خودرو</p><div class="wf"><svg class="i" aria-hidden="true"><use href="#i-car"/></svg>پژو پارس<span class="r">▾</span></div>
+            <p>سال ساخت</p><div class="wf">۱۴۰۰<span class="r">▾</span></div>
+            <div class="wf btn" style="margin-top:12px">ادامه</div>
+          </div><p class="phone-cap pm">خودرو: شهر، مدل و سال</p></div>
+          <div><div class="phone"><div class="bar"></div>
+            <div class="seg"><i class="on"></i><i></i><i></i><i></i><i></i></div><div class="segl"><b>خودرو</b><span>سابقه</span><span>پوشش</span><span>پرداخت</span><span>تأیید</span></div>
+            <p class="ttl">کاربری خودرو چیست؟</p>
+            <div class="wf solid"><svg class="i" aria-hidden="true"><use href="#i-car"/></svg><b>شخصی</b><br>استفاده روزمره</div>
+            <div class="wf"><svg class="i" aria-hidden="true"><use href="#i-car"/></svg><b>تاکسی و مسافرکش</b><br>حق بیمه بالاتر</div>
+            <div class="wf"><svg class="i" aria-hidden="true"><use href="#i-truck"/></svg><b>باری</b><br>وانت و حمل بار</div>
+            <p class="muted" style="text-align:center;margin-top:8px">با یک لمس به گام بعد</p>
+          </div><p class="phone-cap pm">خودرو: کاربری</p></div>
+          <div><div class="phone"><div class="bar"></div>
+            <div class="seg"><i class="on"></i><i class="third"></i><i></i><i></i><i></i></div><div class="segl"><span>خودرو</span><b>سابقه</b><span>پوشش</span><span>پرداخت</span><span>تأیید</span></div>
+            <p class="ttl">بیمه‌نامه ثالث قبلی دارید؟</p>
+            <div class="wf solid"><svg class="i" aria-hidden="true"><use href="#i-checkc"/></svg><b>بله، دارم</b><br>تخفیف منتقل می‌شود</div>
+            <div class="wf"><svg class="i" aria-hidden="true"><use href="#i-xc"/></svg><b>خیر، ندارم یا منقضی شده</b><br>جریمه دیرکرد</div>
+            <div class="wf"><svg class="i" aria-hidden="true"><use href="#i-sparkle"/></svg><b>خودرو صفر است</b><br>بدون تخفیف و جریمه</div>
+            <p class="muted" style="margin-top:8px">فقط با «بله»، تخفیف و تعداد خسارت پرسیده می‌شود.</p>
+          </div><p class="phone-cap pm">سابقه بیمه: شاخه‌دار</p></div>
+          <div><div class="phone"><div class="bar"></div>
+            <div class="seg"><i class="on"></i><i class="half"></i><i></i><i></i><i></i></div><div class="segl"><span>خودرو</span><b>سابقه</b><span>پوشش</span><span>پرداخت</span><span>تأیید</span></div>
+            <p class="ttl">تخفیف عدم خسارت چقدر است؟</p>
+            <div class="chips"><i>بدون تخفیف</i><i>۲ سال</i><i class="on">۵ سال · ۲۵٪</i><i>۸ سال</i><i>۱۰ سال</i><i>۱۴ سال · ۷۰٪</i></div>
+            <p class="ttl" style="margin-top:12px">چند بار خسارت گرفته‌اید؟</p>
+            <div class="chips"><i class="on">بدون خسارت</i><i>یک</i><i>دو و بیشتر</i></div>
+            <p class="muted" style="margin-top:8px">هر خسارت بخشی از تخفیف را کم می‌کند.</p>
+          </div><p class="phone-cap pm">سابقه بیمه: تخفیف و خسارت</p></div>
+          <div><div class="phone"><div class="bar"></div>
+            <div class="seg"><i class="on"></i><i class="on"></i><i class="third"></i><i></i><i></i></div><div class="segl"><span>خودرو</span><span>سابقه</span><b>پوشش</b><span>پرداخت</span><span>تأیید</span></div>
+            <p class="ttl">تعهد مالی ثالث چقدر باشد؟</p>
+            <div class="wf"><b>حداقل قانونی</b><br>ارزان‌ترین</div>
+            <div class="wf solid"><b>دو برابر دیه</b><br>رایج در شهرهای شلوغ</div>
+            <div class="wf"><b>تعهد مالی بالا</b><br>سقف بالاتر</div>
+          </div><p class="phone-cap pm">پوشش: تعهد مالی</p></div>
+          <div><div class="phone"><div class="bar"></div>
+            <div class="seg"><i class="on"></i><i class="on"></i><i class="half"></i><i></i><i></i></div><div class="segl"><span>خودرو</span><span>سابقه</span><b>پوشش</b><span>پرداخت</span><span>تأیید</span></div>
+            <span class="tag">اختیاری</span>
+            <p class="ttl">برای شما کدام مهم‌تر است؟</p>
+            <div class="wf"><svg class="i" aria-hidden="true"><use href="#i-tag"/></svg>کمترین قیمت</div><div class="wf solid"><svg class="i" aria-hidden="true"><use href="#i-umbrella"/></svg>بیشترین پوشش</div><div class="wf"><svg class="i" aria-hidden="true"><use href="#i-wrench"/></svg>تجربه خوب خسارت</div><div class="wf"><svg class="i" aria-hidden="true"><use href="#i-scale"/></svg>تعادل همه</div>
+            <p class="muted" style="text-align:left;margin-top:6px">رد شدن ←</p>
+          </div><p class="phone-cap">نیاز: اولویت</p></div>
+          <div><div class="phone"><div class="bar"></div>
+            <div class="seg"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div><div class="segl"><span>خودرو</span><span>سابقه</span><b>پوشش</b><span>پرداخت</span><span>تأیید</span></div>
+            <span class="tag">اختیاری</span>
+            <p class="ttl">کدام پوشش‌های اضافی مهم است؟</p>
+            <div class="chips"><i>حوادث راننده +۵٪</i><i class="on">خسارت بدون کروکی +۷٪</i><i class="on">امداد و حمل +۴٪</i></div>
+            <p class="muted" style="margin-top:6px">چندانتخابی، با توضیح یک‌خطی هر پوشش.</p>
+            <div class="wf btn" style="margin-top:12px">ادامه</div>
+            <p class="muted" style="text-align:left;margin-top:6px">رد شدن ←</p>
+          </div><p class="phone-cap">نیاز: پوشش‌های اضافی</p></div>
+          <div><div class="phone"><div class="bar"></div>
+            <div class="seg"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div><div class="segl"><span>خودرو</span><span>سابقه</span><span>پوشش</span><b>پرداخت</b><span>تأیید</span></div>
+            <span class="tag">اختیاری</span>
+            <p class="ttl">بودجه و نحوه پرداخت</p>
+            <p>سقف کل حق بیمه: ۹ میلیون تومان</p><div class="ln" style="margin:6px 0 4px"></div>
+            <div class="chips"><i>بدون سقف</i></div>
+            <p>نحوه پرداخت</p><div class="chips"><i>نقدی (یکجا)</i><i class="on">قسطی (۴ قسط)</i></div>
+            <div class="wf btn" style="margin-top:12px">ادامه</div>
+          </div><p class="phone-cap">نیاز: بودجه و پرداخت</p></div>
+          <div><div class="phone"><div class="bar"></div>
+            <div class="seg"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div><div class="segl"><span>خودرو</span><span>سابقه</span><span>پوشش</span><span>پرداخت</span><b>تأیید</b></div>
+            <p class="ttl">جواب‌ها را ببینید</p>
+            <div class="wf">کاربری<br><b>شخصی</b><span class="r">تغییر</span></div>
+            <div class="wf">بیمه‌نامه قبلی<br><b>دارد · ۵ سال تخفیف</b><span class="r">تغییر</span></div>
+            <div class="wf">تعهد مالی<br><b>دو برابر دیه</b><span class="r">تغییر</span></div>
+            <div class="wf">اولویت<br><b>بیشترین پوشش</b><span class="r">تغییر</span></div>
+            <div class="wf btn" style="margin-top:10px">دیدن برآوردها</div>
+          </div><p class="phone-cap">تأیید: مرور پاسخ‌ها</p></div>
+          <div><div class="phone"><div class="bar"></div>
+            <div class="seg"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div><div class="segl"><span>خودرو</span><span>سابقه</span><span>پوشش</span><span>پرداخت</span><b>تأیید</b></div>
+            <div class="wf solid" style="margin-top:18px;padding:12px 10px">
+              <b>در حال استعلام قیمت‌ها</b><span class="r"><b>۵۶٪</b></span>
+              <div class="pbar"><i style="width:56%"></i></div>
+              استعلام قیمت از ۸ شرکت بیمه…
+            </div>
+            <p class="muted" style="margin-top:8px">نوار در همان جای فرم پر می‌شود و بعد نتایج باز می‌شود.</p>
+          </div><p class="phone-cap">لودینگ درون‌صفحه</p></div>
+          <div><div class="phone"><div class="bar"></div><p class="ttl">پاسخ‌های شما · ویرایش</p>
+            <div class="wf solid"><b>بهترین تطابق · ۸۷٪</b><br>بیمه سپهر · ۴ قسط<br>پوشش‌های شما<br>در محدوده بودجه<div class="wf btn" style="margin:6px 0 0">خرید</div></div>
+            <div class="wf"><div class="ln"></div><div class="ln s"></div></div>
+            <p class="muted">چطور پیشنهاد می‌دهیم؟</p>
+          </div><p class="phone-cap">نتایج شخصی</p></div>
+          <div><div class="phone"><div class="bar"></div><p class="ttl">حالت خاص</p>
+            <div class="wf fill"><svg class="i" aria-hidden="true"><use href="#i-alert"/></svg>هیچ شرکتی زیر سقف بودجه شما نیست</div>
+            <div class="wf">ارزان‌ترین گزینه<br><span style="color:var(--caution)">۱٫۲ میلیون بالاتر از بودجه</span></div>
+            <div class="wf solid" style="text-align:center">تغییر سقف بودجه</div>
+          </div><p class="phone-cap">حالت خالی</p></div>
+        </div>
+      </div>
+      <div class="sub">
+        <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-flag"/></svg></span>هدف و نتایج کلیدی</h3>
+        <p class="prose">هدف: انتخاب بیمه بدنه را برای کاربرانی که دانش بیمه‌ای ندارند ساده، سریع و مطمئن کنیم. ستاره قطبی «خرید مطمئن» است: خریدی که در ۹۰ روز اول لغو یا شکایت پوششی نداشته باشد، به ازای هر ۱٬۰۰۰ استعلام.</p>
+        <div id="t-okr"></div>
+        <p class="small muted">خارج از دامنه نسخه ۱: یادگیری ماشین، چت‌بات، تغییر قیمت‌گذاری شرکت‌ها، اثر کارمزد، رشته‌های ثالث و درمان، ذخیره پاسخ در پروفایل.</p>
+      </div>
+      <div>
+        <details><summary><span class="st"><svg class="i" aria-hidden="true"><use href="#i-user"/></svg>داستان‌های کاربر و معیار پذیرش</span></summary><div id="t-stories"></div></details>
+        <details><summary><span class="st"><svg class="i" aria-hidden="true"><use href="#i-checklist"/></svg>نیازمندی‌های کارکردی</span></summary><div id="t-fr"></div></details>
+        <details><summary><span class="st"><svg class="i" aria-hidden="true"><use href="#i-code"/></svg>قرارداد API</span></summary><div><pre>POST /api/v1/body-insurance/recommendations
+{
+  "quote_id": "Q-123",            // from step 0 (plate + national ID)
+  "answers": {
+    "priority": "coverage",
+    "parking": "street",
+    "addons": ["natural", "theft_parts", "acid"],
+    "budget_max": 22000000,
+    "payment_mode": "installment"
+  }
+}
+200 OK
+{
+  "logic_version": "1.1.0",
+  "results": [{
+    "product_id": "P-88", "price_cash": 21000000,
+    "price_installment": 23100000, "installment_available": true,
+    "match_score": 87, "label": "excellent",
+    "reasons": ["coverage_match", "claims_index"],
+    "caveat": "above_budget", "missing_addons": []
+  }]
+}
+400 invalid answers | 409 price changed | 504 timeout (classic list)</pre></div></details>
+        <details><summary><span class="st"><svg class="i" aria-hidden="true"><use href="#i-link"/></svg>وابستگی‌ها و ریسک‌ها</span></summary><div><p class="small" style="margin-bottom:10px">وابستگی‌ها: کاتالوگ پوشش ساختاریافته (مسیر بحرانی)، اتصال استعلام سنهاب، جدول ماهانه شاخص خسارت، سرویس پرچم ویژگی، تأیید حقوقی.</p><div id="t-risk"></div></div></details>
+        <details><summary><span class="st"><svg class="i" aria-hidden="true"><use href="#i-help"/></svg>پرسش‌های احتمالی طراح و تیم فنی</span></summary><div id="t-qa"></div></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="experiment" aria-labelledby="experiment-t">
+    <p class="chap-n" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-flask"/></svg>۷</p>
+    <h2 id="experiment-t">چطور می‌فهمیم کار کرده است</h2>
+    <div class="body stack">
+      <p class="lead prose">روش اصلی A/B کنترل‌شده تصادفی است، چون تنها راه اثبات رابطه علّی بدون اثر فصل تمدید، کمپین‌ها و تعطیلات است. گروه کنترل فهرست کلاسیک را می‌بیند و گروه تیمار ویزارد و امتیاز تطابق را. پیش از آن، تست کاربردپذیری، تست A/A و انتشار پلکانی انجام می‌شود.</p>
+      <p class="prose"><b>H0:</b> ویزارد تغییر معناداری در نرخ تبدیل ایجاد نمی‌کند. <b>H1:</b> نرخ تبدیل دست‌کم ۱۲٪ نسبی بالا می‌رود، بدون بدتر شدن گاردریل‌ها.</p>
+      <div class="calc">
+        <div>
+          <label><span class="row"><span>نرخ تبدیل پایه</span><span class="num" id="o-base"></span></span><input type="range" id="i-base" min="2" max="8" step="0.5" value="4"></label>
+          <label><span class="row"><span>کمینه اثر نسبی قابل تشخیص</span><span class="num" id="o-mde"></span></span><input type="range" id="i-mde" min="5" max="25" step="1" value="12"></label>
+          <label><span class="row"><span>کاربر واجد شرایط در روز</span><span class="num" id="o-tr"></span></span><input type="range" id="i-tr" min="1000" max="10000" step="500" value="4000"></label>
+        </div>
+        <dl class="out">
+          <div><dt>نمونه لازم در هر گروه</dt><dd class="num" id="r-n"></dd></div>
+          <div><dt>مدت آزمایش</dt><dd class="num" id="r-d"></dd></div>
+          <div><dt>نرخ تبدیل هدف</dt><dd class="num" id="r-t"></dd></div>
+          <p class="hint">α برابر ۰٫۰۵ دوطرفه، توان ۸۰٪، حداقل ۱۴ روز</p>
+        </dl>
+      </div>
+      <div class="sub"><h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-chart"/></svg></span>سلسله‌مراتب شاخص‌ها</h3><div id="t-metrics"></div></div>
+      <div class="two">
+        <div><h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-shieldalert"/></svg></span>خطاهایی که کنترل می‌شوند</h3>
+          <ul class="list">
+            <li><b>Peeking:</b> تا پایان ۱۴ روز و تکمیل نمونه تصمیمی گرفته نمی‌شود.</li>
+            <li><b>SRM:</b> نسبت ۵۰/۵۰ هر روز با آزمون کای‌اسکوئر بررسی می‌شود.</li>
+            <li><b>بخش‌بندی:</b> کاربر جدید و بازگشتی، خرید اول و تمدید، کلاس قیمتی خودرو، دستگاه.</li>
+            <li><b>اخلاق:</b> معیار «بهترین تطابق» اعلام می‌شود و قیمت دو گروه یکسان است.</li>
+          </ul></div>
+        <div><h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-signpost"/></svg></span>تصمیم از پیش تعیین‌شده</h3>
+          <dl class="dec">
+            <div class="d1"><dt>انتشار کامل</dt><dd>رشد معنادار نرخ تبدیل و سالم بودن همه گاردریل‌ها.</dd></div>
+            <div class="d2"><dt>تکرار</dt><dd>بهبود شاخص‌های ثانویه بدون معناداری نرخ تبدیل؛ تحلیل قیف و دور دوم.</dd></div>
+            <div class="d3"><dt>توقف و بازگشت</dt><dd>افت نرخ تبدیل یا نقض هر گاردریل؛ بازگشت فوری و مصاحبه کیفی.</dd></div>
+          </dl></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="launch" aria-labelledby="launch-t">
+    <p class="chap-n" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-rocket"/></svg>۸</p>
+    <h2 id="launch-t">انتشار تدریجی، با امکان بازگشت در هر لحظه</h2>
+    <div class="body stack">
+      <ol class="weeks" aria-label="زمان‌بندی دوازده هفته">
+        <li style="flex-grow:2"><small>هفته ۱ تا ۲</small><b>طراحی و تست کاربردپذیری</b></li>
+        <li style="flex-grow:4"><small>هفته ۳ تا ۶</small><b>استعلام، کاتالوگ پوشش، موتور و رابط</b></li>
+        <li style="flex-grow:4"><small>هفته ۷ تا ۱۰</small><b>آلفا، A/A، پلکانی و A/B</b></li>
+        <li style="flex-grow:2"><small>هفته ۱۱ تا ۱۲</small><b>انتشار همگانی</b></li>
+      </ol>
+      <div class="sub"><h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg></span>مراحل لانچ</h3><div id="t-launch"></div></div>
+      <ol class="phases">
+        <li><b>فاز ۱</b><p class="muted">ویزارد نیازسنجی و امتیاز تطابق، با صفحه سبک شفافیت معیارها</p></li>
+        <li><b>فاز ۲</b><p class="muted">What-If، پوشش‌های اضافه با قیمت زنده، تحلیل ریسک و بسته آماده</p></li>
+        <li><b>فاز ۳</b><p class="muted">پروفایل ماندگار، رتبه‌بندی ML، پشتیبانی خسارت و دستیار گفتگومحور</p></li>
+      </ol>
+      <div>
+        <details><summary><span class="st"><svg class="i" aria-hidden="true"><use href="#i-checklist"/></svg>Definition of done</span></summary><div><ul class="small" id="l-dod"></ul></div></details>
+        <details><summary><span class="st"><svg class="i" aria-hidden="true"><use href="#i-kanban"/></svg>بک‌لاگ جیرا</span></summary><div id="t-backlog"></div></details>
+        <details><summary><span class="st"><svg class="i" aria-hidden="true"><use href="#i-book"/></svg>واژه‌نامه</span></summary><div id="t-gloss"></div></details>
+      </div>
+    </div>
+    <footer><b>نیلوفر موسوی</b>، مدیر محصول. این یک پروژه تمرینی مدیریت محصول است. همه اعداد و نام شرکت‌های داخل دمو فرضی‌اند و پیش از تصمیم واقعی باید با داده بیمه‌بازار جایگزین شوند.</footer>
+  </section>
+
+  </main>
+</div>
+
+<script>
+const fa=(n,d=0)=>Number(n).toLocaleString("fa-IR",{minimumFractionDigits:d,maximumFractionDigits:d});
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const $=id=>document.getElementById(id);
+function T(id,head,rows,hl){$(id).innerHTML=`<div class="tbl"><table><thead><tr>${head.map(h=>`<th scope="col">${h}</th>`).join("")}</tr></thead><tbody>${rows.map((r,i)=>`<tr${hl&&hl.includes(i)?' class="hl"':""}>${r.map(c=>`<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;}
+const sev=n=>`<span class="sev" aria-hidden="true">${[1,2,3,4].map(i=>`<i class="${i<=n?"on":""}"></i>`).join("")}</span>`;
+const L=(id,a)=>{$(id).innerHTML=a.map(t=>`<li>${t}</li>`).join("")};
+
+(()=>{const P=[16,17.5,18,18.4,19,19.6,20,20.5,21,21.2,22,22.5,23,23.8,24,25,26.5,28],k=14;
+$("tags").innerHTML=P.map((p,i)=>`<li class="tag${i===k?" pick":""}"><span class="num">${fa(p,p%1?1:0)}</span><small>میلیون</small>${i===k?`<span class="stamp">${fa(87)}٪</span>`:""}</li>`).join("");})();
+(()=>{const links=[...document.querySelectorAll("nav.chapters a")];
+const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.getAttribute("href")==="#"+e.target.id?a.setAttribute("aria-current","true"):a.removeAttribute("aria-current"));}),{rootMargin:"-40% 0px -55% 0px"});
+document.querySelectorAll("main section").forEach(s=>o.observe(s));})();
+
+T("t-stake",["ذینفع","اثر مشکل","شدت"],[["کاربر نهایی","سردرگمی، خرید نامتناسب و غافلگیری موقع خسارت",sev(4)+"خیلی زیاد"],["تیم فروش","رها شدن خرید و نرخ تبدیل پایین",sev(4)+"خیلی زیاد"],["تیم پشتیبانی","حجم بالای تماس مشاوره‌ای",sev(3)+"زیاد"],["تیم خسارت و شکایات","شکایت وقتی پوشش با انتظار نمی‌خواند",sev(3)+"زیاد"],["شرکت‌های بیمه همکار","رقابت صرفاً قیمتی",sev(2)+"متوسط"]]);
+T("t-groups",["گروه","تعریف","دلیل انتخاب"],[["رهاکنندگان","در ۳۰ روز گذشته به صفحه مقایسه رسیده‌اند ولی نخریده‌اند","کشف عوامل رهاسازی"],["خریداران آنلاین جدید","در ۳۰ روز گذشته بدنه خریده‌اند","معیارهای واقعی تصمیم"],["تماس‌گیرندگان","پیش از خرید با پشتیبانی تماس گرفته‌اند","ابهامات و نیاز مشاوره‌ای"],["خریداران حضوری","آخرین بیمه را از نماینده خریده‌اند","موانع خرید آنلاین"],["مشاوران پشتیبانی","۳ تا ۴ نفر از تیم داخلی","پرسش‌های پرتکرار"]]);
+T("t-methods",["روش","خروجی","چرا این روش"],[["مصاحبه ۴۵ دقیقه‌ای","داستان آخرین خرید","رفتار گذشته دقیق‌تر از نظر است"],["مرور همراه","نقاط دقیق گیر کردن","مشکل عادی‌شده دیده می‌شود"],["پرسشنامه درون‌برنامه‌ای","وزن معیارها","عددی کردن یافته‌ها"],["تحلیل قیف و کوهورت","نرخ ریزش واقعی","مقایسه گفته با رفتار"],["برچسب‌گذاری ۲۰۰ تماس","پرسش‌های پرتکرار","داده آماده و ارزان"]]);
+T("t-rtime",["مرحله","فعالیت","زمان"],[["۱","آماده‌سازی","۲ روز"],["۲","جذب و مصاحبه","۵ روز"],["۳","تحلیل مصاحبه‌ها","۳ روز"],["۴","طراحی و اجرای پرسشنامه","۵ روز"],["۵","تحلیل کمی و قیف","۳ روز"],["۶","ترکیب و ارائه","۲ روز"],["","مجموع","۲۰ روز کاری"]]);
+T("t-hyp",["#","فرضیه","دلیل طرح"],[["۱","سردرگمی از پیچیدگی گزینه‌هاست، نه صرفاً قیمت","شاید مشکل اصلی دشواری مقایسه باشد"],["۲","کاربران پوشش‌های اضافی و فرانشیز را نمی‌شناسند","اصطلاحات مانع تصمیم‌اند"],["۳","کاربران به حداکثر حدود ۷ سؤال پاسخ می‌دهند","سنجش تحمل"],["۴","دیدن منطق پیشنهاد اعتماد را بالا می‌برد","شفافیت پذیرش را افزایش می‌دهد"],["۵","تماس با پشتیبانی نشانه ابهام است","پرسش‌های پرتکرار مشکل را نشان می‌دهند"],["۶","نمایش «دلیل پیشنهاد» اعتماد می‌سازد","کاربر باید ارتباط پیشنهاد با نیازش را ببیند"],["۷","تعارض میان ارزان‌ترین و بهترین ارزش","معیارها متعارض‌اند"]]);
+L("l-int",["آخرین باری که بیمه بدنه خریدید را از اول تعریف کنید.","چه چیزی باعث شد همان موقع سراغش بروید؟","چند گزینه را بررسی کردید و چطور کنار هم گذاشتید؟","کجا مطمئن نبودید؟ آن لحظه چه کردید؟","با چه کسی مشورت کردید و چرا؟","در نهایت چرا آن بیمه را انتخاب کردید؟","فرانشیز و پوشش‌های اضافی را چطور فهمیدید؟","تاکنون خرید را نیمه‌کاره رها کرده‌اید؟ چرا؟","اگر خسارت گرفته‌اید، چیزی بود که انتظارش را نداشتید؟","اگر سایت بگوید «این بیمه برای شما مناسب است»، چه باید ببینید تا قبول کنید؟"]);
+T("t-survey",["#","محور","سؤال","گزینه‌ها"],[
+["۰","غربالگری","در ۱۲ ماه گذشته بیمه بدنه خریده‌اید یا برای خرید آن استعلام گرفته‌اید؟","بله خریدم / فقط استعلام گرفتم / خیر (پایان)"],
+["۱","رفتار","آخرین خرید یا استعلام بیمه بدنه‌تان از کدام مسیر بود؟","بیمه‌بازار / سایت یا اپ دیگر / نماینده / شعبه شرکت"],
+["۲","رفتار","در آخرین خرید، قیمت چند شرکت را واقعاً مقایسه کردید؟","۱ / ۲ تا ۳ / ۴ تا ۶ / بیش از ۶"],
+["۳","معیار","مهم‌ترین دلیل انتخاب نهایی‌تان چه بود؟ (یک گزینه)","قیمت / پوشش اضافی / سابقه پرداخت خسارت / توانگری / امکان قسط / توصیه دیگران"],
+["۴","معیار","این شش عامل را از مهم‌ترین تا کم‌اهمیت‌ترین مرتب کنید.","قیمت، پوشش اضافی، سرعت خسارت، نزدیکی مراکز خسارت، توانگری، قسط (ترتیب تصادفی)"],
+["۵","دانش","هر اصطلاح را چقدر می‌شناسید؟ فرانشیز، نوسان قیمت، سرقت درجا، تخفیف عدم خسارت، توانگری","می‌توانم توضیح دهم / شنیده‌ام ولی مطمئن نیستم / نمی‌شناسم"],
+["۶","دانش","اگر فرانشیز ۱۰٪ و خسارت ۲۰ میلیون تومان باشد، سهم شما چقدر است؟","۲ میلیون / ۱۰ میلیون / صفر / نمی‌دانم"],
+["۷","اصطکاک","در ۱۲ ماه گذشته خرید بیمه بدنه را نیمه‌کاره رها کرده‌اید؟ دلیل اصلی؟","خیر / قیمت بالا / مطمئن نبودم کدام مناسب است / فرایند طولانی / می‌خواستم مشورت کنم / دیگر"],
+["۸","اطمینان","«پوشش بیمه بدنه فعلی‌ام برای خطرهای محتمل من کافی است.»","کاملاً مخالفم تا کاملاً موافقم (۵ درجه) + نمی‌دانم"],
+["۹","اعتماد","اگر سایت پس از چند سؤال بیمه‌ای پیشنهاد دهد، کدام بیشتر اعتمادتان را جلب می‌کند؟ (حداکثر دو)","دلیل پیشنهاد / نکته منفی / رضایت مشتریان / اعلام بی‌اثری کارمزد / تأیید کارشناس"],
+["۱۰","تحمل","برای پیشنهاد متناسب، حداکثر به چند سؤال پاسخ می‌دهید؟","هیچ / ۱ تا ۳ / ۴ تا ۵ / ۶ تا ۷ / بیش از ۷"],
+["۱۱","پرداخت","اگر نقدی حدود ۱۰٪ ارزان‌تر از قسطی باشد، کدام را انتخاب می‌کنید؟","نقدی / قسطی / بستگی به پیش‌پرداخت دارد"],
+["۱۲","کنترل","برای اطمینان از دقت، گزینه «همیشه» را انتخاب کنید.","هرگز / گاهی / همیشه / نمی‌دانم"]]);
+T("t-assume",["کد","مفروضه","مقدار","اطمینان"],[["A1","کاربران ماهانه","۲٫۸ میلیون","متوسط"],["A2","استعلام ماهانه بدنه","۱۲۰ هزار","متوسط"],["A3","نرخ تبدیل","۴٫۰٪","متوسط"],["A4","سهم تماس مشاوره انتخاب","۳۵٪","پایین"],["A5","میانگین حق بیمه بدنه","۲۲ میلیون تومان","متوسط"],["A6","سهم درآمد پلتفرم","۷٫۵٪","متوسط"],["A7","کاربران موبایل","۷۵٪","بالا"],["A8","شرکت‌های قابل‌استعلام","۲۲","بالا"],["A9","فاصله استعلام تا خرید","۲ جلسه در ۳ روز","پایین"],["A10","تمدید از همین پلتفرم","۳۰٪","پایین"],["A11","هزینه هر تماس","۷۰ هزار تومان","متوسط"],["A12","علاقه به مرتب‌سازی ارزان‌ترین","۵۵٪","متوسط"],["A13","انتخاب پوشش اضافه","۳۰٪","پایین"],["A14","پوشش داده ساختاریافته","۸۵٪","متوسط"],["A15","رسیدن کاربر موبایل به پیشنهادها","۶۰٪","متوسط"],["A16","مقایسه دست‌کم دو پیشنهاد","۶۵٪","پایین"],["A17","تمایل به پیشنهاد متناسب","۷۵٪","متوسط"],["A18","تمایل به پاسخ دادن","۵۵٪","متوسط"],["A19","حداکثر سؤال قابل‌قبول","۵ (سقف ۷)","متوسط"],["A20","بررسی دلیل پیشنهاد","۴۵٪","پایین"],["A21","بهبود نرخ تبدیل","۴٫۰٪ به ۴٫۴۸٪","پایین"],["A22","کاهش تماس مشاوره‌ای","۱۵٪","پایین"],["A23","توجه به کیفیت خسارت","۶۰٪","متوسط"],["A24","ارائه اطلاعات تکمیلی","۷۰٪","متوسط"],["A25","سابقه خرید بدنه","۵۸٪","پایین"],["A26","استفاده مجدد هنگام تمدید","۷۰٪","پایین"]]);
+
+const who=(n,k)=>`<span class="who"><img src="assets/comp-${k}.jpg" alt="" width="40" height="40" loading="lazy" decoding="async">${n}</span>`;
+T("t-comp",["بازیگر","بازار","نحوه کمک به انتخاب","قوت متمایز","شکاف و درس"],[
+[who("ازکی","azki"),"ایران","استعلام سوابق از سنهاب؛ قیمت در کنار رضایت مشتری و تعداد شعب؛ پوشش‌های سفارشی بدنه","قسط با چک یا بدون چک با اعتبارسنجی آنلاین","پیشنهاد مبتنی بر نیاز ندارد"],
+[who("بیمه‌بازار","bimebazar"),"ایران","مقایسه قیمت و شرایط؛ یادآور تمدید","ضمانت بهترین قیمت؛ طرح اقساطی بدنه","ارزیابی تناسب با کاربر است"],
+[who("بیمه‌دات‌کام","bimehcom"),"ایران","مقایسه حدود ۲۰ شرکت؛ مشاوره ۲۴ ساعته؛ محتوای آموزشی","قسط بدون چک و ضامن؛ ۱۰٪ کاهش حق بیمه در خرید نقدی","راهنمایی وابسته به کارشناس است"],
+[who("بیمیتو","bimito"),"ایران","مقایسه و مشاوره آنلاین","پیگیری آنلاین خسارت خودرو برای خریداران","درس: پشتیبانی خسارت تمایز می‌سازد"],
+[who("بیمی‌لایک","bimilike"),"ایران","نمایش رضایت، مراکز خسارت و سهم بازار؛ قیمت جدا برای نقدی و قسطی","قسط بدنه با ۲۰٪ پیش‌پرداخت و ۶ ماه","درس: نمایش هم‌زمان قیمت نقدی و قسطی"],
+[who("Policygenius","policygenius"),"آمریکا","پرسشنامه هدایت‌شده و کارشناس","زبان ساده، بی‌طرفی","درس: پرسشنامه و دلیل شفاف"],
+[who("Insurify","insurify"),"آمریکا","تطبیق پروفایل و برچسب‌گذاری گزینه‌ها","سرعت و شخصی‌سازی","درس: رتبه همراه دلیل"],
+[who("Lemonade","lemonade"),"آمریکا و اروپا","رابط گفت‌وگومحور","تجربه ساده","درس: گام کوتاه به‌جای فرم بلند"],
+[who("Check24","check24"),"آلمان","مقایسه قیمت و پوشش","جامعیت اطلاعات","هنوز به دانش کاربر وابسته است"],
+[who("نماینده حضوری","agent"),"ایران","گفت‌وگوی حضوری","اعتماد انسانی","مقایسه محدود، منافع نماینده"]],[1]);
+
+const CA=["بیمه‌بازار (فعلی)","بیمه‌بازار (بعد از فیچر)","ازکی","بیمه‌دات‌کام","بیمیتو"];
+const CR=[["راهنمایی و پیشنهاد شخصی",.25,[2,4,2,2,2]],["تنوع شرکت‌ها و قیمت",.15,[4,4,4,4,3]],["اطلاعات کیفی (رضایت، مراکز خسارت)",.15,[2,4,4,3,3]],["خرید قسطی",.15,[3,3,4,4,3]],["پشتیبانی خسارت و مشاوره",.15,[2,2,2,3,4]],["سادگی تجربه کاربری",.15,[3,4,4,3,3]]];
+const CT=CA.map((_,j)=>CR.reduce((s,r)=>s+r[1]*r[2][j],0));
+T("t-cpm",["عامل کلیدی موفقیت","وزن",...CA],[...CR.map(r=>[r[0],fa(r[1],2),...r[2].map(v=>fa(v))]),["امتیاز وزنی","۱٫۰۰",...CT.map(v=>fa(v,2))]]);
+$("cpm-bars").innerHTML=CA.map((n,j)=>({n,v:CT[j],j})).sort((a,b)=>b.v-a.v).map((r,i)=>`<li class="${r.j===1?"after":r.j===0?"mvp":""}"><span class="num muted">${fa(i+1)}</span><span class="name">${r.n}</span><span class="bar" aria-hidden="true"><i style="width:${r.v/4*100}%"></i></span><span class="num val">${fa(r.v,2)}</span></li>`).join("");
+$("pestel").innerHTML=[["P","Political","سیاسی","سیاست‌های صنعت بیمه و اقتصاد دیجیتال","تغییر فضای فعالیت پلتفرم‌ها"],["E","Economic","اقتصادی","تورم و افزایش قیمت خودرو","حساسیت به قیمت و اهمیت قسط"],["S","Social","اجتماعی","رشد خرید اینترنتی","نیاز به راهنمایی ساده"],["T","Technological","فناوری","هوش مصنوعی و اتصال به سنهاب","پیشنهاد شخصی و استعلام خودکار"],["E","Environmental","زیست‌محیطی","سیل و حوادث طبیعی","اهمیت پوشش بلایای طبیعی"],["L","Legal","قانونی","مقررات بیمه مرکزی و حفاظت داده","رعایت مقررات"]].map(([l,en,fa_,f,i],k)=>`<article class="pe c${k+1}" data-l="${l}"><div class="pe-h"><span class="pe-l" aria-hidden="true">${l}</span><div><b>${fa_}</b><small>${en}</small></div></div><p class="pe-f">${f}</p><p class="pe-i"><span>← ${i}</span></p></article>`).join("");
+(()=>{const F=[["riv","رقابت میان رقبا",4,"رقابت قیمتی و قسطی میان ازکی، بیمه‌دات‌کام و دیگران","تمایز با پیشنهاد شخصی، نه قیمت"],["buy","قدرت مشتری",4,"مقایسه آسان و هزینه جابه‌جایی نزدیک به صفر","اعتماد با دلیل شفاف پیشنهاد"],["sup","قدرت تأمین‌کنندگان",3,"وابستگی به شرکت‌های بیمه و قراردادهایشان","معیارهای رتبه‌بندی منتشرشده و بی‌طرف"],["new","ورود رقبای جدید",3,"ساخت سایت آسان است، اعتمادسازی دشوار","داده استعلام، مزیتی که سخت کپی می‌شود"],["sub","جایگزین‌ها",3,"نمایندگی‌ها و فروش مستقیم شرکت‌ها","جایگزین آنلاین مشاوره نماینده"]];
+const lv=v=>v>=4?["hi","خیلی زیاد"]:["","زیاد"],avg=F.reduce((s,f)=>s+f[2],0)/F.length;
+$("porter").innerHTML=F.map(([a,n,v,t,so])=>{const [c,l]=lv(v);return `<article class="f a-${a}${a==="riv"?" core":""}${c?" hi":""}"><h4>${n}<span class="lv ${c}">${l}</span></h4><div class="seg" role="img" aria-label="شدت ${fa(v)} از ۴">${[1,2,3,4].map(i=>`<i class="${i<=v?"on":""}"></i>`).join("")}</div><p>${t}</p><p class="so"><b>پیامد:</b> ${so}</p></article>`;}).join("")+`<div class="sum a-sum"><span class="t">میانگین شدت رقابت</span><span class="v num">${fa(avg,1)}<small> از ۴</small></span><p>صنعتی با جذابیت متوسط رو به پایین؛ مزیت باید از تجربه بیاید، نه قیمت.</p></div><div class="sum a-tip"><span class="t">جمع‌بندی</span><p class="tip">دو نیروی خیلی قوی، رقابت و قدرت مشتری، هر دو با پیشنهاد شخصی و شفاف پاسخ داده می‌شوند.</p></div>`;})();
+
+const F=[{n:"ویزارد نیازسنجی و امتیاز تطابق",s:"ویزارد",r:90,i:3,c:.9,e:3,w:4.45,mvp:1,why:"نبود رتبه‌بندی شخصی",ph:"فاز ۱"},{n:"پوشش‌های اضافه با قیمت زنده",s:"پوشش زنده",r:60,i:2,c:.85,e:1.5,w:3.1,why:"ندیدن اثر هر پوشش روی قیمت",ph:"فاز ۲"},{n:"سناریوهای What-If",s:"What-If",r:55,i:2,c:.8,e:1.5,w:3.5,why:"تصمیم‌های مالی",ph:"فاز ۲"},{n:"تحلیل ریسک و بسته آماده",s:"تحلیل ریسک",r:65,i:3,c:.8,e:3,w:3.4,why:"خطر کم‌بیمه‌گی",ph:"فاز ۲"},{n:"پروفایل ماندگار و یادآور",s:"پروفایل",r:50,i:2,c:.85,e:2,w:2.75,why:"ورود تکراری اطلاعات",ph:"فاز ۳"},{n:"رتبه‌بندی با یادگیری ماشین",s:"ML",r:90,i:3,c:.65,e:4.5,w:3.2,why:"ترجیحات پنهان",ph:"فاز ۳"},{n:"شفافیت فرمول و ذخیره برآورد",s:"شفافیت",r:40,i:1,c:.9,e:1,w:3.2,why:"اعتماد و بی‌طرفی",ph:"سبک در فاز ۱"},{n:"دستیار گفتگومحور",s:"دستیار",r:45,i:2,c:.7,e:2.5,w:2.5,why:"پرسش‌های آزاد",ph:"فاز ۳"}];
+const rice=f=>f.r*f.i*f.c/f.e,imp=f=>f.r*f.i*f.c/100;
+T("t-sol",["راهکار","مسئله","R","I","C","E","فاز"],F.map(f=>[f.n,f.why,fa(f.r),fa(f.i),fa(f.c*100)+"٪",fa(f.e,f.e%1?1:0),f.ph]),[0]);
+const NOTES={rice:"RICE برابر است با دسترسی × اثر × اطمینان ÷ تلاش. ویزارد با ۸۱ امتیاز اول است.",weighted:"معیارها: اثر بر نرخ تبدیل ۳۰٪، هم‌راستایی با JTBD ۲۵٪، امکان‌پذیری ۲۰٪، ریسک کم حقوقی ۱۵٪، تولید داده برای ML ۱۰٪.",matrix:"هیچ راهکاری هم‌زمان اثر بالا و تلاش کم نداشت. ویزارد بیشترین اثر را میان شرط‌های بزرگ داشت و به داده‌ای که هنوز وجود ندارد وابسته نبود."};
+function renderPrio(m){const el=$("prio-panel");$("prio-note").textContent=NOTES[m];
+ if(m==="matrix"){const W=560,H=340,P=44,x=e=>P+(e-.5)/4.5*(W-2*P),y=v=>H-P-v/3*(H-2*P);
+  el.innerHTML=`<div class="matrix-wrap" dir="ltr"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="ماتریس اثر و تلاش" font-family="Vazirmatn,Tahoma,sans-serif"><rect x="${P}" y="${P}" width="${W-2*P}" height="${H-2*P}" fill="#fff" stroke="#D9E2EC"/><line x1="${x(2.75)}" y1="${P}" x2="${x(2.75)}" y2="${H-P}" stroke="#D9E2EC" stroke-dasharray="4 4"/><line x1="${P}" y1="${y(1.5)}" x2="${W-P}" y2="${y(1.5)}" stroke="#D9E2EC" stroke-dasharray="4 4"/><text x="${P+8}" y="${P+18}" font-size="12" fill="#4E5F76">برد سریع (خالی)</text><text x="${W-P-8}" y="${P+18}" font-size="12" fill="#4E5F76" text-anchor="end">شرط بزرگ</text><text x="${P+8}" y="${H-P-8}" font-size="12" fill="#4E5F76">پرکننده</text><text x="${W-P-8}" y="${H-P-8}" font-size="12" fill="#4E5F76" text-anchor="end">چاه پول</text><text x="${W/2}" y="${H-10}" font-size="12" fill="#4E5F76" text-anchor="middle">تلاش (نفر-ماه)</text>${F.map(f=>`<circle cx="${x(f.e)}" cy="${y(imp(f))}" r="${f.mvp?8:6}" fill="${f.mvp?"#0B4A85":"#fff"}" stroke="#0B4A85" stroke-width="1.5"/><text x="${x(f.e)+12}" y="${y(imp(f))+4}" font-size="12" fill="#0B1B2E">${f.s}</text>`).join("")}</svg></div>`;return;}
+ const rows=F.map(f=>({f,v:m==="rice"?rice(f):f.w})).sort((a,b)=>b.v-a.v),max=rows[0].v;
+ el.innerHTML=`<ol class="rank">${rows.map(({f,v},i)=>`<li class="${f.mvp?"mvp":""}"><span class="num muted">${fa(i+1)}</span><span class="name">${f.n}${f.mvp?'<span class="badge">MVP</span>':""}</span><span class="bar" aria-hidden="true"><i style="width:${v/max*100}%"></i></span><span class="num val">${fa(v,m==="rice"?1:2)}</span></li>`).join("")}</ol>`;}
+document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-selected",x===b?"true":"false"));renderPrio(b.dataset.mode);});
+renderPrio("rice");
+
+T("t-inq",["سؤال","منبع"],[["پلاک خودرو و کد ملی مالک","تنها ورودی کاربر"],["نوع وسیله، برند و مدل","سنهاب یا ورود دستی"],["سال ساخت","سنهاب یا ورود دستی"],["کاربری و تعداد سیلندر","سنهاب یا ورود دستی"],["بیمه‌نامه و بیمه‌گر قبلی","سنهاب"],["تاریخ انقضای بیمه‌نامه قبلی (جریمه دیرکرد)","سنهاب"],["درصد تخفیف عدم خسارت","سنهاب"],["تعداد خسارت‌های دریافت‌شده","سنهاب"],["انتقال تخفیف از خودروی قبلی","سؤال دستی در صورت نیاز"],["ارزش خودرو (بدنه) یا سقف تعهد (ثالث)","پیش‌فرض قابل‌تغییر"]]);
+
+const RISK={glass:"شکست شیشه",theft:"سرقت درجای قطعات",natural:"سیل، زلزله و طوفان",fluctuation:"نوسان قیمت",acid:"پاشیدن رنگ و اسید"};
+const PRODUCTS=[{id:"a",ins:"بیمه آلفا",p:18,cov:["glass","natural"],cl:62,s:1,inst:true},{id:"b",ins:"بیمه بتا",p:21,cov:["glass","natural","fluctuation","acid"],cl:80,s:1,inst:true},{id:"c",ins:"بیمه گاما",p:24,cov:["glass","natural","fluctuation","theft"],cl:88,s:1,inst:false},{id:"d",ins:"بیمه دلتا",p:16,cov:["glass"],cl:55,s:3,inst:true},{id:"e",ins:"بیمه سیگما",p:22.5,cov:["natural","fluctuation","theft","acid"],cl:74,s:2,inst:true}];
+const WEIGHTS={price:[.4,.2,.15,.1,.15],coverage:[.15,.4,.2,.15,.1],claims:[.15,.2,.4,.15,.1],balanced:[.25,.25,.2,.15,.15]};
+const REASONS=["قیمت رقابتی","پوشش‌های مدنظر شما","سابقه خوب پرداخت خسارت","توانگری مالی بالا","در محدوده بودجه شما"],SOL={1:100,2:75,3:50},LABEL={excellent:"تطابق عالی",good:"تطابق خوب",fair:"تطابق متوسط"};
+const state={priority:"coverage",parking:"garage",risks:["glass","natural"],budget:22,payment:"cash"};
+T("t-weights",["اولویت","قیمت","پوشش","خسارت","توانگری","بودجه"],[["کمترین قیمت","۰٫۴۰","۰٫۲۰","۰٫۱۵","۰٫۱۰","۰٫۱۵"],["بیشترین پوشش","۰٫۱۵","۰٫۴۰","۰٫۲۰","۰٫۱۵","۰٫۱۰"],["تجربه خوب خسارت","۰٫۱۵","۰٫۲۰","۰٫۴۰","۰٫۱۵","۰٫۱۰"],["تعادل همه (پیش‌فرض)","۰٫۲۵","۰٫۲۵","۰٫۲۰","۰٫۱۵","۰٫۱۵"]]);
+function recommend(a){const wi=a.payment==="installment",eff=p=>wi&&p.inst?p.p*1.1:p.p,ps=PRODUCTS.map(eff),mn=Math.min(...ps),mx=Math.max(...ps),w=WEIGHTS[a.priority];
+ return PRODUCTS.map(p=>{const price=eff(p),noI=wi&&!p.inst,miss=a.risks.filter(r=>!p.cov.includes(r)),gap=a.parking==="street"&&!p.cov.includes("theft");
+  const sp=mx===mn?100:100*(mx-price)/(mx-mn);let sc=100*(a.risks.length-miss.length)/a.risks.length;if(gap)sc=Math.max(0,sc-20);
+  const sb=noI?0:price<=a.budget?100:Math.max(0,100-100*(price-a.budget)/(a.budget*.3));
+  const parts=[sp,sc,p.cl,SOL[p.s],sb].map((v,i)=>v*w[i]),score=Math.round(parts.reduce((s,v)=>s+v,0));
+  const reasons=parts.map((v,i)=>[v,i]).sort((x,y)=>y[0]-x[0]).slice(0,2).map(z=>REASONS[z[1]]);
+  const caveat=noI?"خرید قسطی ندارد؛ فقط نقدی":gap?"برای پارک در خیابان، سرقت درجا را پوشش نمی‌دهد":miss.length?"پوشش نمی‌دهد: "+miss.map(r=>RISK[r]).join("، "):price>a.budget?"بالاتر از بودجه شما":p.s>1?"توانگری مالی سطح "+fa(p.s):"قیمت بالاتر از میانگین گزینه‌ها";
+  return{p,price,score,label:score>=85?"excellent":score>=70?"good":"fair",reasons,caveat,showInst:wi&&p.inst};}).sort((x,y)=>y.score-x.score||x.price-y.price);}
+const list=$("results"),money=v=>fa(v,v%1?1:0);
+const OK='<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 5-5.5"/></svg>',WARN='<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 2.8 19.5h18.4L12 3.5z"/><path d="M12 10v4.5"/><path d="M12 17.3v.01"/></svg>';
+function cardHTML(r,best){const pl=r.showInst?`۴ قسط × ${fa(r.price/4,1)} میلیون (جمع ${fa(r.price,1)})`:`${money(r.p.p)} میلیون تومان نقدی`;
+ return `<div class="card-top"><div><p class="ins">${r.p.ins}${best?'<span class="bestnote">بهترین تطابق برای پاسخ‌های شما</span>':""}</p><p class="price num">${pl}</p></div><div class="seal ${r.label}"><span class="num">${fa(r.score)}٪</span></div></div><p class="lab">${LABEL[r.label]}</p><ul>${r.reasons.map(t=>`<li class="ok">${OK}<span>${t}</span></li>`).join("")}<li class="cav">${WARN}<span><span class="sr">نکته منفی: </span>${r.caveat}</span></li></ul>`;}
+function renderResults(){const res=recommend(state),first=new Map([...list.children].map(el=>[el.dataset.id,el.getBoundingClientRect().top]));
+ res.forEach((r,i)=>{let li=list.querySelector(`[data-id="${r.p.id}"]`);if(!li){li=document.createElement("li");li.dataset.id=r.p.id;li.className="card";}li.classList.toggle("best",i===0);li.innerHTML=cardHTML(r,i===0);list.appendChild(li);});
+ if(!reduce&&first.size)[...list.children].forEach(el=>{const dy=first.get(el.dataset.id)-el.getBoundingClientRect().top;if(dy)el.animate([{transform:`translateY(${dy}px)`},{transform:"none"}],{duration:380,easing:"cubic-bezier(.2,.8,.2,1)"});});
+ $("budget-out").textContent=fa(state.budget)+" میلیون";}
+function sync(){document.querySelectorAll("[data-key]").forEach(g=>g.querySelectorAll(".opt").forEach(b=>b.setAttribute("aria-checked",b.dataset.v===state[g.dataset.key]?"true":"false")));document.querySelectorAll("#risks .opt").forEach(b=>b.setAttribute("aria-pressed",state.risks.includes(b.dataset.v)?"true":"false"));}
+document.querySelectorAll("[data-key]").forEach(g=>g.onclick=e=>{const b=e.target.closest(".opt");if(!b)return;state[g.dataset.key]=b.dataset.v;sync();renderResults();});
+$("risks").onclick=e=>{const b=e.target.closest(".opt");if(!b)return;const v=b.dataset.v,has=state.risks.includes(v);if(has&&state.risks.length===1){$("risk-err").hidden=false;return;}$("risk-err").hidden=true;state.risks=has?state.risks.filter(x=>x!==v):[...state.risks,v];sync();renderResults();};
+$("budget").oninput=e=>{state.budget=+e.target.value;renderResults();};
+sync();renderResults();
+
+T("t-okr",["نتیجه کلیدی","پایه","هدف فصل"],[["نرخ تبدیل استعلام به خرید بدنه","۴٫۰٪","۴٫۴۸٪"],["نرخ تکمیل ویزارد","جدید","۶۵٪"],["سهم تماس‌های مشاوره انتخاب","۳۵٪","۳۰٪"],["میانه زمان تصمیم","۶ دقیقه","۵٫۱ دقیقه"]]);
+T("t-stories",["#","داستان","معیار پذیرش"],[["US0","با پلاک و کد ملی قیمت بگیرم","پس از استعلام، مشخصات و تخفیف از سنهاب پر می‌شود و دوباره پرسیده نمی‌شود"],["US0b","اگر استعلام اشتباه بود، دستی اصلاح کنم","با «اطلاعات اشتباه است؟» فرم ورود دستی با مقادیر فعلی باز می‌شود"],["US1","با چند سؤال ساده پیشنهاد بگیرم","با زدن بنر، گام ۱ با نوار «۱ از ۳» باز می‌شود"],["US2","از ویزارد رد شوم","با «رد شدن» به گام بعد می‌روم و پاسخ «بی‌پاسخ» ثبت می‌شود"],["US3","بدانم چرا گزینه‌ای پیشنهاد شده","هر کارت دو دلیل مثبت و یک نکته منفی دارد"],["US4","قیمت قسطی را ببینم","در حالت قسطی، کارت «۴ قسط × مبلغ» و جمع کل را نشان می‌دهد"],["US5","معنی پوشش‌ها را بدانم","توضیح یک‌خطی هر پوشش کنار سؤال نمایش داده می‌شود"],["US6","اگر گزینه کاملی نبود، بدانم","نزدیک‌ترین گزینه‌ها، پوشش جاافتاده و پیوند کارشناس نمایش داده می‌شود"]]);
+T("t-fr",["کد","نیازمندی","اولویت"],[["FR-00","استعلام با پلاک و کد ملی، نمایش قیمت‌سازها و مسیر ورود دستی","الزامی"],["FR-01","بنر ورود به ویزارد برای گروه تیمار","الزامی"],["FR-02","ویزارد سه‌گامی با پیشرفت، بازگشت و رد شدن","الزامی"],["FR-03","اعتبارسنجی سؤال پوشش‌ها","الزامی"],["FR-04","مرتب‌سازی کل فهرست با API امتیاز","الزامی"],["FR-05","کارت با درصد تطابق، دلیل و نکته منفی","الزامی"],["FR-06","قیمت نقدی یا قسطی بر اساس پاسخ","الزامی"],["FR-07","ویرایش پاسخ‌ها از صفحه نتایج","مهم"],["FR-08","حالت خالی و بازگشت به فهرست کلاسیک","الزامی"],["FR-09","صفحه «چطور پیشنهاد می‌دهیم»","الزامی"]]);
+T("t-risk",["ریسک","احتمال","اثر","کاهش"],[["داده پوشش ناقص","متوسط","زیاد","بازبینی ۲۰ محصول پرفروش"],["قطعی استعلام سنهاب","متوسط","متوسط","مسیر ورود دستی"],["اعتراض شرکت‌ها به رتبه‌بندی","متوسط","متوسط","انتشار معیارها پیش از A/B"],["ریزش در ویزارد","متوسط","زیاد","اختیاری بودن و رد شدن"],["ریسک حقوقی","کم","زیاد","سلب مسئولیت و متن مصوب"]]);
+T("t-qa",["پرسش","پاسخ"],[["چرا پنج سؤال؟","سقف تحمل حدود ۷ است و هرچه استعلام می‌داند پرسیده نمی‌شود."],["پرسشنامه اجباری است؟","خیر؛ اجبار با عادت کاربران حساس به قیمت تضاد دارد."],["چرا فقط ارزش خودرو در نتیجه استعلام قابل‌ویرایش برجسته شده؟","مستقیم روی حق بیمه بدنه اثر دارد و سنهاب آن را دقیق نمی‌داند."],["نکته منفی فروش را کم نمی‌کند؟","فرضیه‌های ۴ و ۶ می‌گویند اعتماد می‌سازد؛ گاردریل لغو آن را می‌سنجد."],["امتیازدهی سمت سرور یا کلاینت؟","سرور، تا منطق قابل‌ممیزی و نسخه‌دار باشد."],["اگر سنهاب پاسخ ندهد؟","ورود دستی مشخصات، مثل فرم‌های رقبا."],["تغییر قیمت بین پیشنهاد و پرداخت؟","کد ۴۰۹ و تازه‌سازی استعلام."]]);
+
+(()=>{const b=$("i-base"),m=$("i-mde"),t=$("i-tr");function calc(){const p1=+b.value/100,p2=p1*(1+ +m.value/100),tr=+t.value,n=Math.ceil(Math.pow(1.96+.8416,2)*(p1*(1-p1)+p2*(1-p2))/Math.pow(p2-p1,2));
+ $("o-base").textContent=fa(+b.value,+b.value%1?1:0)+"٪";$("o-mde").textContent=fa(+m.value)+"٪";$("o-tr").textContent=fa(tr);$("r-n").textContent=fa(n);$("r-d").textContent=fa(Math.max(14,Math.ceil(2*n/tr)))+" روز";$("r-t").textContent=fa(p2*100,2)+"٪";}
+ [b,m,t].forEach(el=>el.oninput=calc);calc();})();
+T("t-metrics",["دسته","شاخص","آستانه"],[["اصلی","نرخ تبدیل استعلام به خرید","دست‌کم ۱۲٪ رشد نسبی، p کمتر از ۰٫۰۵"],["ثانویه","تکمیل ویزارد","دست‌کم ۶۵٪"],["ثانویه","کلیک «بهترین تطابق»","دست‌کم ۳۵٪"],["ثانویه","زمان تصمیم","دست‌کم ۱۵٪ کاهش"],["محافظ","ریزش صفحه نتایج","بیش از ۳٪ رشد نکند"],["محافظ","تماس و تیکت انتخاب","بیش از ۵٪ رشد نکند"],["محافظ","P95 زمان پاسخ","زیر ۱٫۵ ثانیه"],["محافظ","لغو در ۷ روز","افزایش معنادار نداشته باشد"]],[0]);
+T("t-launch",["مرحله","زمان","مخاطب","معیار عبور"],[["۰. آمادگی","هفته ۶–۷","تیم داخلی","چک‌لیست حقوقی، پشتیبانی و رهگیری"],["۱. آلفای داخلی","هفته ۷","۲۰ نفر کارکنان","هیچ اشکال بحرانی باز نباشد"],["۲. تست کاربردپذیری","هفته ۷","۶ تا ۸ کاربر","۸۰٪ بدون کمک به پیشنهاد برسند"],["۳. A/A","هفته ۸","ترافیک واقعی","SRM نباشد"],["۴. انتشار پلکانی","هفته ۸","۵٪ و ۲۰٪","P95 زیر ۱٫۵ ثانیه"],["۵. A/B","هفته ۹–۱۰","۵۰/۵۰","طبق جدول تصمیم"],["۶. انتشار همگانی","هفته ۱۱–۱۲","۱۰۰٪","تصمیم «انتشار»"],["۷. پایش","روز ۳۰، ۶۰ و ۹۰","همه","ستاره قطبی رو به رشد"]]);
+L("l-dod",["نیازمندی‌های الزامی پیاده و تست شده‌اند","رویدادها تأیید شده‌اند","متن‌ها تأیید حقوقی دارند","پشتیبانی آموزش دیده است","Rollback تست شده است","P95 زیر ۱٫۵ ثانیه است"]);
+T("t-backlog",["کلید","داستان","SP","اولویت"],[["BB-1","اتصال استعلام سنهاب، صفحه نتیجه استعلام و ورود دستی","۸","Highest"],["BB-2","مدل داده پوشش‌ها، فرانشیز و قسط","۵","Highest"],["BB-3","ورود داده ۲۰ محصول پرفروش","۸","Highest"],["BB-4","پیکربندی نسخه‌دار وزن‌ها","۳","High"],["BB-5","سرویس امتیاز، دلیل و نکته منفی","۸","Highest"],["BB-6","API پیشنهاد و مدیریت ۴۰۹ و ۵۰۴","۵","Highest"],["BB-7","بنر و گام‌های ۱ تا ۳ ویزارد","۸","Highest"],["BB-8","کارت نتیجه با قیمت قسطی","۵","Highest"],["BB-9","حالت خالی و fallback","۳","High"],["BB-10","صفحه شفافیت معیارها","۳","High"],["BB-11","رویدادها، پرچم ویژگی و پایش SRM","۵","Highest"]]);
+T("t-gloss",["اصطلاح","توضیح"],[["سنهاب","سامانه بیمه مرکزی برای استعلام سوابق بیمه‌ای خودرو"],["سؤال قیمت‌ساز","سؤالی که قیمت را تعیین می‌کند، مثل مدل خودرو و تخفیف"],["سؤال نیازسنج","سؤالی که تناسب بیمه با کاربر را مشخص می‌کند"],["CPM","مقایسه وزنی رقبا روی عوامل کلیدی موفقیت"],["RICE","دسترسی × اثر × اطمینان ÷ تلاش"],["MDE","کوچک‌ترین اثر قابل تشخیص آزمایش"],["گاردریل","شاخصی که نباید بدتر شود"],["فرانشیز","سهمی از خسارت که بیمه‌گذار می‌پردازد"],["توانگری مالی","توان شرکت بیمه در پرداخت تعهدات"]]);
+(()=>{const bar=document.querySelector(".progress i");if(bar){let t=0;const u=()=>{t=0;const h=document.documentElement,max=h.scrollHeight-h.clientHeight;bar.style.transform=`scaleX(${max>0?h.scrollTop/max:0})`;};addEventListener("scroll",()=>{if(!t)t=requestAnimationFrame(u);},{passive:true});u();}
+ if(reduce||!("IntersectionObserver" in window))return;
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{rootMargin:"0px 0px -6% 0px"});
+ document.querySelectorAll("main section > h2, main .body > *, main .stack > *").forEach(el=>{el.classList.add("rv");io.observe(el);});})();
+</script>
+</body>
+</html>
