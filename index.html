@@ -741,7 +741,6 @@ summary .st{display:inline-flex;align-items:center;gap:12px}summary .st .i{width
             <div class="proto-tabs" role="tablist" aria-label="بخش‌های پروتوتایپ تعاملی">
               <button type="button" role="tab" aria-selected="true" data-src="https://bimehsanj-chi.vercel.app/">صفحه اصلی</button>
               <button type="button" role="tab" aria-selected="false" data-src="https://bimehsanj-chi.vercel.app/quote/thirdparty?new=1">ویزارد شخص ثالث</button>
-              <button type="button" role="tab" aria-selected="false" data-src="https://bimehsanj-chi.vercel.app/quote/body?new=1">ویزارد بیمه بدنه</button>
             </div>
             <a class="proto-open" id="proto-open" href="https://bimehsanj-chi.vercel.app/" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-link"/></svg>باز کردن در تب جدید</a>
           </div>
@@ -791,7 +790,6 @@ summary .st{display:inline-flex;align-items:center;gap:12px}summary .st .i{width
   }]
 }
 // 400 invalid answers | 409 price changed (re-quote) | 504 scoring timeout (&gt;800ms -> classic list)</pre></div></details>
-        <details><summary><span class="st"><svg class="i" aria-hidden="true"><use href="#i-chart"/></svg>طرح ردیابی رویدادها (Tracking Plan)</span></summary><div id="t-events"></div></details>
         <details><summary><span class="st"><svg class="i" aria-hidden="true"><use href="#i-link"/></svg>وابستگی‌ها، مالکیت داده و ریسک‌ها</span></summary><div><p class="small" style="margin-bottom:10px">وابستگی‌ها: کاتالوگ پوشش ساختاریافته (مسیر بحرانی)، اتصال استعلام سنهاب، جدول ماهانه شاخص خسارت، سرویس پرچم ویژگی، تأیید حقوقی.</p><div id="t-gov" style="margin-bottom:14px"></div><div id="t-risk"></div></div></details>
         <details><summary><span class="st"><svg class="i" aria-hidden="true"><use href="#i-help"/></svg>پرسش‌های احتمالی طراح و تیم فنی</span></summary><div id="t-qa"></div></details>
       </div>
@@ -818,21 +816,6 @@ summary .st{display:inline-flex;align-items:center;gap:12px}summary .st .i{width
         </dl>
       </div>
       <div class="sub"><h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-chart"/></svg></span>سلسله‌مراتب شاخص‌ها</h3><div id="t-metrics"></div></div>
-      <div class="two">
-        <div><h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-shieldalert"/></svg></span>خطاهایی که کنترل می‌شوند</h3>
-          <ul class="list">
-            <li><b>Peeking:</b> تا پایان ۱۴ روز و تکمیل نمونه تصمیمی گرفته نمی‌شود.</li>
-            <li><b>SRM:</b> نسبت ۵۰/۵۰ هر روز با آزمون کای‌اسکوئر بررسی می‌شود.</li>
-            <li><b>بخش‌بندی:</b> کاربر جدید و بازگشتی، خرید اول و تمدید، کلاس قیمتی خودرو، دستگاه.</li>
-            <li><b>اخلاق:</b> معیار «بهترین تطابق» اعلام می‌شود و قیمت دو گروه یکسان است.</li>
-          </ul></div>
-        <div><h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-signpost"/></svg></span>تصمیم از پیش تعیین‌شده</h3>
-          <dl class="dec">
-            <div class="d1"><dt>انتشار کامل</dt><dd>رشد معنادار نرخ تبدیل و سالم بودن همه گاردریل‌ها.</dd></div>
-            <div class="d2"><dt>تکرار</dt><dd>بهبود شاخص‌های ثانویه بدون معناداری نرخ تبدیل؛ تحلیل قیف و دور دوم.</dd></div>
-            <div class="d3"><dt>توقف و بازگشت</dt><dd>افت نرخ تبدیل یا نقض هر گاردریل؛ بازگشت فوری و مصاحبه کیفی.</dd></div>
-          </dl></div>
-      </div>
     </div>
   </section>
 
@@ -979,14 +962,6 @@ T("t-edge",["سناریو","رفتار مورد انتظار"],[
 ["تداوم نشست (مفروضه ۲ جلسه در ۳ روز)","پاسخ‌های ویزارد به‌همراه <code>quote_id</code> تا ۷۲ ساعت در <code>localStorage</code> ذخیره می‌شود تا در بازگشت کاربر دوباره پرسیده نشود."],
 ["خطای جزئی شرکت‌ها (Partial Failure)","اگر حداقل ۳ شرکت قیمت برگردانند، امتیازدهی روی همان زیرمجموعه انجام و تعداد شرکت‌ها نمایش داده می‌شود؛ کمتر از ۳ شرکت به فهرست کلاسیک برمی‌گردد."],
 ["نبود گزینه قسطی","اگر کاربر قسطی انتخاب کند ولی هیچ شرکتی در آن استعلام قسط نداشته باشد، بنر اطلاع‌رسانی به‌همراه فهرست نقدی و دکمه «تغییر به نقدی» نمایش داده می‌شود."]]);
-T("t-events",["رویداد","زمان ثبت","ویژگی‌های کلیدی (Properties)"],[
-["body_wizard_banner_viewed","نمایش بنر ورود در صفحه نتایج","quote_id, experiment_variant, device"],
-["body_wizard_started","کلیک کاربر روی «کمکم کن انتخاب کنم»","quote_id, entry_point, quoted_insurers_count"],
-["body_wizard_step_completed","تکمیل هر گام ویزارد","step_number, answer_key, duration_ms"],
-["body_wizard_step_skipped","زدن «رد شدن» در هر گام","step_number, quote_id"],
-["body_rec_rendered","نمایش نتایج مرتب‌شده با امتیاز","logic_version, top_score, latency_ms, result_count"],
-["body_rec_clicked","کلیک روی دکمه خرید یک کارت","product_id, rank, match_score, payment_mode, is_top_match"],
-["body_rec_fallback_triggered","بازگشت به فهرست کلاسیک یا حالت خالی","reason (timeout | error | empty_budget | partial_lt3)"]]);
 T("t-gov",["موضوع","مالک / قاعده اجرایی"],[
 ["به‌روزرسانی شاخص خسارت و توانگری","تیم عملیات بیمه و داده، ماهانه تا روز پنجم هر ماه با ثبت نسخه در <code>logic_version</code>."],
 ["شرکت بدون داده خسارت","دریافت نمره پیش‌فرض میانه بازار (۷۰) و نمایش برچسب «داده خسارت در حال تکمیل»."],
