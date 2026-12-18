@@ -291,7 +291,7 @@ fieldset{border:0;margin:0;padding:0}fieldset+fieldset{margin-top:22px}legend{fo
 .phases{list-style:none;margin:0;padding:0;display:grid;gap:14px}@media(min-width:768px){.phases{grid-template-columns:repeat(3,1fr)}}.phases li{border-radius:16px;padding:20px 22px}
 .phases li:first-child{border-color:var(--navy);box-shadow:0 0 0 1px var(--navy),var(--sh-2)}
 .phases b{display:inline-block;font-size:.8rem;background:var(--mist);padding:2px 12px;border-radius:999px;margin-bottom:8px}.phases li:first-child b{background:var(--navy);color:#fff}
-.rm{display:grid;gap:16px}@media(min-width:900px){.rm{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.rm{display:grid;gap:16px}@media(min-width:768px){.rm{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .rm-card{display:flex;flex-direction:column;background:var(--sheet);border:1px solid var(--line);border-radius:18px;padding:20px 22px;box-shadow:var(--sh-1)}
 .rm-card.now{border-color:var(--navy);box-shadow:0 0 0 1px var(--navy),var(--sh-2);background:linear-gradient(180deg,var(--navysoft),#fff 36%)}
 .rm-tag{display:inline-flex;align-items:center;gap:6px;width:fit-content;font-size:.74rem;font-weight:800;padding:3px 12px;border-radius:999px;background:var(--mist);color:var(--muted);margin-bottom:10px}
@@ -857,42 +857,51 @@ summary .st{display:inline-flex;align-items:center;gap:12px}summary .st .i{width
       </ol>
       <div class="sub"><h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg></span>مراحل لانچ</h3><div id="t-launch"></div></div>
       <div class="sub">
-        <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-target"/></svg></span>نقشه راه نتیجه‌محور و OKR (Outcome Roadmap)</h3>
-        <p class="muted prose" style="margin-bottom:16px">به‌جای فهرست صرف ویژگی‌ها، هر افق زمانی حول یک پیامد مشخص (Outcome) و نتایج کلیدی قابل‌سنجش (OKR) تعریف شده است.</p>
+        <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-target"/></svg></span>نقشه راه نتیجه‌محور و OKR فصلی (Q1 تا Q4)</h3>
         <div class="rm">
           <article class="rm-card now">
-            <span class="rm-tag">Now · فصل ۱ (MVP)</span>
-            <h4>هدف (Objective): کاهش سردرگمی در انتخاب بیمه بدنه و افزایش اطمینان خرید اول</h4>
+            <span class="rm-tag">Q1 · فصل اول (Now — MVP)</span>
+            <h4>O1: ساده‌سازی و شخصی‌سازی انتخاب بیمه بدنه برای افزایش اطمینان خرید اول</h4>
             <p class="rm-k">نتایج کلیدی (Key Results):</p>
             <ul>
-              <li>رشد نرخ تبدیل استعلام به خرید از ۴٫۰٪ به ۴٫۴۸٪ (+۱۲٪ نسبی)</li>
-              <li>نرخ تکمیل ویزارد نیازسنجی دست‌کم ۶۵٪</li>
-              <li>کاهش سهم تماس‌های مشاوره انتخاب از ۳۵٪ به ۳۰٪</li>
-              <li>کاهش میانه زمان تصمیم‌گیری از ۶ به ۵٫۱ دقیقه</li>
+              <li><b>KR1:</b> رشد نرخ تبدیل استعلام به خرید بدنه از ۴٫۰٪ به ۴٫۴۸٪ (+۱۲٪ نسبی)</li>
+              <li><b>KR2:</b> رسیدن به نرخ تکمیل ویزارد نیازسنجی دست‌کم ۶۵٪</li>
+              <li><b>KR3:</b> کاهش سهم تماس‌های مشاوره انتخاب از ۳۵٪ به ۳۰٪ و میانه زمان تصمیم از ۶ به ۵٫۱ دقیقه</li>
             </ul>
             <p class="rm-init"><b>اقدامات کلیدی:</b> استعلام سریع با پلاک (سنهاب)، ویزارد ۳ گامی، کارت نتیجه با درصد تطابق و دلیل/نکته منفی، صفحه شفافیت معیارها.</p>
           </article>
           <article class="rm-card">
-            <span class="rm-tag">Next · فصل ۲</span>
-            <h4>هدف (Objective): کاهش کم‌بیمه‌گی و شفاف‌سازی تصمیم‌های مالی کاربر</h4>
+            <span class="rm-tag">Q2 · فصل دوم (Next)</span>
+            <h4>O2: توانمندسازی کاربر در انتخاب پوشش کافی و مقایسه شفاف سناریوهای مالی</h4>
             <p class="rm-k">نتایج کلیدی (Key Results):</p>
             <ul>
-              <li>افزایش سهم انتخاب پوشش‌های اضافی از ۳۰٪ به ۴۲٪</li>
-              <li>کاهش ۲۵٪ شکایت پوششی در ۹۰ روز اول پس از خرید</li>
-              <li>رشد ۸٪ میانگین ارزش سبد خرید (AOV) بیمه بدنه</li>
+              <li><b>KR1:</b> افزایش سهم انتخاب پوشش‌های اضافی از ۳۰٪ به ۴۲٪</li>
+              <li><b>KR2:</b> کاهش ۲۵٪ شکایت‌های پوششی در ۹۰ روز اول پس از خرید</li>
+              <li><b>KR3:</b> رشد ۸٪ میانگین ارزش سبد خرید (AOV) بیمه بدنه بدون افزایش نرخ لغو</li>
             </ul>
-            <p class="rm-init"><b>اقدامات کلیدی:</b> سناریوهای What-If (نقدی/قسطی و فرانشیز)، نمایش اثر زنده هر پوشش اضافه روی قیمت، تحلیل ریسک و بسته آماده.</p>
+            <p class="rm-init"><b>اقدامات کلیدی:</b> مقایسه سناریوهای What-If (نقدی/قسطی و فرانشیز)، نمایش اثر زنده هر پوشش اضافه روی قیمت، تحلیل ریسک و بسته آماده.</p>
           </article>
           <article class="rm-card">
-            <span class="rm-tag">Later · فصل ۳ و ۴</span>
-            <h4>هدف (Objective): تبدیل بیمه‌بازار به همراه دائمی تمدید، خسارت و سایر رشته‌ها</h4>
+            <span class="rm-tag">Q3 · فصل سوم (Next)</span>
+            <h4>O3: تبدیل پیشنهادگر به همراه دائمی تمدید و تعمیم به رشته‌های پرتقاضا</h4>
             <p class="rm-k">نتایج کلیدی (Key Results):</p>
             <ul>
-              <li>رشد نرخ تمدید از همین پلتفرم از ۳۰٪ به ۴۵٪</li>
-              <li>استفاده مجدد ۷۰٪ کاربران در زمان تمدید با پروفایل ماندگار</li>
-              <li>رشد ۵٪ اضافی نرخ تبدیل با رتبه‌بندی یادگیری ماشین (ML)</li>
+              <li><b>KR1:</b> رشد نرخ تمدید از همین پلتفرم از ۳۰٪ به ۴۰٪</li>
+              <li><b>KR2:</b> استفاده مجدد ۷۰٪ کاربران بازگشتی از پروفایل ماندگار هنگام تمدید</li>
+              <li><b>KR3:</b> رسیدن به نرخ تکمیل ۶۰٪ ویزارد در رشته‌های شخص ثالث و درمان تکمیلی</li>
             </ul>
-            <p class="rm-init"><b>اقدامات کلیدی:</b> پروفایل ماندگار و یادآور تمدید، موتور رتبه‌بندی ML، پیگیری آنلاین خسارت، تعمیم به ثالث و درمان، دستیار گفتگومحور.</p>
+            <p class="rm-init"><b>اقدامات کلیدی:</b> پروفایل ماندگار و یادآور هوشمند تمدید، تعمیم پیشنهادگر به شخص ثالث و درمان تکمیلی.</p>
+          </article>
+          <article class="rm-card">
+            <span class="rm-tag">Q4 · فصل چهارم (Later)</span>
+            <h4>O4: ارتقای دقت پیشنهادها با یادگیری ماشین و ایجاد تمایز در تجربه خسارت</h4>
+            <p class="rm-k">نتایج کلیدی (Key Results):</p>
+            <ul>
+              <li><b>KR1:</b> رشد ۵٪ اضافی نرخ تبدیل نسبت به مدل قاعده‌محور از طریق رتبه‌بندی ML</li>
+              <li><b>KR2:</b> افزایش نرخ تمدید سالانه به ۴۵٪ و رسیدن CSAT بخش خسارت به بالای ۴٫۳ از ۵</li>
+              <li><b>KR3:</b> پاسخ‌گویی خودکار به ۴۰٪ پرسش‌های آزاد پیش از خرید توسط دستیار گفتگومحور</li>
+            </ul>
+            <p class="rm-init"><b>اقدامات کلیدی:</b> موتور رتبه‌بندی ML بر پایه داده‌های Q1–Q3، پیگیری آنلاین خسارت و دستیار گفتگومحور.</p>
           </article>
         </div>
       </div>
