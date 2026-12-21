@@ -251,6 +251,26 @@ fieldset{border:0;margin:0;padding:0}fieldset+fieldset{margin-top:22px}legend{fo
 .seal.excellent{border-color:var(--seal);color:var(--seal);background:var(--sealsoft)}.seal.good{border-color:var(--navy);color:var(--navy);background:var(--navysoft)}.seal.fair{border-color:var(--caution);color:var(--caution);background:var(--cautionsoft)}
 .lab{font-size:.75rem;color:var(--muted);font-weight:600}.card ul{list-style:none;margin:12px 0 0;padding:12px 0 0;font-size:.875rem;border-top:1px dashed var(--line)}.card li{display:flex;gap:8px}.card .ok{color:var(--seal)}.card .ok span{color:var(--ink)}.card .cav{color:var(--caution);font-weight:600}
 .uflow-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 16px;box-shadow:var(--sh-1)}.uflow-wrap svg{width:100%;min-width:740px;display:block}
+.pi-wrap{margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--sh-1)}
+.pi-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:14px}
+.pi-head b{font-size:.95rem;color:var(--ink)}.pi-head span{font-size:.8rem;color:var(--muted)}
+.pi-grid{display:grid;gap:12px;grid-template-columns:1fr}@media(min-width:640px){.pi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pi-q{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--paper)}
+.pi-q.q1{background:linear-gradient(180deg,var(--navysoft),#fff 70%);border-color:#C7C3EE}
+.pi-q.q2{background:linear-gradient(180deg,var(--cautionsoft),#fff 70%);border-color:#F0D8A8}
+.pi-q.q3{background:linear-gradient(180deg,var(--sealsoft),#fff 70%);border-color:#B7E4D3}
+.pi-q.q4{background:#FAFAFD}
+.pi-qt{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}
+.pi-qt h4{margin:0;font-size:.95rem;font-weight:800;color:var(--ink)}
+.pi-qt small{font-size:.72rem;font-weight:700;padding:2px 9px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.pi-q.q1 .pi-qt small{color:var(--navy);border-color:#C7C3EE}
+.pi-q.q2 .pi-qt small{color:var(--caution);border-color:#F0D8A8}
+.pi-q.q3 .pi-qt small{color:var(--seal);border-color:#B7E4D3}
+.pi-q ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:.85rem}
+.pi-q li{background:#fff;border:1px solid var(--line-2);border-radius:10px;padding:8px 11px;line-height:1.6}
+.pi-q li b{color:var(--ink);display:block;font-size:.86rem}
+.pi-q li span{color:var(--muted);font-size:.8rem}
+.pi-axes{display:flex;justify-content:space-between;margin-top:12px;padding-top:10px;border-top:1px dashed var(--line);font-size:.78rem;color:var(--muted);font-weight:600}
 
 /* design */
 .phones{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
@@ -451,7 +471,52 @@ summary .st{display:inline-flex;align-items:center;gap:12px}summary .st .i{width
           <article class="pain"><span class="pn num">۶</span><h4>به پیشنهادها اعتماد ندارم</h4><q>وقتی می‌گوید «پیشنهاد ویژه» و دلیلی نمی‌آورد، فکر می‌کنم تبلیغ است.</q><p class="pm"><span>ریسک‌گریز</span><span><span class="sev" role="img" aria-label="شدت متوسط"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span>متوسط</span></p></article>
         </div>
       </div>
-      <div class="sub"><h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-users"/></svg></span>چه کسانی بیشتر آسیب می‌بینند</h3><div id="t-stake"></div></div>
+      <div class="sub">
+        <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-users"/></svg></span>چه کسانی بیشتر آسیب می‌بینند و ماتریس ذینفعان</h3>
+        <div id="t-stake"></div>
+        <div class="pi-wrap" aria-label="ماتریس قدرت و علاقه ذینفعان">
+          <div class="pi-head">
+            <b>ماتریس قدرت–علاقه ذینفعان (Power–Interest Matrix)</b>
+            <span>راهبرد تعامل با هر گروه از کشف مسئله تا انتشار همگانی</span>
+          </div>
+          <div class="pi-grid">
+            <div class="pi-q q1">
+              <div class="pi-qt"><h4>مدیریت نزدیک (Manage Closely)</h4><small>قدرت بالا · علاقه بالا</small></div>
+              <ul>
+                <li><b>مدیریت ارشد و تیم محصول</b><span>تصمیم‌گیری روی بودجه، اولویت نقشه راه و تأیید نهایی انتشار</span></li>
+                <li><b>تیم فروش و رشد</b><span>هم‌راستایی مستقیم با هدف افزایش نرخ تبدیل و درآمد ماهانه</span></li>
+                <li><b>تیم فنی (فرانت‌اند، بک‌اند و QA)</b><span>همکاری نزدیک در طراحی معماری، اتصال سنهاب و تست A/B</span></li>
+              </ul>
+            </div>
+            <div class="pi-q q2">
+              <div class="pi-qt"><h4>راضی نگه داشتن (Keep Satisfied)</h4><small>قدرت بالا · علاقه متوسط</small></div>
+              <ul>
+                <li><b>شرکت‌های بیمه همکار</b><span>اطمینان از بی‌طرفی رتبه‌بندی و انتشار شفاف معیارها پیش از A/B</span></li>
+                <li><b>تیم حقوقی و انطباق (بیمه مرکزی)</b><span>تأیید متن سلب مسئولیت، شفافیت کارمزد و حفظ حریم خصوصی</span></li>
+              </ul>
+            </div>
+            <div class="pi-q q3">
+              <div class="pi-qt"><h4>در جریان نگه داشتن (Keep Informed)</h4><small>قدرت پایین · علاقه بالا</small></div>
+              <ul>
+                <li><b>کاربران نهایی (خریداران شخص ثالث)</b><span>گرفتن بازخورد مستقیم در مصاحبه، تست کاربردپذیری و آزمایش A/B</span></li>
+                <li><b>تیم پشتیبانی و مرکز تماس</b><span>آموزش پیش از لانچ و دریافت بازخورد پرسش‌های پرتکرار</span></li>
+                <li><b>تیم خسارت و شکایات</b><span>گزارش دوره‌ای کاهش شکایات پوششی و خریدهای نامتناسب</span></li>
+              </ul>
+            </div>
+            <div class="pi-q q4">
+              <div class="pi-qt"><h4>پایش دوره‌ای (Monitor)</h4><small>قدرت پایین · علاقه پایین</small></div>
+              <ul>
+                <li><b>تیم بازاریابی و شبکه‌های اجتماعی</b><span>اطلاع‌رسانی و کمپین معرفی پس از انتشار همگانی ۱۰۰٪</span></li>
+                <li><b>تیم عملیات بیمه</b><span>به‌روزرسانی ماهانه جدول شاخص خسارت و توانگری شرکت‌ها</span></li>
+              </ul>
+            </div>
+          </div>
+          <div class="pi-axes">
+            <span>↑ محور عمودی: قدرت و نفوذ بر تصمیم‌گیری</span>
+            <span>← محور افقی: میزان علاقه و درگیری با فیچر</span>
+          </div>
+        </div>
+      </div>
       <div class="sub">
         <h3 class="hh"><span class="hi"><svg class="i" aria-hidden="true"><use href="#i-branch"/></svg></span>علت‌ها در یک نگاه</h3>
         <p class="muted prose">نمودار استخوان ماهی: شش دسته علت که به سردرگمی و ریزش در انتخاب بیمه شخص ثالث می‌رسند.</p>
